@@ -13,7 +13,7 @@ a:hover { text-decoration: underline; }
   align-items: baseline; justify-content: space-between; gap: 6px 20px; }
 .site-title { font: 400 28px/1.2 "EB Garamond", serif; color: var(--text); }
 .site-title:hover { text-decoration: none; color: var(--accent); }
-.crumbs { font: 400 12px "Montserrat", sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.crumbs { display: flex; gap: 1em; font: 400 12px "Montserrat", sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
 .crumbs a { color: var(--accent); }
 .crumbs span + span::before, .crumbs a + span::before, .crumbs span + a::before { content: "/"; margin: 0 .6em; color: var(--muted); }
 .wrap { max-width: 60rem; margin: 0 auto; padding: 28px 16px 56px; }
