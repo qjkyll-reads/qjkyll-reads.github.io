@@ -1,0 +1,4868 @@
+/** start (custom css) **/
+
+.post-body {
+  --skin-micro: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='256' height='256'%3E %3Cfilter id='m' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E %3CfeTurbulence type='fractalNoise' baseFrequency='.4' numOctaves='2' seed='5' stitchTiles='stitch' result='n'/%3E %3CfeColorMatrix in='n' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0' result='h'/%3E %3CfeDiffuseLighting in='h' surfaceScale='.9' diffuseConstant='1' lighting-color='%23fff' result='l0'%3E %3CfeDistantLight azimuth='235' elevation='70'/%3E%3C/feDiffuseLighting%3E %3CfeComponentTransfer in='l0' result='l'%3E%3CfeFuncR type='linear' slope='.22' intercept='.8'/%3E%3CfeFuncG type='linear' slope='.22' intercept='.8'/%3E%3CfeFuncB type='linear' slope='.22' intercept='.8'/%3E%3C/feComponentTransfer%3E %3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='1' seed='9' stitchTiles='stitch' result='p'/%3E %3CfeColorMatrix in='p' values='0 0 0 0 .38 0 0 0 0 .17 0 0 0 0 .13 -12 0 0 0 3.6' result='p0'/%3E %3CfeComponentTransfer in='p0' result='pores'%3E%3CfeFuncA type='linear' slope='.45'/%3E%3C/feComponentTransfer%3E%3CfeMerge%3E%3CfeMergeNode in='p0'/%3E%3C/feMerge%3E%3CfeColorMatrix in='pores' values='1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 1 0' result='pores2'/%3E %3CfeFlood flood-color='%23f0c4ab' result='base'/%3E %3CfeBlend in='base' in2='l' mode='multiply' result='lit'/%3E %3CfeComposite in='pores2' in2='lit' operator='over'/%3E %3C/filter%3E %3Crect width='100%25' height='100%25' filter='url(%23m)'/%3E%3C/svg%3E");
+  --skin-mottle: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 400' preserveAspectRatio='xMidYMid slice'%3E %3Cfilter id='r' x='0' y='0' width='100%25' height='100%25'%3E %3CfeTurbulence type='fractalNoise' baseFrequency='.006' numOctaves='3' seed='14'/%3E %3CfeColorMatrix values='0 0 0 0 .78 0 0 0 0 .33 0 0 0 0 .3 2.6 0 0 0 -1.25'/%3E%3C/filter%3E %3Cfilter id='y' x='0' y='0' width='100%25' height='100%25'%3E %3CfeTurbulence type='fractalNoise' baseFrequency='.01' numOctaves='2' seed='3'/%3E %3CfeColorMatrix values='0 0 0 0 .86 0 0 0 0 .7 0 0 0 0 .52 0 2.4 0 0 -1.2'/%3E%3C/filter%3E %3Crect width='100%25' height='100%25' filter='url(%23r)' opacity='.55'/%3E %3Crect width='100%25' height='100%25' filter='url(%23y)' opacity='.35'/%3E%3C/svg%3E");
+  --skin-veins: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 400' preserveAspectRatio='xMidYMid slice'%3E %3Cfilter id='v' x='-10%25' y='-10%25' width='120%25' height='120%25'%3E%3CfeGaussianBlur stdDeviation='2.6'/%3E%3C/filter%3E %3Cfilter id='v2'%3E%3CfeGaussianBlur stdDeviation='1'/%3E%3C/filter%3E %3Cg fill='none' stroke='%235f7aa0' stroke-linecap='round' filter='url(%23v)' opacity='.32'%3E %3Cpath stroke-width='6' d='M-20,90 Q90,60 190,105 Q300,140 380,110 Q470,80 560,120 Q680,170 820,150'/%3E %3Cpath stroke-width='4' d='M190,105 Q215,170 205,240 Q230,300 260,420'/%3E %3Cpath stroke-width='3.5' d='M470,80 Q500,40 560,20 Q600,-20 610,-30'/%3E %3Cpath stroke-width='5' d='M820,330 Q720,300 640,330 Q560,360 500,420'/%3E %3Cpath stroke-width='2.5' d='M680,170 Q700,230 690,300'/%3E %3C/g%3E %3Cg fill='none' stroke='%234d6890' stroke-linecap='round' filter='url(%23v2)' opacity='.18'%3E %3Cpath stroke-width='1.6' d='M-20,90 Q90,60 190,105 Q300,140 380,110 Q470,80 560,120 Q680,170 820,150'/%3E %3Cpath stroke-width='1.2' d='M300,140 Q330,180 390,200'/%3E %3Cpath stroke-width='1' d='M90,60 Q120,20 110,-10'/%3E %3C/g%3E%3C/svg%3E");
+  --skin-marks: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 400' preserveAspectRatio='xMidYMid slice'%3E %3Cfilter id='b'%3E%3CfeGaussianBlur stdDeviation='.6'/%3E%3C/filter%3E %3Cg filter='url(%23b)'%3E%3Cellipse cx='132' cy='276' rx='1.9' ry='1.6' fill='%238a5440' opacity='0.23'/%3E%3Cellipse cx='634' cy='323' rx='1.7' ry='1.5' fill='%238a5440' opacity='0.23'/%3E%3Cellipse cx='3' cy='148' rx='1.8' ry='1.4' fill='%238a5440' opacity='0.35'/%3E%3Cellipse cx='186' cy='93' rx='1.0' ry='1.0' fill='%238a5440' opacity='0.34'/%3E%3Cellipse cx='700' cy='246' rx='1.0' ry='0.8' fill='%238a5440' opacity='0.29'/%3E%3Cellipse cx='93' cy='381' rx='1.5' ry='1.1' fill='%238a5440' opacity='0.36'/%3E%3Cellipse cx='100' cy='371' rx='1.6' ry='1.4' fill='%238a5440' opacity='0.26'/%3E%3Cellipse cx='388' cy='75' rx='1.0' ry='0.9' fill='%238a5440' opacity='0.23'/%3E%3Cellipse cx='624' cy='83' rx='2.4' ry='2.3' fill='%238a5440' opacity='0.35'/%3E%3Cellipse cx='610' cy='232' rx='2.0' ry='1.6' fill='%238a5440' opacity='0.28'/%3E%3Cellipse cx='662' cy='80' rx='2.3' ry='2.2' fill='%238a5440' opacity='0.27'/%3E%3Cellipse cx='292' cy='181' rx='1.5' ry='1.5' fill='%238a5440' opacity='0.27'/%3E%3Cellipse cx='21' cy='37' rx='2.0' ry='2.0' fill='%238a5440' opacity='0.29'/%3E%3Cellipse cx='393' cy='220' rx='2.0' ry='1.6' fill='%238a5440' opacity='0.31'/%3E%3Cellipse cx='445' cy='249' rx='1.2' ry='0.9' fill='%238a5440' opacity='0.26'/%3E%3Cellipse cx='742' cy='139' rx='1.8' ry='1.5' fill='%238a5440' opacity='0.20'/%3E%3Cellipse cx='53' cy='325' rx='2.1' ry='1.7' fill='%238a5440' opacity='0.33'/%3E%3Cellipse cx='541' cy='359' rx='2.3' ry='2.0' fill='%238a5440' opacity='0.40'/%3E%3Cellipse cx='769' cy='236' rx='2.2' ry='1.9' fill='%238a5440' opacity='0.26'/%3E%3Cellipse cx='198' cy='350' rx='1.1' ry='0.9' fill='%238a5440' opacity='0.36'/%3E%3Cellipse cx='619' cy='193' rx='2.2' ry='1.6' fill='%238a5440' opacity='0.24'/%3E%3Cellipse cx='232' cy='168' rx='1.2' ry='0.9' fill='%238a5440' opacity='0.25'/%3E%3Cellipse cx='719' cy='393' rx='2.0' ry='1.8' fill='%238a5440' opacity='0.24'/%3E%3Cellipse cx='767' cy='210' rx='2.0' ry='1.5' fill='%238a5440' opacity='0.23'/%3E%3Cellipse cx='671' cy='318' rx='2.2' ry='2.0' fill='%238a5440' opacity='0.27'/%3E%3Cellipse cx='465' cy='340' rx='1.4' ry='1.2' fill='%238a5440' opacity='0.24'/%3E%3Cellipse cx='615' cy='4' rx='1.9' ry='1.9' fill='%238a5440' opacity='0.19'/%3E%3Cellipse cx='475' cy='258' rx='2.2' ry='2.0' fill='%238a5440' opacity='0.24'/%3E%3Cellipse cx='324' cy='383' rx='2.3' ry='1.8' fill='%238a5440' opacity='0.20'/%3E%3Cellipse cx='75' cy='10' rx='1.6' ry='1.2' fill='%238a5440' opacity='0.37'/%3E%3Cellipse cx='524' cy='51' rx='1.7' ry='1.4' fill='%238a5440' opacity='0.29'/%3E%3Cellipse cx='176' cy='66' rx='1.2' ry='1.0' fill='%238a5440' opacity='0.34'/%3E%3Cellipse cx='440' cy='18' rx='2.0' ry='1.9' fill='%238a5440' opacity='0.35'/%3E%3Cellipse cx='633' cy='3' rx='1.6' ry='1.2' fill='%238a5440' opacity='0.35'/%3E%3Cellipse cx='140' cy='285' rx='1.3' ry='1.2' fill='%238a5440' opacity='0.25'/%3E%3Cellipse cx='34' cy='156' rx='1.4' ry='1.3' fill='%238a5440' opacity='0.24'/%3E%3Cellipse cx='402' cy='220' rx='2.3' ry='1.8' fill='%238a5440' opacity='0.31'/%3E%3Cellipse cx='407' cy='294' rx='2.4' ry='1.9' fill='%238a5440' opacity='0.33'/%3E %3Cellipse cx='612' cy='96' rx='4.2' ry='3.8' fill='%235a3326' opacity='.75'/%3E %3Cellipse cx='611' cy='95' rx='2' ry='1.6' fill='%237a4a3a' opacity='.6'/%3E%3C/g%3E %3Cg fill='none' stroke='%236b4a3c' stroke-width='.45' stroke-linecap='round' opacity='.22'%3E%3Cpath d='M421,224 Q418,222 412,220'/%3E%3Cpath d='M254,397 Q250,397 250,395'/%3E%3Cpath d='M608,179 Q607,177 605,175'/%3E%3Cpath d='M414,156 Q410,153 409,152'/%3E%3Cpath d='M198,282 Q195,277 193,274'/%3E%3Cpath d='M308,195 Q303,190 302,186'/%3E%3Cpath d='M394,287 Q392,284 389,278'/%3E%3Cpath d='M534,344 Q531,342 529,336'/%3E%3Cpath d='M309,246 Q308,239 304,236'/%3E%3Cpath d='M250,125 Q248,121 246,121'/%3E%3Cpath d='M242,377 Q238,376 238,371'/%3E%3Cpath d='M563,82 Q560,79 556,77'/%3E%3Cpath d='M761,129 Q755,127 753,123'/%3E%3Cpath d='M160,239 Q159,237 154,235'/%3E%3Cpath d='M350,247 Q347,244 344,243'/%3E%3Cpath d='M151,384 Q148,383 142,381'/%3E%3Cpath d='M15,200 Q12,198 7,197'/%3E%3Cpath d='M6,218 Q3,218 -0,215'/%3E%3Cpath d='M296,54 Q294,48 291,45'/%3E%3Cpath d='M150,161 Q149,160 146,156'/%3E%3Cpath d='M740,353 Q734,354 732,350'/%3E%3Cpath d='M598,304 Q596,303 593,301'/%3E%3Cpath d='M496,188 Q494,185 493,182'/%3E%3Cpath d='M238,251 Q235,248 236,246'/%3E%3Cpath d='M542,76 Q538,74 538,73'/%3E%3Cpath d='M545,261 Q544,260 540,259'/%3E%3Cpath d='M327,276 Q323,274 322,270'/%3E%3Cpath d='M171,16 Q168,12 164,11'/%3E%3Cpath d='M568,198 Q564,197 559,193'/%3E%3Cpath d='M544,87 Q541,84 538,78'/%3E%3Cpath d='M776,156 Q775,149 772,146'/%3E%3Cpath d='M282,245 Q279,240 275,238'/%3E%3Cpath d='M745,214 Q745,212 742,209'/%3E%3Cpath d='M620,296 Q617,292 617,290'/%3E%3Cpath d='M143,216 Q139,211 139,210'/%3E%3Cpath d='M338,232 Q333,229 330,229'/%3E%3Cpath d='M742,209 Q739,205 739,202'/%3E%3Cpath d='M339,256 Q338,251 334,248'/%3E%3Cpath d='M344,151 Q342,149 339,147'/%3E%3Cpath d='M28,329 Q26,326 22,322'/%3E%3Cpath d='M795,151 Q793,149 791,148'/%3E%3Cpath d='M461,399 Q459,399 456,396'/%3E%3Cpath d='M386,22 Q382,19 378,16'/%3E%3Cpath d='M312,251 Q310,249 306,244'/%3E%3Cpath d='M300,100 Q299,95 295,92'/%3E%3Cpath d='M678,356 Q676,353 672,353'/%3E%3Cpath d='M665,106 Q662,102 661,100'/%3E%3Cpath d='M398,285 Q393,283 390,281'/%3E%3Cpath d='M295,77 Q293,76 290,75'/%3E%3Cpath d='M99,352 Q98,351 95,348'/%3E%3Cpath d='M355,200 Q354,197 352,194'/%3E%3Cpath d='M293,139 Q290,135 288,131'/%3E%3Cpath d='M179,316 Q174,313 171,313'/%3E%3Cpath d='M469,233 Q464,233 462,230'/%3E%3Cpath d='M262,131 Q258,129 257,129'/%3E%3Cpath d='M499,339 Q497,336 494,336'/%3E%3Cpath d='M324,304 Q320,300 316,300'/%3E%3Cpath d='M194,240 Q192,240 188,237'/%3E%3Cpath d='M416,265 Q412,266 410,263'/%3E%3Cpath d='M286,314 Q284,314 279,311'/%3E%3Cpath d='M464,73 Q464,71 462,68'/%3E%3Cpath d='M576,212 Q573,211 570,209'/%3E%3Cpath d='M311,320 Q307,318 305,318'/%3E%3Cpath d='M634,301 Q630,300 628,298'/%3E%3Cpath d='M354,93 Q350,90 346,86'/%3E%3Cpath d='M502,189 Q499,187 497,184'/%3E%3Cpath d='M244,132 Q239,128 234,127'/%3E%3Cpath d='M25,86 Q24,81 22,79'/%3E%3Cpath d='M520,180 Q518,176 516,173'/%3E%3Cpath d='M475,333 Q472,331 471,326'/%3E%3C/g%3E%3C/svg%3E");
+  --skin-scar: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='224' height='76' viewBox='0 0 224 76'%3E%3Cfilter id='s' x='-20%25' y='-60%25' width='140%25' height='220%25'%3E%3CfeGaussianBlur stdDeviation='4'/%3E%3C/filter%3E%3Cfilter id='s1' x='-50%25' y='-50%25' width='200%25' height='200%25'%3E%3CfeGaussianBlur stdDeviation='1.2'/%3E%3C/filter%3E%3Cpath d='M14,50 Q112,66 210,26' fill='none' stroke='%23c0574a' stroke-width='18' opacity='.28' filter='url(%23s)' stroke-linecap='round'/%3E%3Cpath d='M14,50 Q112,66 210,26' fill='none' stroke='%237a3027' stroke-width='6.5' opacity='.45' stroke-linecap='round' transform='translate(0 1.4)'/%3E%3Cpath d='M14,50 Q112,66 210,26' fill='none' stroke='%23c47466' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M14,50 Q112,66 210,26' fill='none' stroke='%23eab4a3' stroke-width='1.8' opacity='.85' stroke-linecap='round' transform='translate(0 -1.3)'/%3E%3Cpath d='M14,50 Q112,66 210,26' fill='none' stroke='%235e1c16' stroke-width='.9' opacity='.8'/%3E%3Cellipse cx='28.8' cy='60.2' rx='3.2' ry='2.6' fill='%23b24a3e' opacity='.35' filter='url(%23s1)'/%3E%3Ccircle cx='28.8' cy='60.2' r='1.4' fill='%234a1612'/%3E%3Cellipse cx='34.5' cy='44.7' rx='3.2' ry='2.6' fill='%23b24a3e' opacity='.35' filter='url(%23s1)'/%3E%3Ccircle cx='34.5' cy='44.7' r='1.4' fill='%234a1612'/%3E%3Cline x1='29.4' y1='61.1' x2='35.1' y2='45.6' stroke='%23000' stroke-opacity='.25' stroke-width='2.4' stroke-linecap='round'/%3E%3Cline x1='28.8' y1='60.2' x2='34.5' y2='44.7' stroke='%23241009' stroke-width='1.9' stroke-linecap='round'/%3E%3Cline x1='28.5' y1='59.9' x2='31.6' y2='52.4' stroke='%23fff' stroke-opacity='.18' stroke-width='.6' stroke-linecap='round'/%3E%3Cellipse cx='52.4' cy='62.1' rx='3.2' ry='2.6' fill='%23b24a3e' opacity='.35' filter='url(%23s1)'/%3E%3Ccircle cx='52.4' cy='62.1' r='1.4' fill='%234a1612'/%3E%3Cellipse cx='57.1' cy='46.3' rx='3.2' ry='2.6' fill='%23b24a3e' opacity='.35' filter='url(%23s1)'/%3E%3Ccircle cx='57.1' cy='46.3' r='1.4' fill='%234a1612'/%3E%3Cline x1='53.0' y1='63.0' x2='57.7' y2='47.2' stroke='%23000' stroke-opacity='.25' stroke-width='2.4' stroke-linecap='round'/%3E%3Cline x1='52.4' y1='62.1' x2='57.1' y2='46.3' stroke='%23241009' stroke-width='1.9' stroke-linecap='round'/%3E%3Cline x1='52.1' y1='61.8' x2='54.8' y2='54.2' stroke='%23fff' stroke-opacity='.18' stroke-width='.6' stroke-linecap='round'/%3E%3Cellipse cx='76.1' cy='62.5' rx='3.2' ry='2.6' fill='%23b24a3e' opacity='.35' filter='url(%23s1)'/%3E%3Ccircle cx='76.1' cy='62.5' r='1.4' fill='%234a1612'/%3E%3Cellipse cx='79.7' cy='46.4' rx='3.2' ry='2.6' fill='%23b24a3e' opacity='.35' filter='url(%23s1)'/%3E%3Ccircle cx='79.7' cy='46.4' r='1.4' fill='%234a1612'/%3E%3Cline x1='76.7' y1='63.4' x2='80.3' y2='47.3' stroke='%23000' stroke-opacity='.25' stroke-width='2.4' stroke-linecap='round'/%3E%3Cline x1='76.1' y1='62.5' x2='79.7' y2='46.4' stroke='%23241009' stroke-width='1.9' stroke-linecap='round'/%3E%3Cline x1='75.8' y1='62.2' x2='77.9' y2='54.5' stroke='%23fff' stroke-opacity='.18' stroke-width='.6' stroke-linecap='round'/%3E%3Cellipse cx='99.8' cy='61.3' rx='3.2' ry='2.6' fill='%23b24a3e' opacity='.35' filter='url(%23s1)'/%3E%3Ccircle cx='99.8' cy='61.3' r='1.4' fill='%234a1612'/%3E%3Cellipse cx='102.3' cy='45.0' rx='3.2' ry='2.6' fill='%23b24a3e' opacity='.35' filter='url(%23s1)'/%3E%3Ccircle cx='102.3' cy='45.0' r='1.4' fill='%234a1612'/%3E%3Cline x1='100.4' y1='62.2' x2='102.9' y2='45.9' stroke='%23000' stroke-opacity='.25' stroke-width='2.4' stroke-linecap='round'/%3E%3Cline x1='99.8' y1='61.3' x2='102.3' y2='45.0' stroke='%23241009' stroke-width='1.9' stroke-linecap='round'/%3E%3Cline x1='99.5' y1='61.0' x2='101.0' y2='53.2' stroke='%23fff' stroke-opacity='.18' stroke-width='.6' stroke-linecap='round'/%3E%3Cellipse cx='123.4' cy='58.5' rx='3.2' ry='2.6' fill='%23b24a3e' opacity='.35' filter='url(%23s1)'/%3E%3Ccircle cx='123.4' cy='58.5' r='1.4' fill='%234a1612'/%3E%3Cellipse cx='124.9' cy='42.1' rx='3.2' ry='2.6' fill='%23b24a3e' opacity='.35' filter='url(%23s1)'/%3E%3Ccircle cx='124.9' cy='42.1' r='1.4' fill='%234a1612'/%3E%3Cline x1='124.0' y1='59.4' x2='125.5' y2='43.0' stroke='%23000' stroke-opacity='.25' stroke-width='2.4' stroke-linecap='round'/%3E%3Cline x1='123.4' y1='58.5' x2='124.9' y2='42.1' stroke='%23241009' stroke-width='1.9' stroke-linecap='round'/%3E%3Cline x1='123.1' y1='58.2' x2='124.2' y2='50.3' stroke='%23fff' stroke-opacity='.18' stroke-width='.6' stroke-linecap='round'/%3E%3Cellipse cx='147.1' cy='54.1' rx='3.2' ry='2.6' fill='%23b24a3e' opacity='.35' filter='url(%23s1)'/%3E%3Ccircle cx='147.1' cy='54.1' r='1.4' fill='%234a1612'/%3E%3Cellipse cx='147.5' cy='37.6' rx='3.2' ry='2.6' fill='%23b24a3e' opacity='.35' filter='url(%23s1)'/%3E%3Ccircle cx='147.5' cy='37.6' r='1.4' fill='%234a1612'/%3E%3Cline x1='147.7' y1='55.0' x2='148.1' y2='38.5' stroke='%23000' stroke-opacity='.25' stroke-width='2.4' stroke-linecap='round'/%3E%3Cline x1='147.1' y1='54.1' x2='147.5' y2='37.6' stroke='%23241009' stroke-width='1.9' stroke-linecap='round'/%3E%3Cline x1='146.8' y1='53.8' x2='147.3' y2='45.9' stroke='%23fff' stroke-opacity='.18' stroke-width='.6' stroke-linecap='round'/%3E%3Cellipse cx='170.7' cy='48.1' rx='3.2' ry='2.6' fill='%23b24a3e' opacity='.35' filter='url(%23s1)'/%3E%3Ccircle cx='170.7' cy='48.1' r='1.4' fill='%234a1612'/%3E%3Cellipse cx='170.1' cy='31.6' rx='3.2' ry='2.6' fill='%23b24a3e' opacity='.35' filter='url(%23s1)'/%3E%3Ccircle cx='170.1' cy='31.6' r='1.4' fill='%234a1612'/%3E%3Cline x1='171.3' y1='49.0' x2='170.7' y2='32.5' stroke='%23000' stroke-opacity='.25' stroke-width='2.4' stroke-linecap='round'/%3E%3Cline x1='170.7' y1='48.1' x2='170.1' y2='31.6' stroke='%23241009' stroke-width='1.9' stroke-linecap='round'/%3E%3Cline x1='170.4' y1='47.8' x2='170.4' y2='39.9' stroke='%23fff' stroke-opacity='.18' stroke-width='.6' stroke-linecap='round'/%3E%3Cellipse cx='194.4' cy='40.5' rx='3.2' ry='2.6' fill='%23b24a3e' opacity='.35' filter='url(%23s1)'/%3E%3Ccircle cx='194.4' cy='40.5' r='1.4' fill='%234a1612'/%3E%3Cellipse cx='192.7' cy='24.1' rx='3.2' ry='2.6' fill='%23b24a3e' opacity='.35' filter='url(%23s1)'/%3E%3Ccircle cx='192.7' cy='24.1' r='1.4' fill='%234a1612'/%3E%3Cline x1='195.0' y1='41.4' x2='193.3' y2='25.0' stroke='%23000' stroke-opacity='.25' stroke-width='2.4' stroke-linecap='round'/%3E%3Cline x1='194.4' y1='40.5' x2='192.7' y2='24.1' stroke='%23241009' stroke-width='1.9' stroke-linecap='round'/%3E%3Cline x1='194.1' y1='40.2' x2='193.5' y2='32.3' stroke='%23fff' stroke-opacity='.18' stroke-width='.6' stroke-linecap='round'/%3E%3C/svg%3E");
+  --blood-drips-top: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='56' viewBox='0 0 360 56'%3E%3Cdefs%3E %3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='0'%3E %3Cstop offset='0' stop-color='%232b0303'/%3E%3Cstop offset='.38' stop-color='%237d0b0b'/%3E %3Cstop offset='.58' stop-color='%23a81616'/%3E%3Cstop offset='1' stop-color='%232b0303'/%3E%3C/linearGradient%3E %3ClinearGradient id='b' x1='0' y1='0' x2='0' y2='1'%3E %3Cstop offset='0' stop-color='%234a0505'/%3E%3Cstop offset='1' stop-color='%238e1010'/%3E%3C/linearGradient%3E %3C/defs%3E%3Cpath d='M9.0,0 C9.5,4.2 12.0,7.7 12.0,14.0 L16.0,14.0 C16.0,7.7 18.5,4.2 19.0,0 Z' fill='url(%23g)'/%3E%3Cpath d='M13.3,2.1 Q12.6,7.0 13.2,12.6' stroke='%23fff' stroke-opacity='.22' stroke-width='.8' fill='none'/%3E%3Cellipse cx='14.0' cy='15.7' rx='3.0' ry='3.4' fill='url(%23g)'/%3E%3Cellipse cx='12.9' cy='14.4' rx='0.8' ry='1.1' fill='%23fff' fill-opacity='.55'/%3E%3Cpath d='M40.0,0 C40.7,9.0 44.5,16.5 44.5,30.0 L49.5,30.0 C49.5,16.5 53.3,9.0 54.0,0 Z' fill='url(%23g)'/%3E%3Cpath d='M46.1,4.5 Q45.2,15.0 46.0,27.0' stroke='%23fff' stroke-opacity='.22' stroke-width='.8' fill='none'/%3E%3Cellipse cx='47.0' cy='32.2' rx='4.0' ry='4.5' fill='url(%23g)'/%3E%3Cellipse cx='45.6' cy='30.6' rx='1.0' ry='1.5' fill='%23fff' fill-opacity='.55'/%3E%3Cpath d='M86.0,0 C86.4,2.7 88.4,5.0 88.4,9.0 L91.6,9.0 C91.6,5.0 93.6,2.7 94.0,0 Z' fill='url(%23g)'/%3E%3Cpath d='M89.4,1.3 Q88.9,4.5 89.4,8.1' stroke='%23fff' stroke-opacity='.22' stroke-width='.8' fill='none'/%3E%3Cellipse cx='90.0' cy='10.4' rx='2.6' ry='2.9' fill='url(%23g)'/%3E%3Cellipse cx='89.1' cy='9.4' rx='0.7' ry='1.0' fill='%23fff' fill-opacity='.55'/%3E%3Cpath d='M118.0,0 C118.8,11.4 123.2,20.9 123.2,38.0 L128.8,38.0 C128.8,20.9 133.2,11.4 134.0,0 Z' fill='url(%23g)'/%3E%3Cpath d='M125.0,5.7 Q124.0,19.0 124.9,34.2' stroke='%23fff' stroke-opacity='.22' stroke-width='.8' fill='none'/%3E%3Cellipse cx='126.0' cy='40.5' rx='4.6' ry='5.2' fill='url(%23g)'/%3E%3Cellipse cx='124.4' cy='38.7' rx='1.2' ry='1.7' fill='%23fff' fill-opacity='.55'/%3E%3Cpath d='M166.0,0 C166.5,5.4 169.1,9.9 169.1,18.0 L172.9,18.0 C172.9,9.9 175.5,5.4 176.0,0 Z' fill='url(%23g)'/%3E%3Cpath d='M170.3,2.7 Q169.7,9.0 170.2,16.2' stroke='%23fff' stroke-opacity='.22' stroke-width='.8' fill='none'/%3E%3Cellipse cx='171.0' cy='19.8' rx='3.2' ry='3.6' fill='url(%23g)'/%3E%3Cellipse cx='169.9' cy='18.5' rx='0.8' ry='1.2' fill='%23fff' fill-opacity='.55'/%3E%3Cpath d='M206.0,0 C206.6,7.2 209.8,13.2 209.8,24.0 L214.2,24.0 C214.2,13.2 217.4,7.2 218.0,0 Z' fill='url(%23g)'/%3E%3Cpath d='M211.2,3.6 Q210.5,12.0 211.1,21.6' stroke='%23fff' stroke-opacity='.22' stroke-width='.8' fill='none'/%3E%3Cellipse cx='212.0' cy='26.0' rx='3.6' ry='4.0' fill='url(%23g)'/%3E%3Cellipse cx='210.7' cy='24.5' rx='0.9' ry='1.4' fill='%23fff' fill-opacity='.55'/%3E%3Cpath d='M246.0,0 C246.9,13.2 252.0,24.2 252.0,44.0 L258.0,44.0 C258.0,24.2 263.1,13.2 264.0,0 Z' fill='url(%23g)'/%3E%3Cpath d='M253.9,6.6 Q252.9,22.0 253.8,39.6' stroke='%23fff' stroke-opacity='.22' stroke-width='.8' fill='none'/%3E%3Cellipse cx='255.0' cy='46.8' rx='5.0' ry='5.6' fill='url(%23g)'/%3E%3Cellipse cx='253.2' cy='44.8' rx='1.3' ry='1.9' fill='%23fff' fill-opacity='.55'/%3E%3Cpath d='M293.5,0 C293.9,3.6 296.3,6.6 296.3,12.0 L299.7,12.0 C299.7,6.6 302.1,3.6 302.5,0 Z' fill='url(%23g)'/%3E%3Cpath d='M297.4,1.8 Q296.8,6.0 297.3,10.8' stroke='%23fff' stroke-opacity='.22' stroke-width='.8' fill='none'/%3E%3Cellipse cx='298.0' cy='13.5' rx='2.8' ry='3.1' fill='url(%23g)'/%3E%3Cellipse cx='297.0' cy='12.4' rx='0.7' ry='1.1' fill='%23fff' fill-opacity='.55'/%3E%3Cpath d='M326.5,0 C327.1,7.8 330.7,14.3 330.7,26.0 L335.3,26.0 C335.3,14.3 338.9,7.8 339.5,0 Z' fill='url(%23g)'/%3E%3Cpath d='M332.2,3.9 Q331.4,13.0 332.1,23.4' stroke='%23fff' stroke-opacity='.22' stroke-width='.8' fill='none'/%3E%3Cellipse cx='333.0' cy='28.1' rx='3.8' ry='4.3' fill='url(%23g)'/%3E%3Cellipse cx='331.7' cy='26.6' rx='1.0' ry='1.4' fill='%23fff' fill-opacity='.55'/%3E%3Cpath d='M0,0 L360,0 L360,7 Q360,7 346.5,8.0 Q333,8.9 321.5,7.8 Q310,6.6 295.0,6.8 Q280,7.1 267.5,8.6 Q255,10 245.0,8.2 Q235,6.4 223.5,7.6 Q212,8.8 198.5,8.4 Q185,7.9 167.5,7.2 Q150,6.5 138.0,8.2 Q126,9.8 113.0,8.6 Q100,7.4 85.0,6.8 Q70,6.2 58.5,7.8 Q47,9.5 38.5,9.1 Q30,8.6 15.0,7.8 L0,7 Z' fill='url(%23b)'/%3E%3Cpolyline points='0,6.4 30,8.0 47,8.9 70,5.6000000000000005 100,6.800000000000001 126,9.200000000000001 150,5.9 185,7.300000000000001 212,8.200000000000001 235,5.800000000000001 255,9.4 280,6.5 310,6.0 333,8.3 360,6.4' fill='none' stroke='%23fff' stroke-opacity='.14' stroke-width='.7'/%3E%3C/svg%3E");
+  --blood-drips-bottom: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='90' viewBox='0 0 360 90'%3E%3Cdefs%3E %3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='0'%3E %3Cstop offset='0' stop-color='%232b0303'/%3E%3Cstop offset='.38' stop-color='%237d0b0b'/%3E %3Cstop offset='.58' stop-color='%23a81616'/%3E%3Cstop offset='1' stop-color='%232b0303'/%3E%3C/linearGradient%3E %3ClinearGradient id='b' x1='0' y1='0' x2='0' y2='1'%3E %3Cstop offset='0' stop-color='%234a0505'/%3E%3Cstop offset='1' stop-color='%238e1010'/%3E%3C/linearGradient%3E %3C/defs%3E%3Cpath d='M13.0,0 C13.5,6.0 16.2,11.0 16.2,20.0 L19.8,20.0 C19.8,11.0 22.5,6.0 23.0,0 Z' fill='url(%23g)'/%3E%3Cpath d='M17.4,3.0 Q16.7,10.0 17.3,18.0' stroke='%23fff' stroke-opacity='.22' stroke-width='.8' fill='none'/%3E%3Cellipse cx='18.0' cy='21.8' rx='3.2' ry='3.6' fill='url(%23g)'/%3E%3Cellipse cx='16.9' cy='20.5' rx='0.8' ry='1.2' fill='%23fff' fill-opacity='.55'/%3E%3Cpath d='M44.0,0 C44.8,13.8 49.2,25.3 49.2,46.0 L54.8,46.0 C54.8,25.3 59.2,13.8 60.0,0 Z' fill='url(%23g)'/%3E%3Cpath d='M51.0,6.9 Q50.0,23.0 50.9,41.4' stroke='%23fff' stroke-opacity='.22' stroke-width='.8' fill='none'/%3E%3Cellipse cx='52' cy='47.7' rx='3.5' ry='3.8' fill='url(%23g)'/%3E%3Cg transform='translate(52 0)'%3E%3Cg%3E%3CanimateTransform attributeName='transform' type='translate' values='0 47.4;0 50.1;0 50.1;0 103.8' keyTimes='0;.7;.8;1' calcMode='spline' keySplines='.3 0 .5 1;0 0 1 1;.55 0 1 .6' dur='7s' begin='-1.5s' repeatCount='indefinite'/%3E%3Cg%3E%3CanimateTransform attributeName='transform' type='scale' values='.2;1;1 1.06;.85 1.25' keyTimes='0;.7;.8;1' dur='7s' begin='-1.5s' repeatCount='indefinite'/%3E%3Cellipse cx='0.0' cy='0.0' rx='4.6' ry='5.2' fill='url(%23g)'/%3E%3Cellipse cx='-1.6' cy='-1.8' rx='1.2' ry='1.7' fill='%23fff' fill-opacity='.55'/%3E%3C/g%3E%3C/g%3E%3C/g%3E%3Cpath d='M83.5,0 C84.0,3.9 86.4,7.2 86.4,13.0 L89.6,13.0 C89.6,7.2 92.0,3.9 92.5,0 Z' fill='url(%23g)'/%3E%3Cpath d='M87.4,1.9 Q86.9,6.5 87.4,11.7' stroke='%23fff' stroke-opacity='.22' stroke-width='.8' fill='none'/%3E%3Cellipse cx='88.0' cy='14.5' rx='2.8' ry='3.1' fill='url(%23g)'/%3E%3Cellipse cx='87.0' cy='13.4' rx='0.7' ry='1.1' fill='%23fff' fill-opacity='.55'/%3E%3Cpath d='M114.0,0 C114.7,10.2 118.6,18.7 118.6,34.0 L123.4,34.0 C123.4,18.7 127.3,10.2 128.0,0 Z' fill='url(%23g)'/%3E%3Cpath d='M120.2,5.1 Q119.3,17.0 120.0,30.6' stroke='%23fff' stroke-opacity='.22' stroke-width='.8' fill='none'/%3E%3Cellipse cx='121.0' cy='36.2' rx='4.0' ry='4.5' fill='url(%23g)'/%3E%3Cellipse cx='119.6' cy='34.6' rx='1.0' ry='1.5' fill='%23fff' fill-opacity='.55'/%3E%3Cpath d='M150.0,0 C151.0,17.4 156.7,31.9 156.7,58.0 L163.3,58.0 C163.3,31.9 169.0,17.4 170.0,0 Z' fill='url(%23g)'/%3E%3Cpath d='M158.8,8.7 Q157.7,29.0 158.7,52.2' stroke='%23fff' stroke-opacity='.22' stroke-width='.8' fill='none'/%3E%3Cellipse cx='160.0' cy='61.0' rx='5.4' ry='6.0' fill='url(%23g)'/%3E%3Cellipse cx='158.1' cy='58.8' rx='1.4' ry='2.1' fill='%23fff' fill-opacity='.55'/%3E%3Cpath d='M198.0,0 C198.5,6.6 201.1,12.1 201.1,22.0 L204.9,22.0 C204.9,12.1 207.5,6.6 208.0,0 Z' fill='url(%23g)'/%3E%3Cpath d='M202.3,3.3 Q201.7,11.0 202.2,19.8' stroke='%23fff' stroke-opacity='.22' stroke-width='.8' fill='none'/%3E%3Cellipse cx='203.0' cy='23.8' rx='3.3' ry='3.7' fill='url(%23g)'/%3E%3Cellipse cx='201.8' cy='22.5' rx='0.9' ry='1.3' fill='%23fff' fill-opacity='.55'/%3E%3Cpath d='M230.0,0 C230.8,12.0 235.3,22.0 235.3,40.0 L240.7,40.0 C240.7,22.0 245.2,12.0 246.0,0 Z' fill='url(%23g)'/%3E%3Cpath d='M237.1,6.0 Q236.1,20.0 236.9,36.0' stroke='%23fff' stroke-opacity='.22' stroke-width='.8' fill='none'/%3E%3Cellipse cx='238' cy='41.6' rx='3.4' ry='3.6' fill='url(%23g)'/%3E%3Cg transform='translate(238 0)'%3E%3Cg%3E%3CanimateTransform attributeName='transform' type='translate' values='0 41.4;0 44.0;0 44.0;0 103.2' keyTimes='0;.7;.8;1' calcMode='spline' keySplines='.3 0 .5 1;0 0 1 1;.55 0 1 .6' dur='9.5s' begin='-6s' repeatCount='indefinite'/%3E%3Cg%3E%3CanimateTransform attributeName='transform' type='scale' values='.2;1;1 1.06;.85 1.25' keyTimes='0;.7;.8;1' dur='9.5s' begin='-6s' repeatCount='indefinite'/%3E%3Cellipse cx='0.0' cy='0.0' rx='4.4' ry='4.9' fill='url(%23g)'/%3E%3Cellipse cx='-1.5' cy='-1.8' rx='1.1' ry='1.7' fill='%23fff' fill-opacity='.55'/%3E%3C/g%3E%3C/g%3E%3C/g%3E%3Cpath d='M273.0,0 C273.6,8.1 276.9,14.9 276.9,27.0 L281.1,27.0 C281.1,14.9 284.4,8.1 285.0,0 Z' fill='url(%23g)'/%3E%3Cpath d='M278.3,4.0 Q277.5,13.5 278.2,24.3' stroke='%23fff' stroke-opacity='.22' stroke-width='.8' fill='none'/%3E%3Cellipse cx='279.0' cy='29.0' rx='3.6' ry='4.0' fill='url(%23g)'/%3E%3Cellipse cx='277.7' cy='27.5' rx='0.9' ry='1.4' fill='%23fff' fill-opacity='.55'/%3E%3Cpath d='M309.0,0 C309.9,15.0 315.0,27.5 315.0,50.0 L321.0,50.0 C321.0,27.5 326.1,15.0 327.0,0 Z' fill='url(%23g)'/%3E%3Cpath d='M316.9,7.5 Q315.9,25.0 316.8,45.0' stroke='%23fff' stroke-opacity='.22' stroke-width='.8' fill='none'/%3E%3Cellipse cx='318.0' cy='52.8' rx='5.0' ry='5.6' fill='url(%23g)'/%3E%3Cellipse cx='316.2' cy='50.8' rx='1.3' ry='1.9' fill='%23fff' fill-opacity='.55'/%3E%3Cpath d='M342.5,0 C342.9,3.3 345.4,6.1 345.4,11.0 L348.6,11.0 C348.6,6.1 351.1,3.3 351.5,0 Z' fill='url(%23g)'/%3E%3Cpath d='M346.4,1.6 Q345.9,5.5 346.4,9.9' stroke='%23fff' stroke-opacity='.22' stroke-width='.8' fill='none'/%3E%3Cellipse cx='347.0' cy='12.5' rx='2.7' ry='3.0' fill='url(%23g)'/%3E%3Cellipse cx='346.1' cy='11.4' rx='0.7' ry='1.0' fill='%23fff' fill-opacity='.55'/%3E%3Cpath d='M0,0 L360,0 L360,3.5 Q360,3.5 350.0,3.3 Q340,3.1 329.0,4.2 Q318,5.3 306.5,4.5 Q295,3.8 278.5,3.3 Q262,2.9 250.0,4.0 Q238,5.0 229.0,4.7 Q220,4.4 205.0,3.8 Q190,3.2 175.0,4.3 Q160,5.4 150.0,4.2 Q140,3.0 125.0,3.5 Q110,4.1 95.0,3.4 Q80,2.8 66.0,4.0 Q52,5.2 38.0,4.9 Q24,4.6 12.0,4.0 L0,3.5 Z' fill='url(%23b)'/%3E%3Cpolyline points='0,2.9 24,3.9999999999999996 52,4.6000000000000005 80,2.1999999999999997 110,3.4999999999999996 140,2.4 160,4.800000000000001 190,2.6 220,3.8000000000000003 238,4.4 262,2.3 295,3.1999999999999997 318,4.7 340,2.5 360,2.9' fill='none' stroke='%23fff' stroke-opacity='.14' stroke-width='.7'/%3E%3C/svg%3E");
+  --blood-drips-still: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='90' viewBox='0 0 360 90'%3E%3Cdefs%3E %3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='0'%3E %3Cstop offset='0' stop-color='%232b0303'/%3E%3Cstop offset='.38' stop-color='%237d0b0b'/%3E %3Cstop offset='.58' stop-color='%23a81616'/%3E%3Cstop offset='1' stop-color='%232b0303'/%3E%3C/linearGradient%3E %3ClinearGradient id='b' x1='0' y1='0' x2='0' y2='1'%3E %3Cstop offset='0' stop-color='%234a0505'/%3E%3Cstop offset='1' stop-color='%238e1010'/%3E%3C/linearGradient%3E %3C/defs%3E%3Cpath d='M13.0,0 C13.5,6.0 16.2,11.0 16.2,20.0 L19.8,20.0 C19.8,11.0 22.5,6.0 23.0,0 Z' fill='url(%23g)'/%3E%3Cpath d='M17.4,3.0 Q16.7,10.0 17.3,18.0' stroke='%23fff' stroke-opacity='.22' stroke-width='.8' fill='none'/%3E%3Cellipse cx='18.0' cy='21.8' rx='3.2' ry='3.6' fill='url(%23g)'/%3E%3Cellipse cx='16.9' cy='20.5' rx='0.8' ry='1.2' fill='%23fff' fill-opacity='.55'/%3E%3Cpath d='M44.0,0 C44.8,13.8 49.2,25.3 49.2,46.0 L54.8,46.0 C54.8,25.3 59.2,13.8 60.0,0 Z' fill='url(%23g)'/%3E%3Cpath d='M51.0,6.9 Q50.0,23.0 50.9,41.4' stroke='%23fff' stroke-opacity='.22' stroke-width='.8' fill='none'/%3E%3Cellipse cx='52.0' cy='48.5' rx='4.6' ry='5.2' fill='url(%23g)'/%3E%3Cellipse cx='50.4' cy='46.7' rx='1.2' ry='1.7' fill='%23fff' fill-opacity='.55'/%3E%3Cpath d='M83.5,0 C84.0,3.9 86.4,7.2 86.4,13.0 L89.6,13.0 C89.6,7.2 92.0,3.9 92.5,0 Z' fill='url(%23g)'/%3E%3Cpath d='M87.4,1.9 Q86.9,6.5 87.4,11.7' stroke='%23fff' stroke-opacity='.22' stroke-width='.8' fill='none'/%3E%3Cellipse cx='88.0' cy='14.5' rx='2.8' ry='3.1' fill='url(%23g)'/%3E%3Cellipse cx='87.0' cy='13.4' rx='0.7' ry='1.1' fill='%23fff' fill-opacity='.55'/%3E%3Cpath d='M114.0,0 C114.7,10.2 118.6,18.7 118.6,34.0 L123.4,34.0 C123.4,18.7 127.3,10.2 128.0,0 Z' fill='url(%23g)'/%3E%3Cpath d='M120.2,5.1 Q119.3,17.0 120.0,30.6' stroke='%23fff' stroke-opacity='.22' stroke-width='.8' fill='none'/%3E%3Cellipse cx='121.0' cy='36.2' rx='4.0' ry='4.5' fill='url(%23g)'/%3E%3Cellipse cx='119.6' cy='34.6' rx='1.0' ry='1.5' fill='%23fff' fill-opacity='.55'/%3E%3Cpath d='M150.0,0 C151.0,17.4 156.7,31.9 156.7,58.0 L163.3,58.0 C163.3,31.9 169.0,17.4 170.0,0 Z' fill='url(%23g)'/%3E%3Cpath d='M158.8,8.7 Q157.7,29.0 158.7,52.2' stroke='%23fff' stroke-opacity='.22' stroke-width='.8' fill='none'/%3E%3Cellipse cx='160.0' cy='61.0' rx='5.4' ry='6.0' fill='url(%23g)'/%3E%3Cellipse cx='158.1' cy='58.8' rx='1.4' ry='2.1' fill='%23fff' fill-opacity='.55'/%3E%3Cpath d='M198.0,0 C198.5,6.6 201.1,12.1 201.1,22.0 L204.9,22.0 C204.9,12.1 207.5,6.6 208.0,0 Z' fill='url(%23g)'/%3E%3Cpath d='M202.3,3.3 Q201.7,11.0 202.2,19.8' stroke='%23fff' stroke-opacity='.22' stroke-width='.8' fill='none'/%3E%3Cellipse cx='203.0' cy='23.8' rx='3.3' ry='3.7' fill='url(%23g)'/%3E%3Cellipse cx='201.8' cy='22.5' rx='0.9' ry='1.3' fill='%23fff' fill-opacity='.55'/%3E%3Cpath d='M230.0,0 C230.8,12.0 235.3,22.0 235.3,40.0 L240.7,40.0 C240.7,22.0 245.2,12.0 246.0,0 Z' fill='url(%23g)'/%3E%3Cpath d='M237.1,6.0 Q236.1,20.0 236.9,36.0' stroke='%23fff' stroke-opacity='.22' stroke-width='.8' fill='none'/%3E%3Cellipse cx='238.0' cy='42.4' rx='4.4' ry='4.9' fill='url(%23g)'/%3E%3Cellipse cx='236.5' cy='40.7' rx='1.1' ry='1.7' fill='%23fff' fill-opacity='.55'/%3E%3Cpath d='M273.0,0 C273.6,8.1 276.9,14.9 276.9,27.0 L281.1,27.0 C281.1,14.9 284.4,8.1 285.0,0 Z' fill='url(%23g)'/%3E%3Cpath d='M278.3,4.0 Q277.5,13.5 278.2,24.3' stroke='%23fff' stroke-opacity='.22' stroke-width='.8' fill='none'/%3E%3Cellipse cx='279.0' cy='29.0' rx='3.6' ry='4.0' fill='url(%23g)'/%3E%3Cellipse cx='277.7' cy='27.5' rx='0.9' ry='1.4' fill='%23fff' fill-opacity='.55'/%3E%3Cpath d='M309.0,0 C309.9,15.0 315.0,27.5 315.0,50.0 L321.0,50.0 C321.0,27.5 326.1,15.0 327.0,0 Z' fill='url(%23g)'/%3E%3Cpath d='M316.9,7.5 Q315.9,25.0 316.8,45.0' stroke='%23fff' stroke-opacity='.22' stroke-width='.8' fill='none'/%3E%3Cellipse cx='318.0' cy='52.8' rx='5.0' ry='5.6' fill='url(%23g)'/%3E%3Cellipse cx='316.2' cy='50.8' rx='1.3' ry='1.9' fill='%23fff' fill-opacity='.55'/%3E%3Cpath d='M342.5,0 C342.9,3.3 345.4,6.1 345.4,11.0 L348.6,11.0 C348.6,6.1 351.1,3.3 351.5,0 Z' fill='url(%23g)'/%3E%3Cpath d='M346.4,1.6 Q345.9,5.5 346.4,9.9' stroke='%23fff' stroke-opacity='.22' stroke-width='.8' fill='none'/%3E%3Cellipse cx='347.0' cy='12.5' rx='2.7' ry='3.0' fill='url(%23g)'/%3E%3Cellipse cx='346.1' cy='11.4' rx='0.7' ry='1.0' fill='%23fff' fill-opacity='.55'/%3E%3Cpath d='M0,0 L360,0 L360,3.5 Q360,3.5 350.0,3.3 Q340,3.1 329.0,4.2 Q318,5.3 306.5,4.5 Q295,3.8 278.5,3.3 Q262,2.9 250.0,4.0 Q238,5.0 229.0,4.7 Q220,4.4 205.0,3.8 Q190,3.2 175.0,4.3 Q160,5.4 150.0,4.2 Q140,3.0 125.0,3.5 Q110,4.1 95.0,3.4 Q80,2.8 66.0,4.0 Q52,5.2 38.0,4.9 Q24,4.6 12.0,4.0 L0,3.5 Z' fill='url(%23b)'/%3E%3Cpolyline points='0,2.9 24,3.9999999999999996 52,4.6000000000000005 80,2.1999999999999997 110,3.4999999999999996 140,2.4 160,4.800000000000001 190,2.6 220,3.8000000000000003 238,4.4 262,2.3 295,3.1999999999999997 318,4.7 340,2.5 360,2.9' fill='none' stroke='%23fff' stroke-opacity='.14' stroke-width='.7'/%3E%3C/svg%3E");
+}
+
+/* ===  TL NOTICE === */
+.post-body blockquote.tl-notice {
+  position: relative;
+  margin: 0 0 2em 0;
+  padding: 1.2em 1.5em;
+  background-color: rgba(188, 167, 114, 0.06);
+  border: 1px dashed #bca772;
+  font-size: 0.92em;
+  line-height: 1.65;
+  color: #2b2b2b;
+  border-radius: 6px;
+}
+
+@media (prefers-color-scheme: dark) {
+  .post-body blockquote.tl-notice {
+    color: #e5dec9;
+    background-color: rgba(188, 167, 114, 0.08);
+  }
+}
+
+.post-body blockquote.tl-notice::before {
+  content: "📌 PLEASE READ";
+  display: block;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 0.72em;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #bca772;
+  margin-bottom: 0.5em;
+}
+
+.post-body blockquote.tl-note {
+  position: relative;
+  margin: 0 0 2em 0;
+  padding: 0.9em 1.25em 0.9em 1.4em;
+  background-color: rgba(188, 167, 114, 0.04);
+  border-top: 1px solid #bca772;
+  border-bottom: 1px solid #bca772;
+  font-size: 0.9em;
+  line-height: 1.6;
+  color: #333333;
+}
+
+@media (prefers-color-scheme: dark) {
+  .post-body blockquote.tl-note {
+    color: #e5dec9;
+    background-color: rgba(188, 167, 114, 0.06);
+  }
+}
+
+.post-body blockquote.tl-note::before {
+  content: "T/N:";
+  display: inline-block;
+  font-family: "JetBrains Mono", Consolas, monospace;
+  font-size: 0.75em;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #bca772;
+  margin-right: 0.5em;
+}
+
+.post-body blockquote.tl-note.alt {
+  position: relative;
+  margin: 0 0 2em 0;
+  padding: 1.25em 1.5em 1.1em 1.5em;
+  background-color: rgba(188, 167, 114, 0.07);
+  border: 1px solid rgba(188, 167, 114, 0.4);
+  border-left: 4px solid #bca772;
+  font-size: 0.92em;
+  line-height: 1.6;
+  color: #2e2e2e;
+  border-radius: 0 6px 6px 0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+}
+
+@media (prefers-color-scheme: dark) {
+  .post-body blockquote.tl-note.alt {
+    color: #e5dec9;
+    background-color: rgba(188, 167, 114, 0.09);
+    border-color: rgba(188, 167, 114, 0.3);
+    border-left-color: #bca772;
+  }
+}
+
+.post-body blockquote.tl-note.alt::before {
+  content: "T/N";
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: "JetBrains Mono", Consolas, monospace;
+  font-size: 0.72em;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #bca772;
+  margin-bottom: 0.6em;
+}
+
+/* === [QUOTE TYPE] CONTENT WARNING (tl-note.warning, ch 135) === */
+/* Same box as the T/N banner, in a muted blood-red instead of gold. Markup: <blockquote class="tl-note warning"> right under the chapter title. */
+.post-body blockquote.tl-note.warning {
+  position: relative;
+  margin: 0 0 2em 0;
+  padding: 1.1em 1.5em 1.1em 1.5em;
+  background-color: rgba(168, 58, 48, 0.06);
+  border: 1px solid rgba(168, 58, 48, 0.35);
+  border-left: 4px solid #a83a30;
+  font-size: 0.92em;
+  line-height: 1.6;
+  color: #2e2e2e;
+  border-radius: 0 6px 6px 0;
+}
+
+@media (prefers-color-scheme: dark) {
+  .post-body blockquote.tl-note.warning {
+    color: #e5dec9;
+    background-color: rgba(190, 70, 58, 0.09);
+    border-color: rgba(190, 70, 58, 0.35);
+    border-left-color: #c0483c;
+  }
+}
+
+.post-body blockquote.tl-note.warning::before {
+  content: "CONTENT WARNING";
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: "JetBrains Mono", Consolas, monospace;
+  font-size: 0.72em;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #a83a30;
+  margin-bottom: 0.6em;
+}
+
+@media (prefers-color-scheme: dark) {
+  .post-body blockquote.tl-note.warning::before {
+    color: #d4665a;
+  }
+}
+
+/* === [QUOTE TYPE] HUMAN-SKIN TEXTS === */
+.post-body blockquote.book.skin {
+  position: relative;
+  margin: 2.5em 0 5em;
+  padding: 3.2em 2.2em 2em;
+  background-color: #e2b49c;
+  background-image:
+    var(--blood-drips-top), var(--skin-scar), var(--skin-marks),
+    var(--skin-veins),
+    radial-gradient(ellipse at 30% 22%,
+      rgba(255, 236, 222, 0.35),
+      transparent 55%),
+    radial-gradient(ellipse at 50% 120%,
+      rgba(150, 60, 50, 0.28),
+      transparent 60%),
+    var(--skin-mottle), var(--skin-micro);
+  background-repeat:
+    repeat-x, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat,
+    repeat;
+  background-position:
+    left top,
+    right 6% bottom 12%,
+    center,
+    center,
+    center,
+    center,
+    center,
+    left top;
+  background-size:
+    360px 56px,
+    224px 76px,
+    cover,
+    cover,
+    100% 100%,
+    100% 100%,
+    cover,
+    256px 256px;
+  border: none;
+  border-radius: 14px 22px 12px 26px / 20px 12px 24px 14px;
+  outline: 2px dashed rgba(70, 25, 18, 0.55);
+  outline-offset: -10px;
+  box-shadow:
+    inset 0 0 0 1px rgba(90, 40, 30, 0.35),
+    inset 0 0 45px rgba(110, 35, 25, 0.5),
+    inset 0 -12px 30px rgba(80, 20, 15, 0.35),
+    0 10px 28px rgba(0, 0, 0, 0.45);
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 0.96em;
+  font-style: normal;
+  line-height: 1.85;
+  color: #3a1410;
+  text-shadow: 0 1px 0 rgba(255, 230, 215, 0.35);
+}
+
+.post-body blockquote.book.skin::after {
+  content: "";
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  top: calc(100% - 2px);
+  height: 90px;
+  background-image: var(--blood-drips-bottom);
+  background-repeat: repeat-x;
+  background-position: left top;
+  background-size: 360px 90px;
+  pointer-events: none;
+  z-index: 2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .post-body blockquote.book.skin::after {
+    background-image: var(--blood-drips-still);
+  }
+}
+
+/* no-blood: the same skin without the drips, class "book skin no-blood" on the blockquote */
+.post-body blockquote.book.skin.no-blood {
+  margin-bottom: 2.5em;
+  padding-top: 2.2em;
+  background-image:
+    var(--skin-scar), var(--skin-marks), var(--skin-veins),
+    radial-gradient(ellipse at 30% 22%,
+      rgba(255, 236, 222, 0.35),
+      transparent 55%),
+    radial-gradient(ellipse at 50% 120%,
+      rgba(150, 60, 50, 0.28),
+      transparent 60%),
+    var(--skin-mottle), var(--skin-micro);
+  background-repeat:
+    no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, repeat;
+  background-position:
+    right 6% bottom 2%,
+    center,
+    center,
+    center,
+    center,
+    center,
+    left top;
+  background-size:
+    224px 76px,
+    cover,
+    cover,
+    100% 100%,
+    100% 100%,
+    cover,
+    256px 256px;
+}
+
+.post-body blockquote.book.skin.no-blood::after {
+  content: none;
+}
+
+/* Hides the old SVG drip div elements in posts made with the previous version */
+.post-body blockquote.book.skin .blood-drips-top,
+.post-body blockquote.book.skin .blood-drips-bottom {
+  display: none;
+}
+
+/** [QUOTE TYPE] BUREAU CASE SCROLL **/
+.post-body blockquote.scroll {
+  position: relative;
+  margin: 2.4em 0.7em;
+  padding: 1.6em 1.8em 1.5em;
+  text-align: left;
+  color: #3a2a1a;
+  /* dark ink */
+  font-family: Lora, Georgia, serif;
+  font-size: 0.98em;
+  font-style: normal;
+  /* fix: themes often italicize blockquotes */
+  line-height: 1.75;
+  background-color: #e8dcc0;
+  /* parchment */
+  background-image:
+    radial-gradient(ellipse at center,
+      rgba(255, 250, 235, 0.35),
+      transparent 70%),
+    repeating-linear-gradient(0deg,
+      rgba(120, 90, 50, 0.035) 0 2px,
+      transparent 2px 6px);
+  border-left: 1px solid rgba(110, 80, 45, 0.35);
+  border-right: 1px solid rgba(110, 80, 45, 0.35);
+  box-shadow:
+    inset 0 0 28px rgba(110, 75, 35, 0.35),
+    /* browned edges */
+    0 4px 14px rgba(0, 0, 0, 0.35);
+}
+
+.post-body blockquote.scroll p {
+  margin: 0;
+  color: #3a2a1a;
+  font-family: Lora, Georgia, serif;
+}
+
+.post-body blockquote.scroll p+p {
+  margin-top: 0.6em;
+}
+
+/* wooden rods, top and bottom */
+.post-body blockquote.scroll::before,
+.post-body blockquote.scroll::after {
+  content: "";
+  position: absolute;
+  left: -0.7em;
+  right: -0.7em;
+  height: 11px;
+  border-radius: 6px;
+  background: linear-gradient(180deg, #7a5233 0%, #4a2f1b 55%, #2e1c10 100%);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.45);
+}
+
+/* fix: the auto values stop a theme's own blockquote::before/::after offsets from stretching the rods */
+.post-body blockquote.scroll::before {
+  top: -6px;
+  bottom: auto;
+}
+
+.post-body blockquote.scroll::after {
+  bottom: -6px;
+  top: auto;
+}
+
+/* record header: date, place, tier */
+.post-body blockquote.scroll p.meta {
+  margin-bottom: 0.8em;
+  padding-bottom: 0.5em;
+  border-bottom: 3px double rgba(90, 60, 30, 0.45);
+  font-size: 0.82em;
+  letter-spacing: 0.08em;
+  font-variant: small-caps;
+  color: #5c4026;
+}
+
+/* the dead envoys' names, the "tier" line, or anything the record emphasizes */
+.post-body blockquote.scroll .ink-red {
+  color: #8b1e14;
+  /* cinnabar annotation */
+}
+
+/* gap marker for skipped text, e.g. a paragraph with class gap holding …… */
+.post-body blockquote.scroll p.gap {
+  text-align: center;
+  letter-spacing: 0.4em;
+  color: rgba(58, 42, 26, 0.55);
+}
+
+/* optional: dried blood spatter (the ch 17 archive room) */
+.post-body blockquote.scroll.stained {
+  background-image:
+    radial-gradient(circle at 88% 18%,
+      rgba(95, 20, 12, 0.28) 0 14px,
+      transparent 15px),
+    radial-gradient(circle at 92% 26%,
+      rgba(95, 20, 12, 0.22) 0 5px,
+      transparent 6px),
+    radial-gradient(circle at 12% 82%,
+      rgba(95, 20, 12, 0.18) 0 9px,
+      transparent 10px),
+    radial-gradient(ellipse at center,
+      rgba(255, 250, 235, 0.35),
+      transparent 70%),
+    repeating-linear-gradient(0deg,
+      rgba(120, 90, 50, 0.035) 0 2px,
+      transparent 2px 6px);
+}
+
+/* markup: a dl with class entry, holding a dt label and a dd value */
+.post-body blockquote.scroll.roster .entry {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  column-gap: 1em;
+  row-gap: 0.15em;
+  margin: 0;
+  /* fix: a dl has 1em default margins */
+  padding: 0.6em 0;
+  border-bottom: 1px dashed rgba(90, 60, 30, 0.35);
+}
+
+.post-body blockquote.scroll.roster .entry:last-child {
+  border-bottom: none;
+}
+
+.post-body blockquote.scroll.roster .entry dt {
+  font-variant: small-caps;
+  letter-spacing: 0.05em;
+  color: #5c4026;
+}
+
+.post-body blockquote.scroll.roster .entry dd {
+  margin: 0;
+}
+
+/* phones: pull the rods in a little */
+@media (max-width: 600px) {
+  .post-body blockquote.scroll {
+    margin: 2.2em 0.4em;
+    padding: 1.3em 1.2em;
+  }
+
+  .post-body blockquote.scroll::before,
+  .post-body blockquote.scroll::after {
+    left: -0.4em;
+    right: -0.4em;
+  }
+}
+
+/* === [QUOTE TYPE] BUREAU PERSONNEL ROSTER (LEDGER) === */
+/* fix: :not(.scroll) keeps these rules off the case scroll's blockquote with classes scroll roster */
+.post-body blockquote.roster:not(.scroll) {
+  position: relative;
+  margin: 2em 0;
+  padding: 0;
+  text-align: left;
+  background-color: #efe6d2;
+  /* aged ledger paper */
+  border: 1px solid #8b2a1e;
+  outline: 3px double rgba(139, 42, 30, 0.55);
+  /* double red frame */
+  outline-offset: 3px;
+  box-shadow:
+    0 4px 14px rgba(0, 0, 0, 0.35),
+    inset 0 0 22px rgba(120, 80, 40, 0.18);
+  color: #2f2418;
+  font-family: Lora, Georgia, serif;
+  font-size: 0.95em;
+  font-style: normal;
+  /* fix: themes often italicize blockquotes */
+  overflow-x: auto;
+  /* fix: wide tables scroll inside the frame */
+}
+
+/* fix: hide any quote mark your theme draws on blockquotes */
+.post-body blockquote.roster:not(.scroll)::before,
+.post-body blockquote.roster:not(.scroll)::after {
+  content: none;
+}
+
+.post-body blockquote.roster:not(.scroll) p {
+  margin: 0;
+  font-family: Lora, Georgia, serif;
+  color: #2f2418;
+}
+
+/* header band: the roster's title */
+.post-body blockquote.roster .roster-title {
+  padding: 0.6em 1em;
+  text-align: center;
+  font-variant: small-caps;
+  letter-spacing: 0.12em;
+  font-size: 0.9em;
+  color: #ffa038 !important;
+  background: #7a2318;
+  /* cinnabar band */
+}
+
+/* the table */
+.post-body blockquote.roster table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92em;
+}
+
+.post-body blockquote.roster th,
+.post-body blockquote.roster td {
+  padding: 0.45em 0.7em;
+  border-right: 1px solid rgba(139, 42, 30, 0.45);
+  /* red ruled columns */
+  border-bottom: 1px solid rgba(139, 42, 30, 0.25);
+  vertical-align: top;
+  color: #2f2418;
+}
+
+.post-body blockquote.roster th:last-child,
+.post-body blockquote.roster td:last-child {
+  border-right: none;
+}
+
+.post-body blockquote.roster th {
+  font-weight: normal;
+  font-variant: small-caps;
+  letter-spacing: 0.06em;
+  color: #7a2318;
+  border-bottom: 2px solid rgba(139, 42, 30, 0.6);
+  background: rgba(139, 42, 30, 0.05);
+}
+
+.post-body blockquote.roster tr:last-child td {
+  border-bottom: none;
+}
+
+/* deceased: name struck through faintly, small red seal after it */
+.post-body blockquote.roster tr.dead td.name {
+  text-decoration: line-through;
+  text-decoration-color: rgba(139, 30, 20, 0.6);
+}
+
+.post-body blockquote.roster tr.dead td.name::after {
+  content: "DECEASED";
+  /* "deceased" */
+  display: inline-block;
+  /* inline-block also keeps the strike-through off the seal */
+  margin-left: 0.45em;
+  padding: 0 0.25em;
+  font-size: 0.8em;
+  line-height: 1.3;
+  color: #9b1c12;
+  border: 1.5px solid #9b1c12;
+  border-radius: 2px;
+  transform: rotate(-8deg);
+}
+
+/* an entry the narration lingers on (e.g. a key name) */
+.post-body blockquote.roster tr.highlight td {
+  background: rgba(188, 167, 114, 0.18);
+}
+
+.post-body blockquote.roster tr.highlight td[data-th="Entered the bureau"] {
+  width: 12%;
+}
+
+.post-body blockquote.roster tr.highlight td[data-th="Died aged"] {
+  width: 9%;
+}
+
+.post-body blockquote.roster tr.highlight td[data-th="Cause of death"] {
+  width: 23%;
+}
+
+.post-body blockquote.roster tr.highlight td[data-th="Remarks"] {
+  width: 22%;
+}
+
+/* gap row for skipped entries */
+.post-body blockquote.roster tr.gap td {
+  text-align: center;
+  letter-spacing: 0.4em;
+  color: rgba(47, 36, 24, 0.5);
+}
+
+/* phones and narrow screens: stack each row into a card */
+@media (max-width: 720px) {
+  .post-body blockquote.roster:not(.scroll) {
+    margin-left: 6px;
+    margin-right: 6px;
+    /* room for the outer red frame */
+    overflow-x: visible;
+  }
+
+  /* fix: every table part becomes a plain block, so the browser doesn't keep laying it out as a table */
+  .post-body blockquote.roster table,
+  .post-body blockquote.roster tbody,
+  .post-body blockquote.roster tr {
+    display: block;
+    width: auto;
+  }
+
+  .post-body blockquote.roster thead {
+    display: none;
+  }
+
+  .post-body blockquote.roster tr {
+    padding: 0.55em 0.8em;
+    border-bottom: 1px dashed rgba(139, 42, 30, 0.4);
+  }
+
+  /* fix: no dashed line against the frame */
+  .post-body blockquote.roster tr:last-child {
+    border-bottom: none;
+  }
+
+  /* fix: the column widths set for the desktop table would squeeze each stacked line */
+  .post-body blockquote.roster td,
+  .post-body blockquote.roster tr.highlight td[data-th] {
+    width: auto;
+  }
+
+  .post-body blockquote.roster td {
+    display: grid;
+    grid-template-columns: minmax(5.5em, 34%) 1fr;
+    column-gap: 0.6em;
+    border: none;
+    padding: 0.2em 0;
+    overflow-wrap: anywhere;
+  }
+
+  .post-body blockquote.roster td::before {
+    content: attr(data-th);
+    font-variant: small-caps;
+    line-height: 1.35;
+    color: #7a2318;
+  }
+
+  /* the highlight covers the whole card instead of each line */
+  .post-body blockquote.roster tr.highlight {
+    background: rgba(188, 167, 114, 0.18);
+  }
+
+  .post-body blockquote.roster tr.highlight td {
+    background: none;
+  }
+
+  /* fix: the name cell stays inline so the 亡 seal sits beside the name, and the inline-block
+     label is skipped by the strike-through (in a grid, the label would be crossed out too) */
+  .post-body blockquote.roster td.name {
+    display: block;
+  }
+
+  .post-body blockquote.roster td.name::before {
+    display: inline-block;
+    width: 34%;
+    min-width: 5.5em;
+    margin-right: 0.6em;
+    vertical-align: top;
+  }
+
+  /* fix: the gap row has no label, so center it across the full width */
+  .post-body blockquote.roster tr.gap td {
+    display: block;
+  }
+
+  .post-body blockquote.roster tr.gap td::before {
+    content: none;
+  }
+}
+
+/* === [QUOTE TYPE] GHOST-BOUND REGISTERS === */
+.post-body blockquote.register {
+  position: relative;
+  margin: 2em 0;
+  padding: 1.2em 1.4em 1.3em;
+  text-align: left;
+  font-family: Lora, Georgia, serif;
+  font-size: 0.95em;
+  font-style: normal;
+  /* fix: themes often italicize blockquotes */
+  line-height: 1.7;
+  border-radius: 3px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+}
+
+/* fix: hide any quote mark your theme draws on blockquotes (the jade stripe below still shows) */
+.post-body blockquote.register::before,
+.post-body blockquote.register::after {
+  content: none;
+}
+
+.post-body blockquote.register p {
+  margin: 0;
+  font-family: Lora, Georgia, serif;
+}
+
+.post-body blockquote.register p+p {
+  margin-top: 0.5em;
+}
+
+/* small caption: which book this is */
+.post-body blockquote.register .reg-title {
+  margin-bottom: 0.8em;
+  font-size: 0.75em;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+
+/* names laid out in vertical columns, read right to left, like a real register */
+.post-body blockquote.register .names {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: 0.4em 1.1em;
+  padding: 0.6em 0.2em;
+}
+
+.post-body blockquote.register .names .name {
+  writing-mode: vertical-rl;
+  letter-spacing: 0.15em;
+  font-size: 1.05em;
+  padding: 0.3em 0.15em;
+}
+
+/* English names read better horizontally; add class "horizontal" to .names */
+/* fix: align-items keeps each name (and its .focus outline) to the name's own width */
+.post-body blockquote.register .names.horizontal {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.25em;
+}
+
+.post-body blockquote.register .names.horizontal .name {
+  writing-mode: horizontal-tb;
+  letter-spacing: 0.05em;
+}
+
+/* --- Jade book: the Soul-Life Register --- */
+.post-body blockquote.register.jade {
+  color: #e6f2ea;
+  background:
+    radial-gradient(ellipse at 30% 20%,
+      rgba(255, 255, 255, 0.1),
+      transparent 60%),
+    linear-gradient(160deg, #2f6b52 0%, #1d4a38 55%, #143428 100%);
+  border: 1px solid rgba(160, 220, 190, 0.35);
+}
+
+.post-body blockquote.register.jade p,
+.post-body blockquote.register.jade .name {
+  color: #e6f2ea;
+}
+
+.post-body blockquote.register.jade .reg-title {
+  color: #e8a090;
+}
+
+/* cinnabar */
+.post-body blockquote.register.jade::after {
+  /* talisman stripe */
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0.8em;
+  width: 4px;
+  background: repeating-linear-gradient(180deg,
+      #b3261e 0 10px,
+      transparent 10px 16px);
+  opacity: 0.55;
+}
+
+/* --- Red book: the One-Name Register (a cursed object: dried-blood red gone almost black, cold to the touch) --- */
+.post-body blockquote.register.red {
+  color: #e8d6cc;
+  background:
+    radial-gradient(ellipse at center,
+      transparent 45%,
+      rgba(0, 0, 0, 0.55) 100%),
+    linear-gradient(160deg, #4a1510 0%, #2e0c09 60%, #180605 100%);
+  border: 1px solid rgba(150, 70, 60, 0.3);
+  box-shadow:
+    0 4px 16px rgba(0, 0, 0, 0.55),
+    0 0 16px rgba(140, 185, 215, 0.12);
+}
+
+.post-body blockquote.register.red p,
+.post-body blockquote.register.red .name {
+  color: #e8d6cc;
+}
+
+.post-body blockquote.register.red .reg-title {
+  color: #b98a72;
+}
+
+/* --- Ghost cart's book (鬼册, ch 89–92, 96, 115–120, 364, 677). Held by the green-robed ghost driver: a thin booklet, cold to the
+   touch (ch 247), pages blank until a name shows; the name seeps blood when its target is near (ch 116). The raws give no
+   colour or cover, so this stays a plain, ashen, thread-bound booklet. --- */
+.post-body blockquote.register.ghost {
+  color: #1c1814;
+  padding-left: 2.1em;
+  background:
+    radial-gradient(ellipse at center, transparent 55%, rgba(0, 0, 0, 0.45) 100%),
+    linear-gradient(175deg, #a9a59b 0%, #979388 60%, #7f7b71 100%);
+  border: 1px solid rgba(40, 36, 32, 0.6);
+  box-shadow: inset 0 0 20px rgba(190, 210, 225, 0.3), 0 0 14px rgba(140, 185, 215, 0.15), 0 4px 16px rgba(0, 0, 0, 0.5);
+}
+.post-body blockquote.register.ghost p,
+.post-body blockquote.register.ghost .name {
+  color: #1c1814;
+  text-shadow: 0 0 1.5px rgba(20, 16, 12, 0.5);
+}
+.post-body blockquote.register.ghost .reg-title { color: #5a544a; }
+.post-body blockquote.register.ghost .name.blood { color: #6b0d08 !important; text-shadow: 0 0 4px rgba(150, 15, 8, 0.5); }
+.post-body blockquote.register.ghost .name.vanished { border-color: rgba(40, 30, 20, 0.35); }
+.post-body blockquote.register.ghost .name.focus { outline-color: rgba(60, 40, 30, 0.5); }
+
+/* Look variations: add the look's class next to the book's, e.g. class="register jade slips" */
+
+/* Jade book, "slips": the register as jade slips strung on silk cords (玉册), one name per slip */
+.post-body blockquote.register.jade.slips {
+  background:
+    radial-gradient(ellipse at 50% 0%,
+      rgba(120, 180, 150, 0.12),
+      transparent 60%),
+    linear-gradient(180deg, #15201c 0%, #0c1310 100%);
+  /* dark silk the slips rest on */
+  border: 1px solid rgba(120, 180, 150, 0.25);
+}
+
+.post-body blockquote.register.jade.slips::after {
+  content: none;
+}
+
+/* no talisman stripe on this look */
+.post-body blockquote.register.jade.slips .names {
+  position: relative;
+  width: fit-content;
+  /* the cords span the slips only */
+  max-width: 100%;
+  margin: 0 auto;
+  gap: 0.8em 0.35em;
+  padding: 0.8em 0.9em;
+}
+
+.post-body blockquote.register.jade.slips .names::before,
+.post-body blockquote.register.jade.slips .names::after {
+  /* two red silk cords binding the slips */
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 3px;
+  z-index: 2;
+  background: repeating-linear-gradient(90deg, #a8321f 0 6px, #7a1e12 6px 9px);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.6);
+}
+
+.post-body blockquote.register.jade.slips .names::before {
+  top: 1.75em;
+}
+
+.post-body blockquote.register.jade.slips .names::after {
+  bottom: 1.75em;
+}
+
+.post-body blockquote.register.jade.slips .names .name {
+  min-height: 8.5em;
+  /* slip length */
+  padding: 1.6em 0.5em;
+  text-align: center;
+  border-radius: 3px;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='300'%3E %3Cfilter id='j' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E %3CfeTurbulence type='fractalNoise' baseFrequency='.035 .012' numOctaves='4' seed='5'/%3E %3CfeColorMatrix values='0 0 0 0 .78 0 0 0 0 .93 0 0 0 0 .84 1.3 0 0 0 -.58'/%3E%3C/filter%3E %3Cfilter id='v' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E %3CfeTurbulence type='turbulence' baseFrequency='.02 .006' numOctaves='2' seed='9'/%3E %3CfeColorMatrix values='0 0 0 0 .05 0 0 0 0 .22 0 0 0 0 .14 -6 0 0 0 .3'/%3E%3C/filter%3E %3Crect width='100%25' height='100%25' filter='url(%23j)'/%3E%3Crect width='100%25' height='100%25' filter='url(%23v)'/%3E%3C/svg%3E") center / 100% 100%,
+    /* clouding and veins in the stone */
+    linear-gradient(90deg,
+      #1f4a37,
+      #3f7a5e 30%,
+      #528c6f 48%,
+      #366b53 72%,
+      #1c4433);
+  box-shadow:
+    inset 0 0 6px rgba(0, 40, 20, 0.6),
+    0 2px 5px rgba(0, 0, 0, 0.5);
+  color: #f2e3a6;
+  /* gold-filled incised characters */
+  text-shadow:
+    0 -1px 0 rgba(0, 30, 15, 0.85),
+    0 1px 0 rgba(255, 255, 255, 0.15);
+}
+
+.post-body blockquote.register.jade.slips .names .name.vanished {
+  text-shadow: none;
+  opacity: 0.55;
+}
+
+/* Red book, "silk": a 帛书 silk scroll unrolled on the red cover cloth, names in ruled columns (乌丝栏).
+   Han books were slips or silk, never folded albums (经折装 is Tang). */
+.post-body blockquote.register.red.silk .names {
+  gap: 0;
+  padding: 0;
+  margin: 0.2em 0 0.9em;
+  background:
+    repeating-linear-gradient(270deg, transparent 0 calc(2.4em - 1px), rgba(40, 20, 10, 0.55) calc(2.4em - 1px) 2.4em),
+    /* inked column rules */
+    linear-gradient(180deg, #ecdcb4, #e0cd9f);
+  /* pale raw silk */
+  border-top: 3px solid #5a3a20;
+  border-bottom: 3px solid #5a3a20;
+  /* the roller ends */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.55);
+}
+
+.post-body blockquote.register.red.silk .names .name {
+  display: grid;
+  place-content: center;
+  width: calc(2.4em / 1.05);
+  /* one column (names are set at 1.05em) */
+  min-height: 7.5em;
+  padding: 0.9em 0;
+  color: #2a1810;
+  text-shadow: none;
+}
+
+.post-body blockquote.register.red.silk .names .name.vanished {
+  border: none;
+}
+
+/* Name states */
+.post-body blockquote.register .name.blood {
+  /* name appears blood-red (ch 678) */
+  color: #d0281c !important;
+  text-shadow: 0 0 6px rgba(200, 30, 20, 0.55);
+}
+
+.post-body blockquote.register .name.fading {
+  /* writing growing faint (ch 94–97) */
+  opacity: 0.35;
+  filter: blur(0.4px);
+}
+
+.post-body blockquote.register .name.vanished {
+  /* name gone: an empty slot (add aria-hidden="true" in the HTML) */
+  color: transparent !important;
+  text-shadow: none;
+  border: 1px dashed currentColor;
+  border-color: rgba(255, 255, 255, 0.25);
+  min-width: 1.4em;
+}
+
+.post-body blockquote.register .name.struck {
+  /* ticked off with a red brush stroke */
+  text-decoration: line-through;
+  text-decoration-color: #c4271b;
+  text-decoration-thickness: 2px;
+}
+
+.post-body blockquote.register .name.focus {
+  /* the name the scene is about */
+  outline: 1px solid rgba(232, 201, 138, 0.6);
+  outline-offset: 2px;
+}
+
+/* Lore: Soul-Life Register (jade). Every bureau member signs it with a blood pact (ch 5) */
+/* A bloody thumbprint under each name. To turn the prints off, delete this rule. */
+.post-body blockquote.register.jade .names .name::after {
+  content: "";
+  display: inline-block;
+  width: 1em;
+  height: 1.3em;
+  margin-inline-start: 0.35em;
+  vertical-align: middle;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 52'%3E %3Cdefs%3E%3Cfilter id='f' x='-20%25' y='-20%25' width='140%25' height='140%25'%3E %3CfeTurbulence type='fractalNoise' baseFrequency='.25' numOctaves='2' seed='4' result='n'/%3E %3CfeDisplacementMap in='SourceGraphic' in2='n' scale='3.2' xChannelSelector='R' yChannelSelector='G'/%3E%3C/filter%3E %3CclipPath id='c'%3E%3Cellipse cx='20' cy='26' rx='17' ry='23'/%3E%3C/clipPath%3E%3C/defs%3E %3Cg filter='url(%23f)' clip-path='url(%23c)'%3E %3Cellipse cx='20' cy='26' rx='17' ry='23' fill='%238e1410' fill-opacity='.35'/%3E %3Cg fill='none' stroke='%238e1410' stroke-width='1.6' stroke-opacity='.9'%3E%3Cellipse cx='20' cy='25.0' rx='3.0' ry='4.0' /%3E%3Cellipse cx='20' cy='25.6' rx='5.1' ry='6.7' /%3E%3Cellipse cx='20' cy='26.2' rx='7.2' ry='9.4' /%3E%3Cellipse cx='20' cy='26.8' rx='9.3' ry='12.1' /%3E%3Cellipse cx='20' cy='27.4' rx='11.4' ry='14.8' /%3E%3Cellipse cx='20' cy='28.0' rx='13.5' ry='17.5' /%3E%3Cellipse cx='20' cy='28.6' rx='15.6' ry='20.2' /%3E%3C/g%3E%3C/g%3E%3C/svg%3E") center / contain no-repeat;
+  opacity: 0.85;
+}
+
+/* Lore: One-Name Register. "booklet": the almsgiving ghost's register of names (ch 38–39). Everyone who takes its gruel
+   is entered by name; it carries a heavy baleful aura and turns ice-cold, freezing the hand that holds it.
+   Raws: a thin booklet bound with cotton thread, plain cover (ch 37); reddish, red coffin dust clinging to it (ch 266);
+   cool, slightly damp and sticky, smelling faintly of blood (ch 740). Shown open at a page of names: no cover, no title.
+   Reddish aged paper, thread-bound spine, mildew, frost rime and a cold aura; names in black ink that bleeds. */
+.post-body blockquote.register.red.booklet {
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300' preserveAspectRatio='none'%3E %3Cfilter id='m' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012' numOctaves='4' seed='21'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .2 0 0 0 0 .12 3.2 0 0 0 -1.6'/%3E%3C/filter%3E %3Cfilter id='g' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.045' numOctaves='2' seed='8'/%3E%3CfeColorMatrix values='0 0 0 0 .26 0 0 0 0 .3 0 0 0 0 .22 0 4 0 0 -2.5'/%3E%3C/filter%3E %3Crect width='100%25' height='100%25' filter='url(%23m)' opacity='.6'/%3E%3Crect width='100%25' height='100%25' filter='url(%23g)' opacity='.4'/%3E%3C/svg%3E") center / 100% 100% no-repeat,
+    /* water stains and grey-green mildew */
+    radial-gradient(ellipse at center,
+      transparent 50%,
+      rgba(45, 18, 10, 0.6) 100%),
+    /* scorched, grimy edges */
+    radial-gradient(ellipse at 18% 28%, rgba(150, 40, 30, 0.3), transparent 55%),
+    radial-gradient(ellipse at 82% 76%, rgba(150, 40, 30, 0.24), transparent 50%),
+    /* red coffin dust */
+    linear-gradient(175deg, #b48c76 0%, #a37a64 60%, #86614f 100%);
+  /* aged, reddish paper */
+  padding-left: 2.1em;
+  /* room for the thread-bound spine */
+  border: 1px solid rgba(50, 25, 18, 0.6);
+  box-shadow:
+    inset 0 0 22px rgba(195, 220, 235, 0.4),
+    /* frost rime creeping in from the edges */
+    0 0 18px rgba(140, 185, 215, 0.2),
+    /* the cold coming off it */
+    0 4px 16px rgba(0, 0, 0, 0.55);
+}
+
+
+.post-body blockquote.register.red.booklet .reg-title {
+  color: #5a1a12;
+  /* dried blood */
+  opacity: 1;
+}
+
+/* the open page: faint ink rules top and bottom, vertical column rules, names read right to left */
+.post-body blockquote.register.red.booklet .names {
+  gap: 0;
+  padding: 0.9em 0;
+  min-height: 9em;
+  background: repeating-linear-gradient(270deg, transparent 0 calc(2.2em - 1px), rgba(60, 30, 20, 0.28) calc(2.2em - 1px) 2.2em);
+  border-top: 1px solid rgba(60, 30, 20, 0.35);
+  border-bottom: 1px solid rgba(60, 30, 20, 0.35);
+}
+
+/* one name per column */
+.post-body blockquote.register.red.booklet .names .name {
+  display: grid;
+  place-content: center;
+  box-sizing: border-box;
+  width: calc(2.2em / 1.05);
+  /* one column (names are set at 1.05em) */
+  padding: 0.3em 0;
+  color: #1f120b;
+  /* black ink, bleeding into the damp paper */
+  text-shadow: 0 0 1.5px rgba(20, 10, 5, 0.55);
+}
+
+/* English names: add "horizontal" to .names. One name per ruled line, set across the page so it reads easily. */
+.post-body blockquote.register.red.booklet .names.horizontal {
+  min-height: 0;
+  padding: 0 0.6em;
+  background: repeating-linear-gradient(180deg, transparent 0 calc(2em - 1px), rgba(60, 30, 20, 0.28) calc(2em - 1px) 2em);
+}
+
+.post-body blockquote.register.red.booklet .names.horizontal .name {
+  display: block;
+  width: auto;
+  height: calc(2em / 1.05);
+  padding: 0 0.3em;
+  line-height: calc(2em / 1.05);
+}
+
+.post-body blockquote.register.red.booklet .names.horizontal .name.struck {
+  text-decoration-thickness: 1.5px;
+}
+
+/* thread binding (ch 37): a gutter shadow, punched holes and cotton thread along the spine */
+.post-body blockquote.register.red.booklet::before,
+.post-body blockquote.register.ghost::before {
+  content: "";
+  position: absolute;
+  top: 0.8em;
+  bottom: 0.8em;
+  left: 0.5em;
+  width: 1.1em;
+  background:
+    radial-gradient(circle, #1a0f0a 0 1.6px, transparent 2.2px) 50% 0 / 100% 1.7em repeat-y,
+    linear-gradient(90deg, transparent calc(50% - 1px), rgba(236, 228, 208, 0.55) calc(50% - 1px) calc(50% + 1px), transparent calc(50% + 1px)),
+    linear-gradient(90deg, rgba(0, 0, 0, 0.28), transparent);
+  pointer-events: none;
+}
+
+/* "wan": the Register of Ten Thousand Names (万名册, ch 738–742). Liu Huacheng's book after a year of feeding on malice:
+   bright red like blood, a blood glow around it; entries carry the person's years (ch 740–742). Light ink on red. */
+.post-body blockquote.register.red.booklet.wan {
+  background:
+    radial-gradient(ellipse at center, transparent 45%, rgba(40, 0, 0, 0.6) 100%),
+    linear-gradient(170deg, #9a1b14 0%, #6f100c 60%, #480806 100%);
+  border-color: rgba(130, 25, 18, 0.8);
+  box-shadow: inset 0 0 26px rgba(210, 45, 32, 0.38), 0 0 20px rgba(180, 35, 25, 0.4), 0 4px 16px rgba(0, 0, 0, 0.55);
+  animation: none;
+}
+
+.post-body blockquote.register.red.booklet.wan .names {
+  background: repeating-linear-gradient(270deg, transparent 0 calc(2.2em - 1px), rgba(255, 205, 185, 0.2) calc(2.2em - 1px) 2.2em);
+  border-color: rgba(255, 205, 185, 0.3);
+}
+
+.post-body blockquote.register.red.booklet.wan .names.horizontal {
+  background: repeating-linear-gradient(180deg, transparent 0 calc(2em - 1px), rgba(255, 205, 185, 0.2) calc(2em - 1px) 2em);
+}
+
+.post-body blockquote.register.red.booklet.wan .names .name {
+  color: #f2dccd;
+  text-shadow: 0 0 5px rgba(255, 130, 100, 0.4);
+}
+
+.post-body blockquote.register.red.booklet.wan .names .name.struck {
+  text-decoration-color: #f2dccd;
+}
+
+/* a person's years beside the name: a span with class dates, e.g. aged 40 · due at 65 */
+.post-body blockquote.register.red.booklet .names .name .dates {
+  margin-inline-start: 0.9em;
+  font-size: 0.72em;
+  font-style: italic;
+  letter-spacing: 0.04em;
+  opacity: 0.7;
+  display: inline-block;
+  /* inline-block keeps a struck name's line-through off the years */
+}
+
+/* a name scorched away by blue ghost-fire (ch 774) */
+.post-body blockquote.register.red.booklet .names .name.burnt {
+  color: #26344d;
+  text-shadow: 0 0 6px rgba(110, 170, 255, 0.85);
+  opacity: 0.75;
+  text-decoration: underline wavy rgba(110, 170, 255, 0.8);
+}
+
+.post-body blockquote.register.red.booklet.wan .names .name.burnt {
+  color: #bcd8ff;
+  text-shadow: 0 0 8px rgba(110, 170, 255, 0.9);
+}
+
+.post-body blockquote.register.red.booklet .names .name.struck {
+  text-decoration-color: #17100c;
+}
+
+/* already called: a black brush line */
+.post-body blockquote.register.red.booklet .names .name.vanished {
+  text-shadow: none;
+  border-color: rgba(40, 20, 10, 0.35);
+}
+
+.post-body blockquote.register.red.booklet .names .name.blood {
+  /* fresh blood soaking into the page */
+  color: #5e0905 !important;
+  text-shadow:
+    0 0 4px rgba(150, 15, 8, 0.45),
+    0 0 1px rgba(40, 0, 0, 0.6);
+}
+
+.post-body blockquote.register.red.booklet .names .name.focus {
+  outline-color: rgba(90, 26, 18, 0.5);
+}
+
+/* the cold pulses, as when the booklet turns ice-cold in hand (off for reduced-motion readers) */
+@media (prefers-reduced-motion: no-preference) {
+  .post-body blockquote.register.red.booklet {
+    animation: reg-chill 6s ease-in-out infinite;
+  }
+
+  @keyframes reg-chill {
+
+    0%,
+    100% {
+      box-shadow:
+        inset 0 0 22px rgba(195, 220, 235, 0.4),
+        0 0 18px rgba(140, 185, 215, 0.2),
+        0 4px 16px rgba(0, 0, 0, 0.55);
+    }
+
+    50% {
+      box-shadow:
+        inset 0 0 30px rgba(205, 228, 240, 0.55),
+        0 0 26px rgba(140, 185, 215, 0.32),
+        0 4px 16px rgba(0, 0, 0, 0.55);
+    }
+  }
+}
+
+/* the next name to be called (One-Name Register, ch 38–39): ringed by a brush mark */
+.post-body blockquote.register .name.next {
+  position: relative;
+}
+
+.post-body blockquote.register .name.next::before {
+  content: "";
+  position: absolute;
+  inset: -0.3em -0.4em;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E %3Cg fill='none' stroke='%23c0281a' stroke-linecap='round' stroke-linejoin='round'%3E %3Cpath d='M42.0,4.7 L50.0,3.4 L58.2,3.6 L66.3,5.3 L73.9,8.6 L80.7,13.4 L86.5,19.4 L91.0,26.3 L94.0,34.0 L95.6,42.0 L95.6,50.0 L94.4,57.8 L91.9,65.3 L88.4,72.1 L83.8,78.4 L78.4,83.9 L72.3,88.5 L65.4,92.2 L57.9,94.8 L50.0,96.1 L41.9,96.0 L33.9,94.4 L26.2,91.2 L19.3,86.6 L13.4,80.7 L8.7,73.8 L5.6,66.2 L4.0,58.1 L3.8,50.0 L5.1,42.1 L7.7,34.6 L11.4,27.7 L16.1,21.6 L21.6,16.2' stroke-width='4.5' opacity='.85'/%3E%3Cpath d='M42.0,4.7 L50.0,3.4 L58.2,3.6 L66.3,5.3 L73.9,8.6 L80.7,13.4 L86.5,19.4 L91.0,26.3 L94.0,34.0 L95.6,42.0 L95.6,50.0 L94.4,57.8 L91.9,65.3 L88.4,72.1 L83.8,78.4 L78.4,83.9 L72.3,88.5 L65.4,92.2 L57.9,94.8 L50.0,96.1 L41.9,96.0 L33.9,94.4 L26.2,91.2 L19.3,86.6 L13.4,80.7 L8.7,73.8 L5.6,66.2 L4.0,58.1 L3.8,50.0 L5.1,42.1 L7.7,34.6 L11.4,27.7 L16.1,21.6 L21.6,16.2' stroke-width='2' opacity='.6' transform='translate(1.5 1)'/%3E%3C/g%3E%3C/svg%3E") center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+
+.post-body blockquote.register.red .name.next::before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E %3Cg fill='none' stroke='%23f0c860' stroke-linecap='round' stroke-linejoin='round'%3E %3Cpath d='M42.0,4.7 L50.0,3.4 L58.2,3.6 L66.3,5.3 L73.9,8.6 L80.7,13.4 L86.5,19.4 L91.0,26.3 L94.0,34.0 L95.6,42.0 L95.6,50.0 L94.4,57.8 L91.9,65.3 L88.4,72.1 L83.8,78.4 L78.4,83.9 L72.3,88.5 L65.4,92.2 L57.9,94.8 L50.0,96.1 L41.9,96.0 L33.9,94.4 L26.2,91.2 L19.3,86.6 L13.4,80.7 L8.7,73.8 L5.6,66.2 L4.0,58.1 L3.8,50.0 L5.1,42.1 L7.7,34.6 L11.4,27.7 L16.1,21.6 L21.6,16.2' stroke-width='4.5' opacity='.85'/%3E%3Cpath d='M42.0,4.7 L50.0,3.4 L58.2,3.6 L66.3,5.3 L73.9,8.6 L80.7,13.4 L86.5,19.4 L91.0,26.3 L94.0,34.0 L95.6,42.0 L95.6,50.0 L94.4,57.8 L91.9,65.3 L88.4,72.1 L83.8,78.4 L78.4,83.9 L72.3,88.5 L65.4,92.2 L57.9,94.8 L50.0,96.1 L41.9,96.0 L33.9,94.4 L26.2,91.2 L19.3,86.6 L13.4,80.7 L8.7,73.8 L5.6,66.2 L4.0,58.1 L3.8,50.0 L5.1,42.1 L7.7,34.6 L11.4,27.7 L16.1,21.6 L21.6,16.2' stroke-width='2' opacity='.6' transform='translate(1.5 1)'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* cinnabar ring on the silk's and the slips', where gold wouldn't show */
+.post-body blockquote.register.red.silk .name.next::before,
+.post-body blockquote.register.red.booklet .name.next::before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E %3Cg fill='none' stroke='%23c0281a' stroke-linecap='round' stroke-linejoin='round'%3E %3Cpath d='M42.0,4.7 L50.0,3.4 L58.2,3.6 L66.3,5.3 L73.9,8.6 L80.7,13.4 L86.5,19.4 L91.0,26.3 L94.0,34.0 L95.6,42.0 L95.6,50.0 L94.4,57.8 L91.9,65.3 L88.4,72.1 L83.8,78.4 L78.4,83.9 L72.3,88.5 L65.4,92.2 L57.9,94.8 L50.0,96.1 L41.9,96.0 L33.9,94.4 L26.2,91.2 L19.3,86.6 L13.4,80.7 L8.7,73.8 L5.6,66.2 L4.0,58.1 L3.8,50.0 L5.1,42.1 L7.7,34.6 L11.4,27.7 L16.1,21.6 L21.6,16.2' stroke-width='4.5' opacity='.85'/%3E%3Cpath d='M42.0,4.7 L50.0,3.4 L58.2,3.6 L66.3,5.3 L73.9,8.6 L80.7,13.4 L86.5,19.4 L91.0,26.3 L94.0,34.0 L95.6,42.0 L95.6,50.0 L94.4,57.8 L91.9,65.3 L88.4,72.1 L83.8,78.4 L78.4,83.9 L72.3,88.5 L65.4,92.2 L57.9,94.8 L50.0,96.1 L41.9,96.0 L33.9,94.4 L26.2,91.2 L19.3,86.6 L13.4,80.7 L8.7,73.8 L5.6,66.2 L4.0,58.1 L3.8,50.0 L5.1,42.1 L7.7,34.6 L11.4,27.7 L16.1,21.6 L21.6,16.2' stroke-width='2' opacity='.6' transform='translate(1.5 1)'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* a name taken by Jia Yi's ghost language: the offender becomes a ghost servant (ch 8–9) */
+.post-body blockquote.register .name.servant {
+  color: #2a2236 !important;
+  text-shadow:
+    0.07em 0 0 rgba(120, 90, 170, 0.55),
+    -0.08em 0.05em 1px rgba(60, 30, 90, 0.6),
+    0 0 6px rgba(140, 100, 200, 0.45) !important;
+  transform: scaleX(-1);
+  /* mirror-written, like ghost script */
+}
+
+.post-body blockquote.register.ghost .name.servant {
+  color: #4a3a68 !important;
+}
+.post-body blockquote.register .name.servant::after {
+  filter: grayscale(1) brightness(0.4);
+}
+
+/* names that appear or fade (off for reduced-motion readers) */
+@media (prefers-reduced-motion: no-preference) {
+
+  /* the mark on the next name throbs; a ghost servant's name trembles */
+  .post-body blockquote.register .name.next::before {
+    animation: reg-mark 1.6s ease-in-out infinite;
+  }
+
+  .post-body blockquote.register .name.servant {
+    animation: reg-possess 2.4s steps(3, end) infinite;
+  }
+
+  @keyframes reg-mark {
+
+    0%,
+    100% {
+      opacity: 0.7;
+      transform: scale(1);
+    }
+
+    50% {
+      opacity: 1;
+      transform: scale(1.06);
+    }
+  }
+
+  @keyframes reg-possess {
+
+    0%,
+    100% {
+      transform: scaleX(-1);
+    }
+
+    40% {
+      transform: scaleX(-1) translateX(0.6px) skewY(2deg);
+    }
+
+    70% {
+      transform: scaleX(-1) translateX(-0.4px);
+    }
+  }
+
+  .post-body blockquote.register .name.appear {
+    animation: reg-appear 2.4s ease-out both;
+  }
+
+  .post-body blockquote.register .name.fading {
+    animation: reg-fade 5s ease-in-out infinite alternate;
+  }
+
+  /* fix: a name with both classes runs both animations (otherwise the fade replaces the appear) */
+  .post-body blockquote.register .name.appear.fading {
+    animation:
+      reg-appear 2.4s ease-out both,
+      reg-fade 5s ease-in-out 2.4s infinite alternate;
+  }
+
+  @keyframes reg-appear {
+    from {
+      opacity: 0;
+      filter: blur(3px);
+    }
+
+    to {
+      opacity: 1;
+      filter: none;
+    }
+  }
+
+  @keyframes reg-fade {
+    from {
+      opacity: 0.6;
+    }
+
+    to {
+      opacity: 0.2;
+    }
+  }
+
+  /* fix: play .appear as the name scrolls into view, not once at page load,
+     in browsers that support scroll-driven animations (others keep the page-load version) */
+  @supports (animation-timeline: view()) {
+    .post-body blockquote.register .name.appear:not(.fading) {
+      animation: reg-appear linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 100%;
+    }
+  }
+}
+
+/* === [QUOTE TYPE] QIANKUN BRUSH: PROPHESIS AND CURSES IN BLOOD === */
+/* Load IM Fell English (regular + italic) and Cormorant Garamond from Google Fonts in your theme */
+.post-body blockquote.brush {
+  position: relative;
+  margin: 2.2em 0;
+  padding: 1.4em 1.6em 1.6em;
+  text-align: center;
+  font-style: normal;
+  /* fix: themes often italicize blockquotes */
+  background: radial-gradient(ellipse at center,
+      rgba(60, 0, 0, 0.35) 0%,
+      rgba(10, 0, 0, 0.15) 70%,
+      transparent 100%);
+  border: none;
+}
+
+.post-body blockquote.brush p {
+  --ink: #c3261a;
+  /* fix: one ink colour per variant, reused by .cutoff */
+  margin: 0;
+  font-family: "IM Fell English", "Cormorant Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: 1.12em;
+  line-height: 1.8;
+  letter-spacing: 0.03em;
+  color: var(--ink);
+  /* fresh blood */
+  text-shadow:
+    0 0 2px rgba(120, 0, 0, 0.9),
+    0 0 10px rgba(190, 20, 10, 0.45);
+}
+
+.post-body blockquote.brush p+p {
+  margin-top: 0.5em;
+}
+
+/* thin brush-stroke rules above and below */
+/* fix: position and float stop a theme's own blockquote quote-mark styles from moving the rules */
+.post-body blockquote.brush::before,
+.post-body blockquote.brush::after {
+  content: "";
+  position: static;
+  float: none;
+  display: block;
+  height: 2px;
+  margin: 0 auto;
+  width: 60%;
+  background: linear-gradient(90deg,
+      transparent,
+      rgba(170, 20, 12, 0.7) 20%,
+      rgba(170, 20, 12, 0.7) 80%,
+      transparent);
+  border-radius: 50%;
+}
+
+.post-body blockquote.brush::before {
+  margin-bottom: 1em;
+}
+
+.post-body blockquote.brush::after {
+  margin-top: 1em;
+}
+
+/* curse: darker, heavier blood */
+.post-body blockquote.brush.curse p {
+  --ink: #8e140c;
+  font-weight: 600;
+  text-shadow:
+    0 0 3px rgba(60, 0, 0, 1),
+    0 0 14px rgba(150, 10, 5, 0.6);
+}
+
+/* a prophecy that breaks off mid-sentence: drips away */
+/* fix: uses --ink, so it fades in the line's own colour (curse red, command gold) */
+.post-body blockquote.brush .cutoff {
+  background: linear-gradient(90deg, var(--ink) 55%, transparent);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: none;
+}
+
+.post-body blockquote.brush .cutoff::after {
+  content: "";
+  display: inline-block;
+  width: 3px;
+  height: 1.4em;
+  margin-left: 0.15em;
+  vertical-align: top;
+  background: linear-gradient(180deg, var(--ink), transparent);
+  opacity: 0.8;
+  border-radius: 0 0 2px 2px;
+}
+
+/* garbled: the brush blocked or overpowered */
+.post-body blockquote.brush .garbled {
+  display: inline-block;
+  filter: blur(0.6px);
+  opacity: 0.75;
+  letter-spacing: 0.12em;
+  transform: skewX(-8deg);
+}
+
+/* wiped out: smeared and struck */
+.post-body blockquote.brush .erased {
+  opacity: 0.4;
+  filter: blur(1.2px);
+  text-decoration: line-through;
+  text-decoration-color: rgba(120, 10, 5, 0.8);
+}
+
+/* a line written by Zhao (in control) rather than by the brush itself */
+.post-body blockquote.brush.command p {
+  --ink: #e0b868;
+  /* merit gold over blood */
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-shadow:
+    0 0 2px rgba(80, 40, 0, 0.9),
+    0 0 12px rgba(200, 140, 40, 0.35);
+}
+
+/* motion: ink seeping in as it's "written", then dripping (off for reduced-motion readers) */
+@media (prefers-reduced-motion: no-preference) {
+  .post-body blockquote.brush p {
+    animation: brush-write 2.2s ease-out both;
+  }
+
+  .post-body blockquote.brush p:nth-child(2) {
+    animation-delay: 0.8s;
+  }
+
+  .post-body blockquote.brush p:nth-child(3) {
+    animation-delay: 1.6s;
+  }
+
+  .post-body blockquote.brush.dissolve p {
+    animation:
+      brush-write 2.2s ease-out both,
+      brush-melt 3s ease-in 4s forwards;
+  }
+
+  /* fix: keep the stagger on dissolving lines (the shorthand above resets the delays) */
+  .post-body blockquote.brush.dissolve p:nth-child(2) {
+    animation-delay: 0.8s, 4.8s;
+  }
+
+  .post-body blockquote.brush.dissolve p:nth-child(3) {
+    animation-delay: 1.6s, 5.6s;
+  }
+
+  @keyframes brush-write {
+    from {
+      opacity: 0;
+      filter: blur(4px);
+      letter-spacing: 0.2em;
+    }
+
+    /* fix: no letter-spacing here, so each line settles at its own spacing (command keeps 0.08em) */
+    to {
+      opacity: 1;
+      filter: none;
+    }
+  }
+
+  @keyframes brush-melt {
+    to {
+      opacity: 0.15;
+      transform: translateY(0.4em);
+      filter: blur(2px);
+    }
+  }
+
+  /* fix: write each line as it scrolls into view instead of at page load, and let dissolving
+     lines melt as they scroll off the top. Browsers without scroll-driven animations keep the
+     timed version above. */
+  @supports (animation-timeline: view()) {
+    .post-body blockquote.brush p:nth-child(n) {
+      animation: brush-write linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 100%;
+    }
+
+    .post-body blockquote.brush.dissolve p:nth-child(n) {
+      animation:
+        brush-write linear both,
+        brush-melt linear forwards;
+      animation-timeline: view(), view();
+      animation-range:
+        entry 0% entry 100%,
+        exit 0% exit 80%;
+    }
+  }
+}
+
+/* === [QUOTE TYPE] GHOST SCRIPT: INHUMAN WRITING === */
+/* Fonts: load Liu Jian Mao Cao and Zhi Mang Xing (Chinese brush scripts) from Google Fonts in your theme */
+.post-body blockquote.ghost-script {
+  position: relative;
+  margin: 2.2em 0;
+  padding: 1.8em 1.8em;
+  text-align: center;
+  font-style: normal;
+  /* fix: themes often italicize blockquotes */
+  overflow: hidden;
+  background: radial-gradient(ellipse at center, #0f1714 0%, #050807 100%);
+  /* cold grave-dark */
+  border: 1px solid rgba(110, 170, 150, 0.2);
+  box-shadow:
+    inset 0 0 30px rgba(0, 0, 0, 0.9),
+    0 0 18px rgba(60, 150, 130, 0.15);
+}
+
+.post-body blockquote.ghost-script p {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.08em;
+  line-height: 1.9;
+  letter-spacing: 0.14em;
+  color: #d4e6df;
+  text-shadow:
+    0 0 4px rgba(170, 235, 215, 0.5),
+    0 0 14px rgba(50, 160, 135, 0.4);
+  /* 鬼火 ghost-fire */
+}
+
+.post-body blockquote.ghost-script p+p {
+  margin-top: 0.4em;
+}
+
+/* the inhuman glyph layer: talisman characters in wild cursive, mirror-written, in vertical columns
+   set with the data-runes attribute on the ghost-script blockquote */
+.post-body blockquote.ghost-script::before {
+  content: attr(data-runes);
+  content: attr(data-runes) / "";
+  /* fix: screen readers skip the glyphs (older browsers use the line above) */
+  position: absolute;
+  inset: -1em 0.6em;
+  z-index: 0;
+  writing-mode: vertical-rl;
+  font-family: "Liu Jian Mao Cao", "Zhi Mang Xing", "KaiTi", "STKaiti", serif;
+  font-size: 1.9em;
+  line-height: 1.25;
+  letter-spacing: 0.15em;
+  word-break: break-all;
+  color: rgba(120, 200, 175, 0.1);
+  transform: scaleX(-1);
+  /* mirror-written: familiar strokes, wrong hand */
+  pointer-events: none;
+  user-select: none;
+}
+
+/* vermilion talisman seal: 敕, "by decree" (also covers any quote mark your theme draws) */
+.post-body blockquote.ghost-script::after {
+  content: "敕";
+  content: "敕" / "";
+  position: absolute;
+  right: 0.7em;
+  bottom: 0.6em;
+  z-index: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.5em;
+  height: 1.5em;
+  font-family: "Zhi Mang Xing", "Ma Shan Zheng", "KaiTi", "STKaiti", serif;
+  font-size: 1.15em;
+  line-height: 1;
+  color: rgba(200, 50, 35, 0.6);
+  border: 2px solid currentColor;
+  border-radius: 3px;
+  transform: rotate(-6deg);
+  pointer-events: none;
+}
+
+/* variant: black marks crawling over yellow talisman paper (Paperman Zhang, ch 543) */
+.post-body blockquote.ghost-script.black {
+  background:
+    repeating-linear-gradient(90deg,
+      rgba(120, 80, 20, 0.05) 0 1px,
+      transparent 1px 5px),
+    radial-gradient(ellipse at center, #e6c873 0%, #cfa94f 65%, #a98431 100%);
+  border-color: rgba(120, 80, 20, 0.5);
+  box-shadow:
+    inset 0 0 28px rgba(90, 50, 10, 0.45),
+    0 4px 14px rgba(0, 0, 0, 0.4);
+}
+
+.post-body blockquote.ghost-script.black p {
+  color: #140d06;
+  font-weight: 600;
+  text-shadow: 0 0 1px rgba(20, 10, 0, 0.5);
+  /* ink bleeding into the paper */
+}
+
+.post-body blockquote.ghost-script.black::before {
+  color: rgba(30, 15, 0, 0.13);
+}
+
+.post-body blockquote.ghost-script.black::after {
+  color: #b8261b;
+}
+
+/* variant: cinnabar blood runes (Shen Yishu's letter runes, ch 709) */
+.post-body blockquote.ghost-script.blood {
+  background: radial-gradient(ellipse at center, #1a0907 0%, #070202 100%);
+  border-color: rgba(200, 60, 40, 0.25);
+  box-shadow:
+    inset 0 0 30px rgba(0, 0, 0, 0.9),
+    0 0 18px rgba(170, 30, 20, 0.18);
+}
+
+.post-body blockquote.ghost-script.blood p {
+  color: #eea08f;
+  text-shadow:
+    0 0 4px rgba(210, 50, 30, 0.7),
+    0 0 16px rgba(160, 15, 10, 0.45);
+}
+
+.post-body blockquote.ghost-script.blood::before {
+  color: rgba(200, 40, 20, 0.12);
+}
+
+.post-body blockquote.ghost-script.blood::after {
+  color: rgba(230, 70, 45, 0.55);
+}
+
+/* one word that won't settle into a readable form */
+.post-body blockquote.ghost-script .unreadable {
+  display: inline-block;
+  filter: blur(1.5px);
+  opacity: 0.6;
+}
+
+/* motion (off for reduced-motion readers) */
+@media (prefers-reduced-motion: no-preference) {
+
+  /* letters waver as if alive */
+  .post-body blockquote.ghost-script p {
+    animation: gs-waver 3.5s ease-in-out infinite;
+  }
+
+  .post-body blockquote.ghost-script p:nth-child(even) {
+    animation-delay: -1.7s;
+  }
+
+  /* the glyph layer drifts; fix: alternate, so it drifts back smoothly instead of jumping every 18s */
+  .post-body blockquote.ghost-script::before {
+    animation: gs-drift 18s ease-in-out infinite alternate;
+  }
+
+  /* .forming: characters assemble out of noise (ch 574) */
+  .post-body blockquote.ghost-script.forming p {
+    animation:
+      gs-form 2.6s ease-out both,
+      gs-waver 3.5s ease-in-out 2.6s infinite;
+  }
+
+  /* .dissolving: characters assemble, then break apart after reading.
+     fix: on a timer the text vanished before readers reached it, so the break-apart now
+     only runs in the scroll-driven version below; other browsers keep the text readable */
+  .post-body blockquote.ghost-script.dissolving p {
+    animation: gs-form 2.6s ease-out both;
+  }
+
+  /* .burn: a flash, then an afterimage (runes burning into the eyes, ch 709) */
+  .post-body blockquote.ghost-script.burn p {
+    animation: gs-burn 2.8s ease-out both;
+  }
+
+  /* fix: no letter-spacing in the waver; animating it re-wrapped the lines every frame
+     and made the page below the blockquote jump */
+  @keyframes gs-waver {
+
+    0%,
+    100% {
+      transform: translateX(0) skewX(0deg);
+    }
+
+    25% {
+      transform: translateX(-0.5px) skewX(-2deg);
+    }
+
+    75% {
+      transform: translateX(0.5px) skewX(2deg);
+    }
+  }
+
+  @keyframes gs-drift {
+    from {
+      transform: scaleX(-1) translateY(-0.6em);
+    }
+
+    to {
+      transform: scaleX(-1) translateY(0.6em);
+    }
+  }
+
+  @keyframes gs-form {
+    from {
+      opacity: 0;
+      filter: blur(5px);
+      letter-spacing: 0.6em;
+    }
+
+    to {
+      opacity: 1;
+      filter: none;
+    }
+
+    /* fix: settles at each line's own spacing */
+  }
+
+  @keyframes gs-break {
+    to {
+      opacity: 0;
+      filter: blur(4px);
+      letter-spacing: 0.7em;
+    }
+  }
+
+  @keyframes gs-burn {
+    0% {
+      opacity: 0;
+    }
+
+    12% {
+      opacity: 1;
+      color: #ffffff;
+      text-shadow:
+        0 0 20px #fff,
+        0 0 40px rgba(220, 60, 40, 0.9);
+    }
+
+    100% {
+      opacity: 1;
+    }
+  }
+
+  /* fix: play the reveal effects as the text scrolls into view, not at page load;
+     .dissolving breaks apart as it scrolls off the top of the screen */
+  @supports (animation-timeline: view()) {
+    .post-body blockquote.ghost-script.forming p:nth-child(n) {
+      animation:
+        gs-form linear both,
+        gs-waver 3.5s ease-in-out infinite;
+      animation-timeline: view(), auto;
+      animation-range:
+        entry 0% entry 100%,
+        normal;
+    }
+
+    .post-body blockquote.ghost-script.dissolving p:nth-child(n) {
+      animation:
+        gs-form linear both,
+        gs-break linear forwards;
+      animation-timeline: view(), view();
+      animation-range:
+        entry 0% entry 100%,
+        exit 0% exit 80%;
+    }
+
+    .post-body blockquote.ghost-script.burn p:nth-child(n) {
+      animation: gs-burn linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 100%;
+    }
+  }
+}
+
+/* === [QUOTE TYPE] PLAQUES (匾额) === */
+/* The hanzi line uses Noto Serif SC: load it from Google Fonts, or the reader's own Chinese serif is used */
+.post-body blockquote.plaque {
+  position: relative;
+  max-width: 26em;
+  margin: 2.2em auto;
+  padding: 0.9em 1.4em;
+  text-align: center;
+  font-style: normal;
+  /* fix: themes often italicize blockquotes */
+  background: linear-gradient(180deg, #1c1714 0%, #0f0c0a 100%);
+  /* black lacquer */
+  border: 6px solid #4a2c1a;
+  /* wooden frame */
+  outline: 1px solid #bca772;
+  /* gilt inner edge */
+  outline-offset: -10px;
+  box-shadow:
+    0 6px 16px rgba(0, 0, 0, 0.55),
+    inset 0 0 18px rgba(0, 0, 0, 0.8);
+  border-radius: 2px;
+}
+
+.post-body blockquote.plaque p {
+  margin: 0;
+  font-family: "Cinzel", "Cormorant Garamond", Georgia, serif;
+  font-size: 1.35em;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #e0c470;
+  /* gold leaf */
+  text-shadow:
+    0 1px 0 #6b5220,
+    0 0 8px rgba(224, 196, 112, 0.35);
+}
+
+/* optional original characters, shown small above the English */
+.post-body blockquote.plaque p.hanzi {
+  font-family: "Noto Serif SC", "Songti SC", serif;
+  font-size: 1em;
+  letter-spacing: 0.5em;
+  text-transform: none;
+  opacity: 0.8;
+  margin-bottom: 0.2em;
+}
+
+/* the two hanging hooks */
+/* fix: the auto values stop a theme's own blockquote::before/::after offsets from pulling the hooks out of place */
+.post-body blockquote.plaque::before,
+.post-body blockquote.plaque::after {
+  content: "";
+  position: absolute;
+  top: -1.1em;
+  bottom: auto;
+  width: 2px;
+  height: 1em;
+  background: linear-gradient(180deg, transparent, #6b5a3a);
+}
+
+.post-body blockquote.plaque::before {
+  left: 22%;
+  right: auto;
+}
+
+.post-body blockquote.plaque::after {
+  right: 22%;
+  left: auto;
+}
+
+/* blue temple plaque (ch 36) */
+.post-body blockquote.plaque.blue {
+  background: linear-gradient(180deg, #1d3550 0%, #12233a 100%);
+  border-color: #2c2218;
+}
+
+.post-body blockquote.plaque.blue p {
+  color: #f0e6c8;
+  text-shadow: 0 0 6px rgba(240, 230, 200, 0.25);
+}
+
+/* readable only through black mist (ch 2, 679) */
+.post-body blockquote.plaque.misty p {
+  color: rgba(224, 196, 112, 0.55);
+  filter: blur(0.6px);
+}
+
+.post-body blockquote.plaque.misty {
+  box-shadow:
+    0 6px 16px rgba(0, 0, 0, 0.55),
+    inset 0 0 40px 10px rgba(0, 0, 0, 0.95);
+}
+
+/* too dark to read (ch 559): soot and grime crusted over the tarnished gilt,
+   so some letters show and others are buried */
+.post-body blockquote.plaque.unreadable p {
+  position: relative;
+  color: #9a8450;
+  /* tarnished gilt */
+  text-shadow: 0 1px 0 #3a2c12;
+}
+
+.post-body blockquote.plaque.unreadable p::after {
+  /* the grime layer over the letters */
+  content: "";
+  position: absolute;
+  inset: -0.2em -0.5em;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 60' preserveAspectRatio='none'%3E %3Cfilter id='g' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E %3CfeTurbulence type='fractalNoise' baseFrequency='.018 .035' numOctaves='4' seed='4'/%3E %3CfeColorMatrix values='0 0 0 0 .055 0 0 0 0 .04 0 0 0 0 .03 8 0 0 0 -3.6'/%3E%3C/filter%3E %3Cfilter id='s' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E %3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='1' seed='7'/%3E %3CfeColorMatrix values='0 0 0 0 .06 0 0 0 0 .045 0 0 0 0 .03 -9 0 0 0 4'/%3E%3C/filter%3E %3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E %3Crect width='100%25' height='100%25' filter='url(%23s)' opacity='.35'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+  -webkit-mask-image: radial-gradient(ellipse at center,
+      #000 60%,
+      transparent 100%);
+  /* soft edges, no visible box */
+  mask-image: radial-gradient(ellipse at center, #000 60%, transparent 100%);
+  pointer-events: none;
+}
+
+.post-body blockquote.plaque.unreadable p.hanzi::after {
+  /* a different pattern, so the two lines don't match */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 60' preserveAspectRatio='none'%3E %3Cfilter id='g' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E %3CfeTurbulence type='fractalNoise' baseFrequency='.018 .035' numOctaves='4' seed='24'/%3E %3CfeColorMatrix values='0 0 0 0 .055 0 0 0 0 .04 0 0 0 0 .03 8 0 0 0 -3.6'/%3E%3C/filter%3E %3Cfilter id='s' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E %3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='1' seed='27'/%3E %3CfeColorMatrix values='0 0 0 0 .06 0 0 0 0 .045 0 0 0 0 .03 -9 0 0 0 4'/%3E%3C/filter%3E %3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E %3Crect width='100%25' height='100%25' filter='url(%23s)' opacity='.35'/%3E%3C/svg%3E");
+}
+
+/* ghost-domain plaque: pale, cold (ch 495, 771) */
+.post-body blockquote.plaque.ghost {
+  background: radial-gradient(ellipse at center, #15181b 0%, #08090a 100%);
+  border-color: #23262a;
+  outline-color: rgba(170, 185, 195, 0.35);
+}
+
+.post-body blockquote.plaque.ghost p {
+  color: #cfd8dd;
+  text-shadow: 0 0 8px rgba(190, 210, 225, 0.5);
+}
+
+/* written in blood (ch 715) */
+.post-body blockquote.plaque.blood p {
+  color: #b3201a;
+  text-shadow:
+    0 0 3px rgba(80, 0, 0, 0.9),
+    0 0 10px rgba(180, 20, 10, 0.4);
+}
+
+/* === [QUOTE TYPE] SIGNBOARDS === */
+/* hanging cloth signboard (ch 37) */
+/* fix: the swallow-tail clip-path used to sit on the blockquote itself, which also clipped away the
+   hanging pole and the shadow. The cloth is now drawn by ::after, and the shadow follows its shape. */
+.post-body blockquote.sign.cloth {
+  position: relative;
+  isolation: isolate;
+  width: fit-content;
+  max-width: 80%;
+  margin: 2.4em auto 2em;
+  padding: 1.2em 0.9em 1.6em;
+  text-align: center;
+  font-style: normal;
+  /* fix: themes often italicize blockquotes */
+  background: none;
+  border: none;
+  /* fix: no theme left border down the side */
+  filter: drop-shadow(0 6px 7px rgba(0, 0, 0, 0.45));
+}
+
+.post-body blockquote.sign.cloth::after {
+  /* the cloth, with its swallow-tail hem */
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, #1f3a5a, #284a70 50%, #1f3a5a);
+  /* blue cloth */
+  clip-path: polygon(0 0, 100% 0, 100% 88%, 50% 100%, 0 88%);
+}
+
+.post-body blockquote.sign.cloth::before {
+  /* hanging pole */
+  content: "";
+  position: absolute;
+  top: -0.6em;
+  bottom: auto;
+  left: -0.6em;
+  right: -0.6em;
+  height: 6px;
+  border-radius: 3px;
+  background: #5a3c24;
+}
+
+.post-body blockquote.sign.cloth p {
+  margin: 0;
+  writing-mode: vertical-rl;
+  /* cloth signs hang vertically */
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.15em;
+  letter-spacing: 0.2em;
+  color: #f2ead6;
+}
+
+/* English that's too long for vertical: add class "horizontal" */
+.post-body blockquote.sign.cloth.horizontal p {
+  writing-mode: horizontal-tb;
+}
+
+/* gate signboard (ch 421, 731) */
+.post-body blockquote.sign.gate {
+  max-width: 24em;
+  margin: 2.2em auto;
+  padding: 0.8em 1.2em;
+  text-align: center;
+  font-style: normal;
+  /* fix: themes often italicize blockquotes */
+  background: linear-gradient(180deg, #3b2617, #24170e);
+  border: 3px solid #6b4a2c;
+  box-shadow: 0 5px 14px rgba(0, 0, 0, 0.5);
+}
+
+/* fix: hide any quote mark your theme draws on blockquotes */
+.post-body blockquote.sign.gate::before,
+.post-body blockquote.sign.gate::after {
+  content: none;
+}
+
+.post-body blockquote.sign.gate p {
+  margin: 0;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 1.25em;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #e9cf80;
+}
+
+.post-body blockquote.sign.gate.gold p {
+  /* "gleaming gold characters" (ch 731) */
+  color: #ffe08a;
+  text-shadow: 0 0 10px rgba(255, 210, 110, 0.7);
+}
+
+/* surrounded by dark qi: black smoke with violet wisps coiling around the plaque, while the inscription stays readable.
+   The smoke layer hangs off the first line (p:first-child::before) because the plaque's own ::before/::after are its hooks. */
+.post-body blockquote.plaque.dark-qi {
+  isolation: isolate;
+  /* keeps the smoke layered just behind the inscription */
+  box-shadow:
+    0 6px 16px rgba(0, 0, 0, 0.55),
+    0 0 26px 6px rgba(30, 8, 45, 0.55),
+    inset 0 0 26px rgba(40, 10, 60, 0.7);
+}
+
+.post-body blockquote.plaque.dark-qi p {
+  text-shadow:
+    0 1px 0 #6b5220,
+    0 0 10px rgba(120, 60, 170, 0.35);
+}
+
+.post-body blockquote.plaque.dark-qi p:first-child::before {
+  content: "";
+  position: absolute;
+  inset: -2.4em -2.8em;
+  z-index: -1;
+  pointer-events: none;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 360' preserveAspectRatio='none'%3E %3Cfilter id='q' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E %3CfeTurbulence type='fractalNoise' baseFrequency='.016 .02' numOctaves='4' seed='11' result='n'/%3E %3CfeTurbulence type='fractalNoise' baseFrequency='.006' numOctaves='2' seed='51' result='w'/%3E %3CfeDisplacementMap in='n' in2='w' scale='130' xChannelSelector='R' yChannelSelector='G' result='d'/%3E %3CfeColorMatrix in='d' values='0 0 0 0 0.34 0 0 0 0 0.18 0 0 0 0 0.48 4.2 0 0 0 -2.1'/%3E %3CfeGaussianBlur stdDeviation='2.5'/%3E%3C/filter%3E %3Crect width='100%25' height='100%25' filter='url(%23q)'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 360' preserveAspectRatio='none'%3E %3Cfilter id='q' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E %3CfeTurbulence type='fractalNoise' baseFrequency='.009 .012' numOctaves='4' seed='3' result='n'/%3E %3CfeTurbulence type='fractalNoise' baseFrequency='.006' numOctaves='2' seed='43' result='w'/%3E %3CfeDisplacementMap in='n' in2='w' scale='90' xChannelSelector='R' yChannelSelector='G' result='d'/%3E %3CfeColorMatrix in='d' values='0 0 0 0 0.035 0 0 0 0 0.018 0 0 0 0 0.05 3.0 0 0 0 -1.05'/%3E %3CfeGaussianBlur stdDeviation='2'/%3E%3C/filter%3E %3Crect width='100%25' height='100%25' filter='url(%23q)'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-size:
+    140% 170%,
+    130% 160%;
+  background-position:
+    0% 0%,
+    100% 100%;
+  -webkit-mask-image:
+    linear-gradient(to bottom, transparent, #000 38%, #000 62%, transparent),
+    linear-gradient(to right, transparent, #000 14%, #000 86%, transparent),
+    linear-gradient(to bottom,
+      transparent 34%,
+      #000 46%,
+      #000 54%,
+      transparent 66%),
+    linear-gradient(to right,
+      transparent 13%,
+      #000 22%,
+      #000 78%,
+      transparent 87%);
+  -webkit-mask-composite: source-in, source-out, source-in, source-over;
+  mask-image:
+    linear-gradient(to bottom, transparent, #000 38%, #000 62%, transparent),
+    linear-gradient(to right, transparent, #000 14%, #000 86%, transparent),
+    linear-gradient(to bottom,
+      transparent 34%,
+      #000 46%,
+      #000 54%,
+      transparent 66%),
+    linear-gradient(to right,
+      transparent 13%,
+      #000 22%,
+      #000 78%,
+      transparent 87%);
+  mask-composite: intersect, subtract, intersect, add;
+  /* a soft ring: dense around the frame, clear over the words */
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .post-body blockquote.plaque.dark-qi p:first-child::before {
+    animation: qi-coil 22s ease-in-out infinite alternate;
+  }
+
+  @keyframes qi-coil {
+    from {
+      background-position:
+        0% 0%,
+        100% 100%;
+    }
+
+    to {
+      background-position:
+        100% 70%,
+        0% 20%;
+    }
+  }
+}
+
+/* Han dynasty government office (e.g. the Demon Suppression Bureau headquarters, 镇妖司):
+   black lacquer field in a vermilion lacquer frame, bronze studs and a bronze inner line,
+   red cloud scrolls (云气纹) at both ends, and a large clerical-script (隶书) inscription.
+   Here the hanzi line is the main inscription and the English sits small beneath it. */
+.post-body blockquote.plaque.han {
+  max-width: 30em;
+  padding: 1.1em 4.6em 1em;
+  background-color: #110b09;
+  background-image:
+    radial-gradient(circle at 12px 12px,
+      #d9b46a 0 2px,
+      #7a5a26 3px,
+      transparent 4px),
+    radial-gradient(circle at calc(100% - 12px) 12px,
+      #d9b46a 0 2px,
+      #7a5a26 3px,
+      transparent 4px),
+    radial-gradient(circle at 12px calc(100% - 12px),
+      #d9b46a 0 2px,
+      #7a5a26 3px,
+      transparent 4px),
+    radial-gradient(circle at calc(100% - 12px) calc(100% - 12px),
+      #d9b46a 0 2px,
+      #7a5a26 3px,
+      transparent 4px),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 64'%3E %3Cg fill='none' stroke='%23a8321f' stroke-linecap='round' stroke-linejoin='round' opacity='.75'%3E %3Cpath stroke-width='2.6' d='M8,46 C6,30 20,22 32,28 C42,33 40,46 30,46 C23,46 22,38 28,37'/%3E %3Cpath stroke-width='2.6' d='M32,28 C40,12 64,6 80,16 C93,24 92,42 80,44 C71,45 68,36 75,33 C80,31 83,35 81,38'/%3E %3Cpath stroke-width='1.8' d='M30,46 C44,52 60,54 76,50 C84,48 90,52 94,58'/%3E %3Cpath stroke-width='1.6' d='M52,12 C50,6 54,2 60,3'/%3E %3Cpath stroke-width='1.6' d='M18,24 C14,18 16,12 22,11'/%3E %3C/g%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 64'%3E %3Cg fill='none' stroke='%23a8321f' stroke-linecap='round' stroke-linejoin='round' opacity='.75' transform='translate(100 0) scale(-1 1)'%3E %3Cpath stroke-width='2.6' d='M8,46 C6,30 20,22 32,28 C42,33 40,46 30,46 C23,46 22,38 28,37'/%3E %3Cpath stroke-width='2.6' d='M32,28 C40,12 64,6 80,16 C93,24 92,42 80,44 C71,45 68,36 75,33 C80,31 83,35 81,38'/%3E %3Cpath stroke-width='1.8' d='M30,46 C44,52 60,54 76,50 C84,48 90,52 94,58'/%3E %3Cpath stroke-width='1.6' d='M52,12 C50,6 54,2 60,3'/%3E %3Cpath stroke-width='1.6' d='M18,24 C14,18 16,12 22,11'/%3E %3C/g%3E%3C/svg%3E"),
+    linear-gradient(180deg, #1a110e 0%, #0d0806 100%);
+  background-repeat: no-repeat;
+  background-position:
+    0 0,
+    0 0,
+    0 0,
+    0 0,
+    left 1.1em center,
+    right 1.1em center,
+    0 0;
+  background-size:
+    auto,
+    auto,
+    auto,
+    auto,
+    3.2em auto,
+    3.2em auto,
+    auto;
+  border: 8px solid #7d2115;
+  /* vermilion lacquer frame */
+  outline-color: #a3824a;
+  /* bronze inner line */
+  outline-offset: -14px;
+  box-shadow:
+    0 8px 20px rgba(0, 0, 0, 0.6),
+    inset 0 0 0 1px rgba(0, 0, 0, 0.6),
+    inset 0 0 24px rgba(0, 0, 0, 0.85);
+}
+
+.post-body blockquote.plaque.han p.hanzi {
+  font-family:
+    "LiSu", "STLiti", "Baoli SC", "Noto Serif SC", "Songti SC", serif;
+  /* clerical script where installed */
+  font-size: 2.1em;
+  font-weight: 400;
+  line-height: 1.3;
+  letter-spacing: 0.45em;
+  text-indent: 0.45em;
+  /* balances the space letter-spacing adds after the last character */
+  opacity: 1;
+  margin-bottom: 0.15em;
+  color: #cf4a32;
+  /* cinnabar */
+  text-shadow:
+    0 1px 0 #3a0c06,
+    0 0 10px rgba(207, 74, 50, 0.3);
+}
+
+.post-body blockquote.plaque.han p:not(.hanzi) {
+  font-size: 0.8em;
+  letter-spacing: 0.3em;
+  text-indent: 0.3em;
+  color: #b39463;
+  /* aged bronze */
+  text-shadow: 0 1px 0 #2a1d0c;
+}
+
+.post-body blockquote.plaque.han::before,
+.post-body blockquote.plaque.han::after {
+  background: linear-gradient(180deg, transparent, #8a6a3a);
+}
+
+@media (max-width: 600px) {
+  .post-body blockquote.plaque.han {
+    padding: 1em 3.2em 0.9em;
+    background-size:
+      auto,
+      auto,
+      auto,
+      auto,
+      2.2em auto,
+      2.2em auto,
+      auto;
+    background-position:
+      0 0,
+      0 0,
+      0 0,
+      0 0,
+      left 0.8em center,
+      right 0.8em center,
+      0 0;
+  }
+
+  .post-body blockquote.plaque.han p.hanzi {
+    font-size: 1.6em;
+    letter-spacing: 0.3em;
+    text-indent: 0.3em;
+  }
+}
+
+@media (max-width: 600px) {
+
+  .post-body blockquote.plaque p,
+  .post-body blockquote.sign.gate p {
+    font-size: 1.1em;
+    letter-spacing: 0.14em;
+  }
+}
+
+/* shrouded in dark mist (tattered plaque, three blurred characters barely legible).
+   The mist hangs off the first line (p:first-child::before) because the plaque's own
+   ::before/::after are its hooks. It sits ABOVE the text, unlike dark-qi, which sits behind. */
+.post-body blockquote.plaque.shrouded {
+  isolation: isolate;
+  transform: rotate(-1.2deg);
+  /* tattered: hangs askew */
+  border-color: #33200f;
+  /* faded, weathered wood */
+  outline-color: rgba(188, 167, 114, 0.3);
+  /* gilt edge mostly worn off */
+  background:
+    linear-gradient(118deg, transparent 47.6%, rgba(0, 0, 0, 0.7) 48%, rgba(90, 70, 40, 0.25) 48.3%, transparent 48.7%),
+    /* a crack */
+    linear-gradient(180deg, #17120f 0%, #0b0907 100%);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.55), 0 0 30px 8px rgba(8, 8, 10, 0.6), inset 0 0 30px rgba(0, 0, 0, 0.9);
+}
+
+.post-body blockquote.plaque.shrouded p {
+  color: rgba(196, 170, 98, 0.62);
+  /* dimmed gilt */
+  text-shadow: 0 0 6px rgba(0, 0, 0, 0.9);
+  filter: blur(1.3px);
+}
+
+.post-body blockquote.plaque.shrouded p.hanzi {
+  /* the three large characters */
+  font-size: 1.7em;
+  letter-spacing: 0.4em;
+  text-indent: 0.4em;
+  opacity: 1;
+  filter: blur(1.6px);
+}
+
+/* the mist itself: a dense dark bank with gaps, plus paler wisps drifting across it */
+.post-body blockquote.plaque.shrouded p:first-child::before {
+  content: "";
+  position: absolute;
+  inset: -1.2em -1.8em;
+  z-index: 2;
+  /* over the inscription */
+  pointer-events: none;
+  /*
+    If you want it harder to read, raise the -.12 in the second SVG’s color matrix toward .1. 
+    That makes the dark bank denser. For easier reading, lower it toward -.4.
+    before `/%3E %3CfeGaussianBlur`
+  */
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 300' preserveAspectRatio='none'%3E %3Cfilter id='w' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E %3CfeTurbulence type='fractalNoise' baseFrequency='.008 .022' numOctaves='3' seed='19'/%3E %3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .2 0 0 0 0 .22 3.2 0 0 0 -1.6'/%3E %3CfeGaussianBlur stdDeviation='3'/%3E%3C/filter%3E %3Crect width='100%25' height='100%25' filter='url(%23w)'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 300' preserveAspectRatio='none'%3E %3Cfilter id='m' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E %3CfeTurbulence type='fractalNoise' baseFrequency='.012 .03' numOctaves='4' seed='8'/%3E %3CfeColorMatrix values='0 0 0 0 .035 0 0 0 0 .035 0 0 0 0 .045 1.7 0 0 0 .3'/%3E %3CfeGaussianBlur stdDeviation='2'/%3E%3C/filter%3E %3Crect width='100%25' height='100%25' filter='url(%23m)'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-size: 180% 150%, 150% 140%;
+  background-position: 0% 30%, 100% 50%;
+  -webkit-mask-image: radial-gradient(ellipse 50% 50% at center, #000 62%, transparent 100%);
+  /* mist spills past the frame, no hard box */
+  mask-image: radial-gradient(ellipse 50% 50% at center, #000 62%, transparent 100%);
+}
+
+.post-body blockquote.plaque.shrouded.alt p:first-child::before {
+  content: "";
+  position: absolute;
+  inset: -1.2em -1.8em;
+  z-index: 2;
+  /* over the inscription */
+  pointer-events: none;
+  /*
+    If you want it harder to read, raise the -.12 in the second SVG’s color matrix toward .1. 
+    That makes the dark bank denser. For easier reading, lower it toward -.4.
+    before `/%3E %3CfeGaussianBlur`
+  */
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 300' preserveAspectRatio='none'%3E %3Cfilter id='w' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E %3CfeTurbulence type='fractalNoise' baseFrequency='.008 .022' numOctaves='3' seed='19'/%3E %3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .2 0 0 0 0 .22 3.2 0 0 0 -1.6'/%3E %3CfeGaussianBlur stdDeviation='3'/%3E%3C/filter%3E %3Crect width='100%25' height='100%25' filter='url(%23w)'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 300' preserveAspectRatio='none'%3E %3Cfilter id='m' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E %3CfeTurbulence type='fractalNoise' baseFrequency='.012 .03' numOctaves='4' seed='8'/%3E %3CfeColorMatrix values='0 0 0 0 .035 0 0 0 0 .035 0 0 0 0 .045 1.7 0 0 0 -.4'/%3E %3CfeGaussianBlur stdDeviation='2'/%3E%3C/filter%3E %3Crect width='100%25' height='100%25' filter='url(%23m)'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-size: 180% 150%, 150% 140%;
+  background-position: 0% 30%, 100% 50%;
+  -webkit-mask-image: radial-gradient(ellipse 50% 50% at center, #000 62%, transparent 100%);
+  /* mist spills past the frame, no hard box */
+  mask-image: radial-gradient(ellipse 50% 50% at center, #000 62%, transparent 100%);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .post-body blockquote.plaque.shrouded p:first-child::before {
+    animation: mist-drift 34s ease-in-out infinite alternate;
+  }
+
+  .post-body blockquote.plaque.shrouded p {
+    animation: mist-legible 11s ease-in-out infinite alternate;
+  }
+
+  .post-body blockquote.plaque.shrouded p.hanzi {
+    animation-delay: -4s;
+  }
+
+  @keyframes mist-drift {
+    from {
+      background-position: 0% 30%, 100% 50%;
+    }
+
+    to {
+      background-position: 100% 60%, 0% 40%;
+    }
+  }
+
+  @keyframes mist-legible {
+
+    /* the words half-surface, then sink again */
+    0%,
+    30% {
+      filter: blur(1.7px);
+    }
+
+    60% {
+      filter: blur(0.9px);
+    }
+
+    100% {
+      filter: blur(1.5px);
+    }
+  }
+}
+
+/* === [QUOTE TYPE] TALISMAN STRIP (yellow paper, cinnabar ink) === */
+.post-body blockquote.talisman {
+  position: relative;
+  width: fit-content;
+  /* fix: widens if a long line wraps into a second column */
+  min-width: 7.5em;
+  min-height: 16em;
+  margin: 2.4em auto;
+  padding: 1.6em 0.6em 2.8em;
+  text-align: center;
+  font-style: normal;
+  /* fix: themes often italicize blockquotes */
+  background-color: #e8c95a;
+  /* talisman yellow */
+  background-image:
+    radial-gradient(ellipse at 50% 30%,
+      rgba(255, 245, 200, 0.45),
+      transparent 70%),
+    repeating-linear-gradient(0deg,
+      rgba(140, 100, 20, 0.05) 0 2px,
+      transparent 2px 5px);
+  border: 2px solid #a8221a;
+  /* cinnabar frame */
+  outline: 1px solid rgba(168, 34, 26, 0.6);
+  outline-offset: -7px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.45);
+  transform: rotate(-1.5deg);
+  /* hand-pasted feel */
+}
+
+.post-body blockquote.talisman p {
+  margin: 0 auto;
+  writing-mode: vertical-rl;
+  /* talismans read top to bottom */
+  max-height: 20em;
+  /* fix: long lines wrap into a new column instead of stretching the strip as tall as the screen */
+  font-family: "IM Fell English", "Cormorant Garamond", Georgia, serif;
+  font-size: 1.05em;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: #a8221a;
+  /* cinnabar */
+  text-shadow: 0 0 1px rgba(120, 10, 5, 0.6);
+}
+
+/* head glyph at the top, like the command character on a real talisman: data-head="敕令" */
+/* fix: only drawn when data-head is set; position and float stop a theme's quote-mark styles from moving it */
+.post-body blockquote.talisman[data-head]::before {
+  content: attr(data-head);
+  position: static;
+  float: none;
+  display: block;
+  margin-bottom: 0.6em;
+  font-family: "Noto Serif SC", serif;
+  font-size: 1.4em;
+  font-weight: 700;
+  color: #a8221a;
+}
+
+/* square seal stamp at the bottom: data-seal="令" (one character fits best) */
+/* fix: only drawn when data-seal is set, so there is no empty red square; the auto values stop theme
+   offsets from moving it; screen readers skip it (older browsers use the first content line) */
+.post-body blockquote.talisman[data-seal]::after {
+  content: attr(data-seal);
+  content: attr(data-seal) / "";
+  position: absolute;
+  top: auto;
+  right: auto;
+  bottom: 0.8em;
+  left: 50%;
+  transform: translateX(-50%) rotate(4deg);
+  width: 2.2em;
+  height: 2.2em;
+  line-height: 2.2em;
+  font-family: "Noto Serif SC", serif;
+  font-size: 0.85em;
+  color: #f4e4b0;
+  background: #a8221a;
+  border-radius: 3px;
+  opacity: 0.9;
+}
+
+/* fix: hide any theme quote marks when there is no head glyph or seal */
+.post-body blockquote.talisman:not([data-head])::before,
+.post-body blockquote.talisman:not([data-seal])::after {
+  content: none;
+}
+
+/* English that's too long for vertical: add "horizontal" */
+.post-body blockquote.talisman.horizontal {
+  width: auto;
+  max-width: 22em;
+  min-height: 0;
+  padding: 1.4em 1.6em 3.2em;
+}
+
+.post-body blockquote.talisman.horizontal p {
+  writing-mode: horizontal-tb;
+  max-height: none;
+}
+
+/* === [QUOTE TYPE] TALISMAN-LINE PANEL (ch 8: the box crammed with cinnabar script) === */
+.post-body blockquote.talisman-box {
+  position: relative;
+  margin: 2.2em 0;
+  padding: 2.2em 2em;
+  text-align: left;
+  font-style: normal;
+  /* fix: themes often italicize blockquotes */
+  background: #1a1311;
+  border: 14px solid transparent;
+  border-image: repeating-linear-gradient(45deg,
+      #a8221a 0 3px,
+      #d9b44a 3px 9px,
+      #a8221a 9px 11px,
+      #c9a23d 11px 17px) 14;
+  /* dense red-on-yellow script border */
+  box-shadow:
+    0 6px 16px rgba(0, 0, 0, 0.55),
+    inset 0 0 26px rgba(120, 10, 5, 0.35);
+}
+
+/* fix: hide any quote mark your theme draws on blockquotes */
+.post-body blockquote.talisman-box::before,
+.post-body blockquote.talisman-box::after {
+  content: none;
+}
+
+.post-body blockquote.talisman-box p {
+  margin: 0;
+  font-family: Literata, serif;
+  color: #f0dfc4;
+  font-size: 14px;
+}
+
+.post-body blockquote.talisman-box p+p {
+  margin-top: 0.6em;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+
+  /* cinnabar briefly "activates" when the box opens */
+  .post-body blockquote.talisman-box {
+    animation: tb-flare 2.4s ease-out both;
+  }
+
+  @keyframes tb-flare {
+    0% {
+      box-shadow:
+        0 6px 16px rgba(0, 0, 0, 0.55),
+        inset 0 0 60px rgba(200, 30, 20, 0.8);
+    }
+
+    100% {
+      box-shadow:
+        0 6px 16px rgba(0, 0, 0, 0.55),
+        inset 0 0 26px rgba(120, 10, 5, 0.35);
+    }
+  }
+
+  /* fix: flare as the box scrolls into view instead of at page load
+     (browsers without scroll-driven animations keep the timed version above) */
+  @supports (animation-timeline: view()) {
+    .post-body blockquote.talisman-box {
+      animation: tb-flare linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 100%;
+    }
+  }
+}
+
+/* === [INLINE] DOOR GOD IMPRINT (门神烙印, from ~ch 132) === */
+/* a small vermilion seal set in the line of text, matching the talisman's seal stamp:
+   a span with class imprint, role img and an aria-label */
+.post-body .imprint {
+  display: inline-block;
+  min-width: 1.5em;
+  height: 1.5em;
+  margin: 0 0.2em;
+  padding: 0 0.15em;
+  line-height: 1.5em;
+  vertical-align: -0.25em;
+  text-align: center;
+  text-indent: 0;
+  letter-spacing: 0;
+  font-family: "Noto Serif SC", serif;
+  font-size: 0.85em;
+  font-style: normal;
+  /* fix: stays upright inside italic blocks */
+  font-weight: 700;
+  color: #f4e4b0;
+  background: #a8221a;
+  /* cinnabar */
+  border-radius: 3px;
+  box-shadow:
+    inset 0 0 0 1.5px rgba(244, 228, 176, 0.55),
+    0 0 0 1px #a8221a;
+  /* the seal's thin inner frame */
+  transform: rotate(-4deg);
+}
+
+/* .lit: the imprint flaring up, when the text says it activates */
+.post-body .imprint.lit {
+  box-shadow:
+    inset 0 0 0 1.5px rgba(244, 228, 176, 0.55),
+    0 0 0 1px #a8221a,
+    0 0 8px 1px rgba(230, 60, 40, 0.6);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .post-body .imprint.lit {
+    animation: imprint-flare 2.4s ease-in-out infinite;
+  }
+
+  @keyframes imprint-flare {
+
+    0%,
+    100% {
+      box-shadow:
+        inset 0 0 0 1.5px rgba(244, 228, 176, 0.55),
+        0 0 0 1px #a8221a,
+        0 0 4px 0 rgba(230, 60, 40, 0.35);
+    }
+
+    50% {
+      box-shadow:
+        inset 0 0 0 1.5px rgba(244, 228, 176, 0.75),
+        0 0 0 1px #a8221a,
+        0 0 12px 3px rgba(230, 60, 40, 0.75);
+    }
+  }
+}
+
+/* === [QUOTE TYPE] SINGLE OFFICIAL NOTICE === */
+.post-body blockquote.notice {
+  position: relative;
+  max-width: 30em;
+  margin: 2.2em auto;
+  padding: 1.4em 1.6em 2.9em;
+  /* fix: more bottom room, so the seal no longer sits on the last line */
+  text-align: left;
+  font-style: normal;
+  /* fix: themes often italicize blockquotes */
+  background-color: #ece2c8;
+  /* coarse paper */
+  background-image: repeating-linear-gradient(0deg,
+      rgba(110, 85, 50, 0.04) 0 2px,
+      transparent 2px 5px);
+  border: 1px solid rgba(100, 75, 45, 0.4);
+  box-shadow:
+    0 4px 12px rgba(0, 0, 0, 0.4),
+    inset 0 0 20px rgba(110, 80, 40, 0.18);
+  color: #2e241a;
+}
+
+/* fix: hide any quote mark your theme draws on blockquotes */
+.post-body blockquote.notice::before {
+  content: none;
+}
+
+.post-body blockquote.notice p {
+  margin: 0;
+  font-family: Lora, Georgia, serif;
+  font-size: 0.95em;
+  line-height: 1.7;
+  color: #2e241a;
+}
+
+.post-body blockquote.notice p+p {
+  margin-top: 0.5em;
+}
+
+.post-body blockquote.notice p.notice-title {
+  margin-bottom: 0.7em;
+  text-align: center;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 1.1em;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #6b1c14;
+}
+
+/* red official seal, bottom right: data-seal="…" */
+/* fix: only drawn when data-seal is set (no empty box); the auto values stop theme offsets from moving it;
+   screen readers skip it (older browsers use the first content line) */
+.post-body blockquote.notice[data-seal]::after {
+  content: attr(data-seal);
+  content: attr(data-seal) / "";
+  position: absolute;
+  top: auto;
+  left: auto;
+  right: 1.2em;
+  bottom: 0.8em;
+  min-width: 2.4em;
+  height: 2.4em;
+  line-height: 2.4em;
+  padding: 0 0.3em;
+  text-align: center;
+  font-family: "Noto Serif SC", serif;
+  font-size: 0.8em;
+  color: rgba(170, 30, 22, 0.85);
+  border: 2px solid rgba(170, 30, 22, 0.75);
+  border-radius: 3px;
+  transform: rotate(-6deg);
+}
+
+.post-body blockquote.notice:not([data-seal])::after {
+  content: none;
+}
+
+/* weathered: faded, water-stained (ch 422) */
+/* fix: actual water stains (tide-mark rings and a damp blotch), not just fading */
+.post-body blockquote.notice.weathered {
+  background-color: #d9cdb0;
+  background-image:
+    radial-gradient(ellipse 26% 34% at 80% 28%,
+      transparent 58%,
+      rgba(120, 85, 40, 0.22) 64%,
+      rgba(120, 85, 40, 0.06) 70%,
+      transparent 75%),
+    radial-gradient(ellipse 18% 24% at 86% 38%,
+      transparent 55%,
+      rgba(120, 85, 40, 0.16) 62%,
+      transparent 70%),
+    radial-gradient(ellipse 30% 40% at 14% 82%,
+      rgba(130, 95, 50, 0.16),
+      transparent 70%),
+    repeating-linear-gradient(0deg,
+      rgba(110, 85, 50, 0.04) 0 2px,
+      transparent 2px 5px);
+  filter: sepia(0.25);
+}
+
+.post-body blockquote.notice.weathered p {
+  color: rgba(46, 36, 26, 0.75);
+}
+
+/* === [QUOTE TYPE] POSTING WALL === */
+.post-body blockquote.notice-wall {
+  margin: 2.2em 0;
+  padding: 1.4em;
+  font-style: normal;
+  /* fix: themes often italicize blockquotes */
+  background-color: #3a3530;
+  /* old plaster / wood */
+  background-image:
+    radial-gradient(circle at 20% 30%, rgba(0, 0, 0, 0.25), transparent 40%),
+    radial-gradient(circle at 80% 70%, rgba(0, 0, 0, 0.2), transparent 45%);
+  border: 6px solid #2a2016;
+  box-shadow:
+    inset 0 0 24px rgba(0, 0, 0, 0.6),
+    0 5px 14px rgba(0, 0, 0, 0.5);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12em, 1fr));
+  gap: 1.1em;
+  align-items: start;
+  overflow: hidden;
+  /* fix: the tilted sheets can't poke past the wall and make the page scroll sideways */
+}
+
+/* fix: in a grid, a theme's blockquote quote mark would become an extra cell and push the sheets around */
+.post-body blockquote.notice-wall::before,
+.post-body blockquote.notice-wall::after {
+  content: none;
+}
+
+/* each pinned sheet */
+.post-body blockquote.notice-wall .sheet {
+  --paper: #e6dcc2;
+  /* fix: one paper colour variable, reused by torn sheets */
+  position: relative;
+  padding: 1.1em 1em 0.9em;
+  background-color: var(--paper);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.45);
+  font-family: Lora, Georgia, serif;
+  font-size: 0.88em;
+  line-height: 1.6;
+  color: #2e241a;
+  transform: rotate(-1.2deg);
+}
+
+.post-body blockquote.notice-wall .sheet:nth-child(2n) {
+  transform: rotate(1.4deg);
+  --paper: #ddd2b5;
+}
+
+.post-body blockquote.notice-wall .sheet:nth-child(3n) {
+  transform: rotate(-0.4deg);
+}
+
+.post-body blockquote.notice-wall .sheet p {
+  margin: 0;
+  color: #2e241a;
+  font-family: Lora, Georgia, serif;
+}
+
+.post-body blockquote.notice-wall .sheet p+p {
+  margin-top: 0.4em;
+}
+
+.post-body blockquote.notice-wall .sheet .sheet-title {
+  margin-bottom: 0.4em;
+  font-variant: small-caps;
+  letter-spacing: 0.08em;
+  color: #6b1c14;
+}
+
+/* the pin */
+.post-body blockquote.notice-wall .sheet::before {
+  content: "";
+  position: absolute;
+  top: 0.35em;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0.55em;
+  height: 0.55em;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #9a9086, #4a433c);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.6);
+  z-index: 1;
+}
+
+/* faded / torn sheets */
+.post-body blockquote.notice-wall .sheet.faded {
+  opacity: 0.6;
+  filter: sepia(0.35);
+}
+
+/* fix: the torn paper is drawn by ::after, so the clip no longer removes the sheet's shadow,
+   and the shadow follows the torn edge */
+.post-body blockquote.notice-wall .sheet.torn {
+  padding-bottom: 1.6em;
+  isolation: isolate;
+  background: none;
+  box-shadow: none;
+  filter: drop-shadow(0 3px 4px rgba(0, 0, 0, 0.45));
+}
+
+.post-body blockquote.notice-wall .sheet.torn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-color: var(--paper);
+  clip-path: polygon(0 0,
+      100% 0,
+      100% 78%,
+      86% 84%,
+      72% 79%,
+      58% 88%,
+      41% 81%,
+      26% 90%,
+      12% 83%,
+      0 89%);
+}
+
+/* fix: a sheet that is both faded and torn keeps both effects */
+.post-body blockquote.notice-wall .sheet.torn.faded {
+  filter: sepia(0.35) drop-shadow(0 3px 4px rgba(0, 0, 0, 0.45));
+}
+
+/* the one sheet the scene focuses on */
+.post-body blockquote.notice-wall .sheet.focus {
+  outline: 2px solid rgba(188, 167, 114, 0.8);
+  outline-offset: 3px;
+  z-index: 1;
+}
+
+@media (max-width: 600px) {
+  .post-body blockquote.notice-wall {
+    grid-template-columns: 1fr;
+    gap: 1em;
+    padding: 1em 0.9em;
+    border-width: 4px;
+  }
+
+  /* full-width sheets: a smaller tilt, so their corners stay inside the wall */
+  .post-body blockquote.notice-wall .sheet {
+    transform: rotate(-0.5deg);
+  }
+
+  .post-body blockquote.notice-wall .sheet:nth-child(2n) {
+    transform: rotate(0.6deg);
+  }
+
+  .post-body blockquote.notice-wall .sheet:nth-child(3n) {
+    transform: none;
+  }
+}
+
+/* === [QUOTE TYPE] OPERA LYRICS === */
+.post-body blockquote.opera {
+  position: relative;
+  margin: 2.4em 0;
+  padding: 1.8em 1.6em 1.6em;
+  text-align: center;
+  font-style: normal;
+  /* fix: themes often italicize blockquotes */
+  background:
+    radial-gradient(ellipse at 50% 0%,
+      rgba(190, 40, 30, 0.22),
+      transparent 65%),
+    /* stage light */
+    linear-gradient(180deg, #1a0d0b 0%, #0e0706 100%);
+  border: none;
+  /* fix: clears a theme's left border on blockquotes */
+  border-top: 3px solid #8e1f15;
+  border-bottom: 3px solid #8e1f15;
+  box-shadow: inset 0 10px 18px -10px rgba(220, 180, 90, 0.25);
+}
+
+/* gold curtain fringe along the top */
+.post-body blockquote.opera::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 8px;
+  background: repeating-linear-gradient(90deg,
+      #bca772 0 6px,
+      transparent 6px 10px);
+  opacity: 0.55;
+}
+
+.post-body blockquote.opera p {
+  margin: 0;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: 1.15em;
+  line-height: 1.9;
+  letter-spacing: 0.04em;
+  color: #f2dfc0;
+  text-shadow: 0 0 8px rgba(230, 180, 120, 0.3);
+}
+
+.post-body blockquote.opera p+p {
+  margin-top: 0.4em;
+}
+
+/* percussion: gongs and cymbals */
+.post-body blockquote.opera p.beat {
+  font-family: Literata, serif;
+  font-style: normal;
+  font-size: 0.82em;
+  letter-spacing: 0.35em;
+  text-transform: lowercase;
+  color: #bca772;
+  text-shadow: none;
+  margin-bottom: 0.7em;
+}
+
+.post-body blockquote.opera p.beat .hit {
+  /* the loud final clash */
+  font-weight: 700;
+  font-size: 1.25em;
+  color: #e0c470;
+}
+
+/* the vocal flourish (drawn-out syllables like "hey-yaaa") */
+.post-body blockquote.opera .flourish {
+  font-style: normal;
+  letter-spacing: 0.18em;
+  color: #e9b98a;
+}
+
+/* optional role tag, e.g. data-role="Huadan" */
+/* fix: the auto values stop a theme's own blockquote::after offsets from moving the tag */
+.post-body blockquote.opera[data-role]::after {
+  content: attr(data-role);
+  position: absolute;
+  top: 0.9em;
+  right: 1em;
+  bottom: auto;
+  left: auto;
+  font-family: Literata, serif;
+  font-size: 0.68em;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(188, 167, 114, 0.7);
+}
+
+/* fix: with no role tag, hide any quote mark your theme draws there */
+.post-body blockquote.opera:not([data-role])::after {
+  content: none;
+}
+
+/* ghost troupe: colder, eerier */
+.post-body blockquote.opera.ghost {
+  background:
+    radial-gradient(ellipse at 50% 0%,
+      rgba(170, 30, 30, 0.28),
+      transparent 60%),
+    /* red moon */
+    linear-gradient(180deg, #0d0a0c 0%, #050405 100%);
+  border-color: #5c1712;
+}
+
+.post-body blockquote.opera.ghost p:not(.beat) {
+  color: #e8dcd6;
+  text-shadow:
+    0 0 6px rgba(220, 200, 230, 0.4),
+    0 0 18px rgba(170, 40, 40, 0.3);
+}
+
+/* motion (off for reduced-motion readers) */
+@media (prefers-reduced-motion: no-preference) {
+
+  /* a soft vibrato on the sung line */
+  .post-body blockquote.opera p:not(.beat) {
+    animation: op-vibrato 2.8s ease-in-out infinite;
+  }
+
+  /* the beat cues "strike" in */
+  .post-body blockquote.opera p.beat {
+    animation: op-strike 0.9s steps(4, end) both;
+  }
+
+  /* fix: the vibrato swells the line with transform instead of letter-spacing; animating letter-spacing
+     re-wrapped the lines every frame and made the page below the blockquote jump */
+  @keyframes op-vibrato {
+
+    0%,
+    100% {
+      transform: scaleX(1);
+    }
+
+    50% {
+      transform: scaleX(1.015);
+    }
+  }
+
+  /* fix: the strike also uses transform, so the beat line doesn't re-wrap as it lands */
+  @keyframes op-strike {
+    from {
+      opacity: 0;
+      transform: scaleX(1.6);
+    }
+
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  /* fix: strike as the beat line scrolls into view instead of at page load
+     (browsers without scroll-driven animations keep the timed version above) */
+  @supports (animation-timeline: view()) {
+    .post-body blockquote.opera p.beat {
+      animation: op-strike steps(4, end) both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 100%;
+    }
+  }
+}
+
+/* === [QUOTE TYPE] LETTER === */
+/* Handwriting: load Homemade Apple from Google Fonts in your theme */
+.post-body blockquote.letter {
+  position: relative;
+  max-width: 30em;
+  margin: 2.4em auto;
+  padding: 1.8em 2em 1.6em;
+  text-align: left;
+  font-style: normal;
+  /* fix: themes often italicize blockquotes */
+  background-color: #efe6d0;
+  /* letter paper */
+  background-image:
+    repeating-linear-gradient(90deg,
+      transparent 0 2.2em,
+      rgba(150, 40, 30, 0.1) 2.2em 2.25em),
+    /* faint red column lines */
+    radial-gradient(ellipse at center,
+      rgba(255, 252, 240, 0.4),
+      transparent 75%);
+  border: 1px solid rgba(120, 90, 55, 0.3);
+  box-shadow:
+    0 5px 14px rgba(0, 0, 0, 0.4),
+    inset 0 0 24px rgba(120, 85, 45, 0.22);
+  transform: rotate(0.6deg);
+}
+
+/* fix: hide any quote mark your theme draws on blockquotes */
+.post-body blockquote.letter::after {
+  content: none;
+}
+
+.post-body blockquote.letter p {
+  margin: 0;
+  font-family: "Homemade Apple", "IM Fell English", Georgia, serif;
+  /* handwriting */
+  font-size: 1em;
+  line-height: 1.9;
+  color: #2b2118;
+}
+
+.post-body blockquote.letter p+p {
+  margin-top: 0.5em;
+}
+
+.post-body blockquote.letter p.salutation {
+  margin-bottom: 0.7em;
+}
+
+.post-body blockquote.letter p.signature {
+  margin-top: 1em;
+  text-align: right;
+  font-style: italic;
+}
+
+/* fold creases */
+.post-body blockquote.letter::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg,
+      transparent 33%,
+      rgba(100, 70, 40, 0.1) 33.3%,
+      transparent 33.8%),
+    linear-gradient(180deg,
+      transparent 66%,
+      rgba(100, 70, 40, 0.1) 66.3%,
+      transparent 66.8%);
+  pointer-events: none;
+}
+
+/* --- Bloodstained: soaked edges and blots --- */
+/* fix: ragged dried-blood blots with darker rims and a few splatter specks, instead of perfect circles */
+.post-body blockquote.letter.bloodstained {
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400' preserveAspectRatio='none'%3E %3Cdefs%3E%3Cfilter id='rag3' x='-30%25' y='-30%25' width='160%25' height='160%25'%3E %3CfeTurbulence type='fractalNoise' baseFrequency='.035' numOctaves='3' seed='3' result='n'/%3E %3CfeDisplacementMap in='SourceGraphic' in2='n' scale='38' xChannelSelector='R' yChannelSelector='G'/%3E %3CfeGaussianBlur stdDeviation='.6'/%3E%3C/filter%3E%3Cfilter id='rag8' x='-30%25' y='-30%25' width='160%25' height='160%25'%3E %3CfeTurbulence type='fractalNoise' baseFrequency='.035' numOctaves='3' seed='8' result='n'/%3E %3CfeDisplacementMap in='SourceGraphic' in2='n' scale='30' xChannelSelector='R' yChannelSelector='G'/%3E %3CfeGaussianBlur stdDeviation='.6'/%3E%3C/filter%3E%3Cfilter id='rag13' x='-30%25' y='-30%25' width='160%25' height='160%25'%3E %3CfeTurbulence type='fractalNoise' baseFrequency='.035' numOctaves='3' seed='13' result='n'/%3E %3CfeDisplacementMap in='SourceGraphic' in2='n' scale='22' xChannelSelector='R' yChannelSelector='G'/%3E %3CfeGaussianBlur stdDeviation='.6'/%3E%3C/filter%3E%3Cfilter id='sp'%3E%3CfeGaussianBlur stdDeviation='.4'/%3E%3C/filter%3E%3C/defs%3E %3Cg filter='url(%23rag3)'%3E %3Ccircle cx='26' cy='30' r='64' fill='%234a0805' fill-opacity='0.72'/%3E %3Ccircle cx='26' cy='30' r='55.04' fill='%236b120a' fill-opacity='0.432'/%3E %3Ccircle cx='26' cy='30' r='35.2' fill='%237d170d' fill-opacity='0.252'/%3E %3C/g%3E%3Cg filter='url(%23rag8)'%3E %3Ccircle cx='578' cy='374' r='60' fill='%234a0805' fill-opacity='0.68'/%3E %3Ccircle cx='578' cy='374' r='51.6' fill='%236b120a' fill-opacity='0.40800000000000003'/%3E %3Ccircle cx='578' cy='374' r='33.0' fill='%237d170d' fill-opacity='0.238'/%3E %3C/g%3E%3Cg filter='url(%23rag13)'%3E %3Ccircle cx='420' cy='58' r='20' fill='%234a0805' fill-opacity='0.45'/%3E %3Ccircle cx='420' cy='58' r='17.2' fill='%236b120a' fill-opacity='0.27'/%3E %3Ccircle cx='420' cy='58' r='11.0' fill='%237d170d' fill-opacity='0.1575'/%3E %3C/g%3E %3Cg filter='url(%23sp)'%3E%3Ccircle cx='140' cy='40' r='3' fill='%234a0805' fill-opacity='.7'/%3E%3Ccircle cx='160' cy='58' r='2' fill='%234a0805' fill-opacity='.7'/%3E%3Ccircle cx='125' cy='70' r='1.6' fill='%234a0805' fill-opacity='.7'/%3E%3Ccircle cx='520' cy='300' r='2.4' fill='%234a0805' fill-opacity='.7'/%3E%3Ccircle cx='498' cy='322' r='1.5' fill='%234a0805' fill-opacity='.7'/%3E%3Ccircle cx='430' cy='60' r='2.2' fill='%234a0805' fill-opacity='.7'/%3E%3Ccircle cx='446' cy='48' r='1.2' fill='%234a0805' fill-opacity='.7'/%3E%3C/g%3E%3C/svg%3E"),
+    repeating-linear-gradient(90deg,
+      transparent 0 2.2em,
+      rgba(150, 40, 30, 0.1) 2.2em 2.25em),
+    radial-gradient(ellipse at center,
+      rgba(255, 252, 240, 0.35),
+      transparent 75%);
+  background-size:
+    100% 100%,
+    auto,
+    auto;
+  background-repeat: no-repeat, repeat, no-repeat;
+  box-shadow:
+    0 5px 14px rgba(0, 0, 0, 0.45),
+    inset 0 0 34px rgba(110, 10, 5, 0.45);
+}
+
+/* words blurred by blood, or ink run red */
+.post-body blockquote.letter .smudged {
+  color: rgba(120, 20, 12, 0.8);
+  filter: blur(0.7px);
+}
+
+/* --- Fragments: only broken words survive (ch 537); pale text, for dark pages --- */
+.post-body blockquote.letter.fragments {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  transform: none;
+  text-align: center;
+}
+
+.post-body blockquote.letter.fragments::before {
+  display: none;
+}
+
+.post-body blockquote.letter.fragments p {
+  letter-spacing: 0.25em;
+  color: #c9b7a8;
+  text-shadow: 0 0 6px rgba(150, 30, 20, 0.6);
+}
+
+.post-body blockquote.letter .gap {
+  opacity: 0.4;
+  letter-spacing: 0.4em;
+}
+
+/* motion (off for reduced-motion readers) */
+@media (prefers-reduced-motion: no-preference) {
+
+  /* blood seeping in after it's read (ch 362–363) */
+  .post-body blockquote.letter.seeping {
+    animation: letter-seep 6s ease-in 1.5s forwards;
+  }
+
+  @keyframes letter-seep {
+    to {
+      box-shadow:
+        0 5px 14px rgba(0, 0, 0, 0.45),
+        inset 0 0 70px 10px rgba(110, 10, 5, 0.7);
+    }
+  }
+
+  /* gone on waking: the letter fades out.
+     fix: on a timer the letter faded before readers reached it, so the fade now only runs in the
+     scroll-driven version below; other browsers keep the letter readable */
+  @keyframes letter-vanish {
+    to {
+      opacity: 0.08;
+      filter: blur(3px);
+    }
+  }
+
+  /* fragments flicker as they re-form */
+  .post-body blockquote.letter.fragments p {
+    animation: letter-flicker 2.2s steps(6, end) both;
+  }
+
+  @keyframes letter-flicker {
+    0% {
+      opacity: 0;
+    }
+
+    40% {
+      opacity: 0.8;
+    }
+
+    55% {
+      opacity: 0.3;
+    }
+
+    100% {
+      opacity: 1;
+    }
+  }
+
+  /* fix: tie the effects to the reader's scroll instead of page load.
+     The fragments flicker in as they arrive, blood seeps in while the letter is on screen,
+     and a vanishing letter fades as it scrolls away. */
+  @supports (animation-timeline: view()) {
+    .post-body blockquote.letter.fragments p {
+      animation: letter-flicker steps(6, end) both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 100%;
+    }
+
+    .post-body blockquote.letter.seeping {
+      animation: letter-seep linear both;
+      animation-timeline: view();
+      animation-range: contain 0% contain 50%;
+    }
+
+    .post-body blockquote.letter.vanishing {
+      animation: letter-vanish linear both;
+      animation-timeline: view();
+      animation-range: exit 0% exit 70%;
+    }
+  }
+}
+
+/* === [QUOTE TYPE] Investiture of the Gods prompt === */
+.post-body blockquote.system {
+  position: relative;
+  margin: 1.75em 0;
+  padding: 1em 1.3em;
+  text-align: left;
+  background: linear-gradient(180deg,
+      rgba(110, 12, 12, 0.22),
+      rgba(50, 0, 0, 0.18));
+  border: 1px solid rgba(160, 32, 28, 0.55);
+  border-radius: 2px;
+  box-shadow:
+    0 0 14px rgba(150, 20, 20, 0.18),
+    inset 0 0 18px rgba(90, 0, 0, 0.35);
+  letter-spacing: 0.015em;
+  font-size: 0.95em;
+}
+
+.post-body blockquote.system p {
+  margin: 0;
+  font-family: Literata, serif;
+  color: #ffe9d8;
+  /* parchment, slightly warmer than #fff1cd */
+  text-shadow: 0 0 6px rgba(160, 20, 20, 0.35);
+}
+
+.post-body blockquote.system p+p {
+  margin-top: 0.55em;
+}
+
+/* seal corners: crimson instead of gold (both drawn by ::after, so ::before is free for the label) */
+.post-body blockquote.system::after {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  pointer-events: none;
+  background:
+    linear-gradient(#b3261e, #b3261e) right top / 10px 2px no-repeat,
+    linear-gradient(#b3261e, #b3261e) right top / 2px 10px no-repeat,
+    linear-gradient(#b3261e, #b3261e) left bottom / 10px 2px no-repeat,
+    linear-gradient(#b3261e, #b3261e) left bottom / 2px 10px no-repeat;
+}
+
+.post-body blockquote.system[data-label]::before {
+  content: attr(data-label);
+  display: block;
+  font-family: Literata, serif;
+  margin-bottom: 0.45em;
+  font-size: 0.72em;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #bca772;
+  /* your gold */
+  text-shadow: none;
+}
+
+/* merit numbers, rewards: a span with class merit, e.g. +150 merit */
+.post-body blockquote.system .merit {
+  color: #d9c07a;
+  font-weight: 500;
+}
+
+/* [QUOTE TYPE] "Note:" sub-lines (注：) */
+.post-body blockquote.system p.note {
+  margin-top: 0.7em;
+  padding-top: 0.55em;
+  border-top: 1px dashed rgba(179, 38, 30, 0.45);
+  font-size: 0.88em;
+  font-style: italic;
+  color: rgba(243, 220, 203, 0.75);
+  text-shadow: none;
+}
+
+/* poetic verdicts (the List's couplet-style comments, from ~ch 113) */
+.post-body blockquote.system.verdict {
+  text-align: center;
+  padding: 1.2em 1.5em;
+}
+
+.post-body blockquote.system.verdict p {
+  font-style: italic;
+  letter-spacing: 0.06em;
+  line-height: 1.9;
+}
+
+/* optional faint "pulse" glow; disabled for readers who prefer reduced motion */
+@media (prefers-reduced-motion: no-preference) {
+  .post-body blockquote.system {
+    animation: list-glow 4s ease-in-out infinite;
+  }
+
+  @keyframes list-glow {
+
+    0%,
+    100% {
+      box-shadow:
+        0 0 14px rgba(150, 20, 20, 0.18),
+        inset 0 0 18px rgba(90, 0, 0, 0.35);
+    }
+
+    50% {
+      box-shadow:
+        0 0 20px rgba(170, 25, 25, 0.3),
+        inset 0 0 22px rgba(110, 0, 0, 0.45);
+    }
+  }
+}
+
+/* === [QUOTE TYPE] THE INVESTITURE OF THE GODS SCROLL (as seen in her mind, ch 10) === */
+/* The scroll itself */
+.post-body blockquote.investiture {
+  position: relative;
+  margin: 2.8em 1.4em;
+  padding: 1.8em 2em 1.6em;
+  text-align: left;
+  font-style: normal;
+  /* fix: themes often italicize blockquotes */
+  background:
+    radial-gradient(ellipse at 50% 45%,
+      rgba(130, 25, 15, 0.35),
+      transparent 70%),
+    repeating-linear-gradient(0deg,
+      rgba(0, 0, 0, 0.07) 0 2px,
+      transparent 2px 6px),
+    /* parchment grain */
+    linear-gradient(180deg, #3a0f0b 0%, #2a0907 55%, #1c0504 100%);
+  /* parchment stained deep crimson */
+  border: none;
+  /* fix: clears a theme's left border on blockquotes */
+  border-top: 1px solid rgba(150, 30, 20, 0.5);
+  border-bottom: 1px solid rgba(150, 30, 20, 0.5);
+  box-shadow:
+    inset 0 0 0 1px rgba(0, 0, 0, 0.5),
+    inset 0 0 38px 6px rgba(110, 5, 0, 0.75),
+    /* blood seeping in from the edges */
+    0 0 30px 12px rgba(20, 6, 28, 0.75),
+    0 0 60px 26px rgba(10, 2, 14, 0.5);
+  /* shrouded in dark qi */
+}
+
+/* the two rollers of a handscroll; the auto values stop a theme's own blockquote::before/::after offsets from moving them */
+.post-body blockquote.investiture::before,
+.post-body blockquote.investiture::after {
+  content: "";
+  position: absolute;
+  top: -12px;
+  bottom: -12px;
+  width: 12px;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #120806 0%, #3b2418 45%, #0d0504 100%);
+  box-shadow:
+    0 0 10px rgba(0, 0, 0, 0.8),
+    0 0 16px rgba(40, 10, 50, 0.6);
+}
+
+.post-body blockquote.investiture::before {
+  left: -12px;
+  right: auto;
+}
+
+.post-body blockquote.investiture::after {
+  right: -12px;
+  left: auto;
+}
+
+.post-body blockquote.investiture p {
+  margin: 0;
+  font-family: Literata, Georgia, serif;
+  line-height: 1.75;
+  color: #ecd8c8;
+  font-size: 14px;
+  text-shadow: 0 0 6px rgba(120, 10, 5, 0.5);
+}
+
+.post-body blockquote.investiture p+p {
+  margin-top: 0.6em;
+}
+
+/* the rows of divine positions (Mobile-First approach) */
+.post-body blockquote.investiture .positions {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.7em 0.6em;
+  margin-top: 1.3em;
+  padding-top: 1.1em;
+  border-top: 1px solid rgba(160, 30, 20, 0.35);
+}
+
+@media (min-width: 400px) {
+  .post-body blockquote.investiture .positions {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 600px) {
+  .post-body blockquote.investiture .positions {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 800px) {
+  .post-body blockquote.investiture .positions {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+  }
+}
+
+/* each position: a dark tablet, obscured by mist and locked by a seal */
+.post-body blockquote.investiture .slot {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: 3.6em;
+  overflow: hidden;
+  border: 1px solid rgba(190, 150, 90, 0.22);
+  border-radius: 0.4em 0.4em 0.15em 0.15em;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.55), rgba(30, 5, 5, 0.7));
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.9);
+}
+
+.post-body blockquote.investiture .slot::before {
+  /* the mist over it */
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 60%,
+      rgba(75, 40, 95, 0.55),
+      transparent 75%);
+  filter: blur(3px);
+}
+
+.post-body blockquote.investiture .slot::after {
+  content: "封";
+  content: "封" / "";
+  position: relative;
+  font-family: "Noto Serif SC", serif;
+  font-size: 0.95em;
+  color: rgba(180, 40, 30, 0.55);
+  filter: blur(0.8px);
+}
+
+/* the empty position she reaches for */
+.post-body blockquote.investiture .slot.touched {
+  border-color: rgba(220, 70, 50, 0.7);
+  box-shadow:
+    inset 0 0 10px rgba(0, 0, 0, 0.9),
+    0 0 10px rgba(200, 40, 25, 0.55);
+}
+
+/* an unlocked position, for later chapters */
+.post-body blockquote.investiture .slot.open {
+  writing-mode: vertical-rl;
+  font-family: "Noto Serif SC", serif;
+  font-size: 0.9em;
+  letter-spacing: 0.1em;
+  color: #e0c470;
+  text-shadow: 0 0 8px rgba(224, 196, 112, 0.45);
+  border-color: rgba(188, 167, 114, 0.7);
+  background: linear-gradient(180deg,
+      rgba(60, 40, 10, 0.5),
+      rgba(30, 10, 5, 0.7));
+}
+
+.post-body blockquote.investiture .slot.open::before,
+.post-body blockquote.investiture .slot.open::after {
+  content: none;
+}
+
+@media (max-width: 600px) {
+  .post-body blockquote.investiture {
+    margin: 2.6em 0.9em;
+    padding: 1.4em 1.3em 1.3em;
+  }
+
+  .post-body blockquote.investiture .slot {
+    height: 3.1em;
+  }
+}
+
+/* motion (off for reduced-motion readers: the scroll is simply open) */
+@media (prefers-reduced-motion: no-preference) {
+  .post-body blockquote.investiture {
+    animation: inv-seep 5s ease-in-out infinite alternate;
+  }
+
+  .post-body blockquote.investiture .slot::before {
+    animation: inv-mist 4s ease-in-out infinite alternate;
+  }
+
+  .post-body blockquote.investiture .slot:nth-child(odd)::before {
+    animation-delay: -2s;
+  }
+
+  @keyframes inv-seep {
+    from {
+      box-shadow:
+        inset 0 0 0 1px rgba(0, 0, 0, 0.5),
+        inset 0 0 38px 6px rgba(110, 5, 0, 0.75),
+        0 0 30px 12px rgba(20, 6, 28, 0.75),
+        0 0 60px 26px rgba(10, 2, 14, 0.5);
+    }
+
+    to {
+      box-shadow:
+        inset 0 0 0 1px rgba(0, 0, 0, 0.5),
+        inset 0 0 54px 12px rgba(130, 8, 0, 0.85),
+        0 0 34px 14px rgba(24, 6, 34, 0.8),
+        0 0 66px 30px rgba(10, 2, 14, 0.55);
+    }
+  }
+
+  @keyframes inv-mist {
+    from {
+      opacity: 0.55;
+      transform: translateY(0.15em);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(-0.15em);
+    }
+  }
+}
+
+/* === [QUOTE TYPE] THE INVESTITURE SCROLL, HOWLING (ch 114) === */
+/* The same crimson handscroll as above, but "wreathed in howling cold wind": frost-pale light on the edges, a chill
+   glow instead of the purple dark qi, and streaks of wind racing across it and out past its rollers.
+   Markup: class "investiture howling", with <span class="wind" aria-hidden="true"></span> as the first child. */
+.post-body blockquote.investiture.howling {
+  background:
+    radial-gradient(ellipse at 50% 45%,
+      rgba(130, 25, 15, 0.32),
+      transparent 70%),
+    repeating-linear-gradient(0deg,
+      rgba(0, 0, 0, 0.07) 0 2px,
+      transparent 2px 6px),
+    linear-gradient(180deg, #33100f 0%, #260a09 55%, #190506 100%);
+  border-top-color: rgba(170, 205, 230, 0.45);
+  border-bottom-color: rgba(170, 205, 230, 0.45);
+  box-shadow:
+    inset 0 0 0 1px rgba(0, 0, 0, 0.5),
+    inset 0 0 38px 6px rgba(110, 5, 0, 0.7),
+    inset 0 0 22px rgba(170, 205, 230, 0.14),
+    0 0 30px 12px rgba(48, 68, 92, 0.6),
+    0 0 60px 26px rgba(24, 34, 50, 0.45);
+}
+
+.post-body blockquote.investiture.howling p {
+  color: #e6dcd8;
+  text-shadow:
+    0 0 6px rgba(120, 10, 5, 0.5),
+    0 0 12px rgba(150, 190, 220, 0.16);
+}
+
+/* the rollers, rimed over */
+.post-body blockquote.investiture.howling::before,
+.post-body blockquote.investiture.howling::after {
+  background: linear-gradient(90deg, #0d0a0c 0%, #34302f 45%, #0a0709 100%);
+  box-shadow:
+    0 0 10px rgba(0, 0, 0, 0.8),
+    0 0 16px rgba(110, 150, 185, 0.5);
+}
+
+/* the wind: thin pale streaks, strongest at the edges and trailing out past them (aria-hidden; pointer-events off so
+   it never blocks selecting the text) */
+.post-body blockquote.investiture.howling .wind {
+  position: absolute;
+  inset: -1.4em -2em;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 110px 2px at 50% 50%, rgba(205, 225, 240, 0.34), transparent) 0 0 / 240px 41px,
+    radial-gradient(ellipse 150px 1.5px at 50% 50%, rgba(190, 215, 235, 0.27), transparent) 70px 20px / 330px 57px,
+    radial-gradient(ellipse 80px 2px at 50% 50%, rgba(220, 235, 245, 0.22), transparent) 30px 9px / 180px 73px,
+    radial-gradient(ellipse at 50% 50%, rgba(140, 170, 195, 0.12), transparent 70%);
+  background-repeat: repeat, repeat, repeat, no-repeat;
+  -webkit-mask-image: radial-gradient(ellipse closest-side, rgba(0, 0, 0, 0.2) 40%, #000 85%, transparent 100%);
+  mask-image: radial-gradient(ellipse closest-side, rgba(0, 0, 0, 0.2) 40%, #000 85%, transparent 100%);
+}
+
+@media (max-width: 600px) {
+  .post-body blockquote.investiture.howling .wind {
+    inset: -0.9em;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .post-body blockquote.investiture.howling {
+    animation: inv-chill 4s ease-in-out infinite alternate;
+  }
+
+  .post-body blockquote.investiture.howling .wind {
+    animation: inv-gale 6s linear infinite;
+  }
+
+  /* the slots stay still: no drifting mist, only the scroll and the wind move */
+  .post-body blockquote.investiture.howling .slot::before {
+    animation: none;
+  }
+
+  /* each layer travels a whole number of its own tiles, so the loop is seamless; the longer tiles move faster */
+  @keyframes inv-gale {
+    from {
+      background-position: 0 0, 70px 20px, 30px 9px, 0 0;
+    }
+
+    to {
+      background-position: -240px 0, -590px 20px, -510px 9px, 0 0;
+    }
+  }
+
+  @keyframes inv-chill {
+    from {
+      box-shadow:
+        inset 0 0 0 1px rgba(0, 0, 0, 0.5),
+        inset 0 0 38px 6px rgba(110, 5, 0, 0.7),
+        inset 0 0 22px rgba(170, 205, 230, 0.14),
+        0 0 30px 12px rgba(48, 68, 92, 0.6),
+        0 0 60px 26px rgba(24, 34, 50, 0.45);
+    }
+
+    to {
+      box-shadow:
+        inset 0 0 0 1px rgba(0, 0, 0, 0.5),
+        inset 0 0 50px 10px rgba(125, 8, 0, 0.78),
+        inset 0 0 32px rgba(170, 205, 230, 0.22),
+        0 0 34px 14px rgba(62, 86, 112, 0.66),
+        0 0 66px 30px rgba(28, 40, 58, 0.5);
+    }
+  }
+}
+
+/* === [ARTIFACT] THE GHOST STELE (鬼碑, ch 535–790) === */
+/* The physical form the Investiture of the Gods takes once Zhao's power grows: a black stele, dark as an abyss,
+   that swallows light. Shrine niches (神龛) are carved into its face, and the conferred deities return to them
+   as black qi. */
+.post-body blockquote.stele {
+  position: relative;
+  max-width: 18em;
+  margin: 3em auto 4.2em;
+  padding: 2.6em 1.4em 1.6em;
+  text-align: center;
+  font-style: normal;
+  /* fix: themes often italicize blockquotes */
+  background-color: #060506;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='s' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 .14 0 0 0 -.04'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23s)'/%3E%3C/svg%3E"),
+    /* stone grain, barely there */
+    radial-gradient(ellipse at 50% 0%,
+      rgba(255, 255, 255, 0.05),
+      transparent 60%),
+    linear-gradient(90deg,
+      rgba(255, 255, 255, 0.03),
+      transparent 18%,
+      transparent 82%,
+      rgba(255, 255, 255, 0.03));
+  background-size:
+    200px 200px,
+    auto,
+    auto;
+  border: none;
+  /* fix: clears a theme's left border on blockquotes */
+  border-radius: 48% 48% 3px 3px / 9% 9% 3px 3px;
+  /* the arched head of the stele */
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.06),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.04),
+    inset 0 0 40px rgba(0, 0, 0, 0.9),
+    0 0 40px 18px rgba(0, 0, 0, 0.85),
+    0 0 90px 40px rgba(14, 4, 18, 0.5);
+  /* dark as an abyss: it swallows the light around it */
+}
+
+/* fix: hide any quote mark your theme draws on blockquotes */
+.post-body blockquote.stele::before {
+  content: none;
+}
+
+.post-body blockquote.stele::after {
+  content: "";
+  position: absolute;
+  top: auto;
+  bottom: -1.6em;
+  left: -1.2em;
+  right: -1.2em;
+  height: 1.6em;
+  border-radius: 3px 3px 2px 2px;
+  background: linear-gradient(180deg, #0b090a 0%, #030203 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.05),
+    0 8px 18px rgba(0, 0, 0, 0.8);
+}
+
+.post-body blockquote.stele p {
+  margin: 0;
+}
+
+/* an inscription cut into the stone */
+.post-body blockquote.stele p.carved {
+  margin-bottom: 0.9em;
+  font-family: "Noto Serif SC", "Songti SC", serif;
+  font-size: 1.3em;
+  letter-spacing: 0.4em;
+  text-indent: 0.4em;
+  /* balances the space letter-spacing adds after the last character */
+  color: #020102;
+  text-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.12),
+    0 -1px 0 rgba(0, 0, 0, 0.9);
+  /* incised: a lit lower lip, a shadowed upper edge */
+}
+
+/* the shrine niches */
+.post-body blockquote.stele .niches {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.9em 0.7em;
+}
+
+.post-body blockquote.stele .niche {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  height: 5.2em;
+  overflow: hidden;
+  border-radius: 50% 50% 0.2em 0.2em / 30% 30% 0.2em 0.2em;
+  /* arched like a shrine */
+  background: radial-gradient(ellipse at 50% 30%, #0a0809, #000 75%);
+  box-shadow:
+    inset 0 4px 8px #000,
+    inset 0 -1px 0 rgba(255, 255, 255, 0.07),
+    0 1px 0 rgba(255, 255, 255, 0.05);
+  writing-mode: vertical-rl;
+  font-family: "Noto Serif SC", serif;
+  font-size: 0.85em;
+  letter-spacing: 0.12em;
+  color: rgba(201, 178, 122, 0.85);
+  text-shadow:
+    0 0 6px #000,
+    0 0 2px #000;
+}
+
+/* the niche at the top, where a deity's shadow sits looking down (ch 550–551) */
+.post-body blockquote.stele .niche.crown {
+  grid-column: 1 / -1;
+  justify-self: center;
+  width: 42%;
+  height: 6.4em;
+}
+
+/* a conferred deity, returned to its niche as black qi: a seated shadow against a faint red glow */
+.post-body blockquote.stele .niche.seated {
+  background: radial-gradient(ellipse at 50% 45%,
+      rgba(110, 18, 14, 0.4),
+      #000 72%);
+}
+
+.post-body blockquote.stele .niche.seated::before {
+  content: "";
+  position: absolute;
+  inset: 14% 16% 0;
+  z-index: -1;
+  background:
+    radial-gradient(circle at 50% 24%, #000 0 0.55em, transparent 0.6em),
+    /* head */
+    radial-gradient(ellipse 48% 62% at 50% 100%, #000 97%, transparent 100%);
+  /* shoulders and seated body */
+  filter: blur(0.6px) drop-shadow(0 0 4px rgba(40, 0, 0, 0.9));
+}
+
+/* a niche just opened on the stele (ch 692): its edges still glow */
+.post-body blockquote.stele .niche.new {
+  box-shadow:
+    inset 0 4px 8px #000,
+    inset 0 0 12px rgba(200, 50, 30, 0.55),
+    0 0 10px rgba(200, 60, 30, 0.45);
+}
+
+@media (max-width: 600px) {
+  .post-body blockquote.stele {
+    max-width: 15em;
+    padding: 2.2em 1.1em 1.3em;
+  }
+
+  .post-body blockquote.stele .niches {
+    gap: 0.7em 0.5em;
+  }
+
+  .post-body blockquote.stele .niche {
+    height: 4.6em;
+  }
+}
+
+/* motion (off for reduced-motion readers: the stele simply stands) */
+@media (prefers-reduced-motion: no-preference) {
+
+  /* the abyss breathes; the black qi in each seated niche stirs; a new niche keeps glowing */
+  .post-body blockquote.stele {
+    animation: stele-abyss 6s ease-in-out infinite alternate;
+  }
+
+  .post-body blockquote.stele .niche.seated::before {
+    animation: stele-qi 4s ease-in-out infinite alternate;
+  }
+
+  .post-body blockquote.stele .niche.seated:nth-child(even)::before {
+    animation-delay: -2s;
+  }
+
+  .post-body blockquote.stele .niche.new {
+    animation:
+      stele-carve 1.6s ease-out both,
+      stele-ember 2.4s ease-in-out 1.6s infinite alternate;
+  }
+
+  /* .rising: it rises up out of the dark over her hell (ch 535) */
+  .post-body blockquote.stele.rising {
+    animation:
+      stele-rise 2.6s ease-out both,
+      stele-abyss 6s ease-in-out 2.6s infinite alternate;
+  }
+
+  @keyframes stele-abyss {
+    from {
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.06),
+        inset 0 0 0 1px rgba(255, 255, 255, 0.04),
+        inset 0 0 40px rgba(0, 0, 0, 0.9),
+        0 0 40px 18px rgba(0, 0, 0, 0.85),
+        0 0 90px 40px rgba(14, 4, 18, 0.5);
+    }
+
+    to {
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.06),
+        inset 0 0 0 1px rgba(255, 255, 255, 0.04),
+        inset 0 0 40px rgba(0, 0, 0, 0.9),
+        0 0 50px 24px rgba(0, 0, 0, 0.9),
+        0 0 110px 52px rgba(18, 4, 24, 0.6);
+    }
+  }
+
+  @keyframes stele-qi {
+    from {
+      opacity: 0.75;
+      transform: translateY(0.08em) scale(0.98);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(-0.08em) scale(1.02);
+    }
+  }
+
+  @keyframes stele-carve {
+    from {
+      clip-path: inset(50% 50% 50% 50% round 50%);
+    }
+
+    to {
+      clip-path: inset(0 0 0 0 round 0);
+    }
+  }
+
+  @keyframes stele-ember {
+    from {
+      box-shadow:
+        inset 0 4px 8px #000,
+        inset 0 0 8px rgba(200, 50, 30, 0.35),
+        0 0 6px rgba(200, 60, 30, 0.3);
+    }
+
+    to {
+      box-shadow:
+        inset 0 4px 8px #000,
+        inset 0 0 14px rgba(220, 60, 35, 0.7),
+        0 0 14px rgba(220, 70, 35, 0.55);
+    }
+  }
+
+  @keyframes stele-rise {
+    from {
+      opacity: 0;
+      transform: translateY(2.5em);
+      filter: brightness(0) blur(3px);
+    }
+
+    to {
+      opacity: 1;
+      transform: none;
+      filter: none;
+    }
+  }
+
+  /* rise and carve as the reader scrolls onto them, not at page load (browsers without
+	   scroll-driven animations keep the timed version above) */
+  @supports (animation-timeline: view()) {
+    .post-body blockquote.stele.rising {
+      animation:
+        stele-rise linear both,
+        stele-abyss 6s ease-in-out infinite alternate;
+      animation-timeline: view(), auto;
+      animation-range:
+        entry 0% entry 90%,
+        normal;
+    }
+
+    .post-body blockquote.stele .niche.new {
+      animation:
+        stele-carve linear both,
+        stele-ember 2.4s ease-in-out infinite alternate;
+      animation-timeline: view(), auto;
+      animation-range:
+        entry 20% cover 45%,
+        normal;
+    }
+  }
+}
+
+/* === [QUOTE TYPE] Conferral ceremony === */
+.post-body blockquote.conferral {
+  position: relative;
+  max-width: 30em;
+  margin: 2.6em auto;
+  padding: 1.8em 1.6em 1.6em;
+  text-align: center;
+  font-style: normal;
+  /* fix: themes often italicize blockquotes */
+  background:
+    radial-gradient(ellipse at 50% 35%,
+      rgba(150, 20, 15, 0.35),
+      transparent 65%),
+    linear-gradient(180deg, #140707 0%, #080303 100%);
+  border: 1px solid rgba(179, 38, 30, 0.6);
+  box-shadow:
+    0 0 24px rgba(150, 20, 15, 0.25),
+    inset 0 0 30px rgba(0, 0, 0, 0.8);
+}
+
+/* fix: hide any quote mark your theme draws on blockquotes */
+.post-body blockquote.conferral::before,
+.post-body blockquote.conferral::after {
+  content: none;
+}
+
+.post-body blockquote.conferral p {
+  margin: 0;
+  font-family: Literata, serif;
+}
+
+/* stage 1: the List's prompt */
+.post-body blockquote.conferral p.c-prompt {
+  font-size: 0.88em;
+  color: rgba(243, 220, 203, 0.8);
+  letter-spacing: 0.03em;
+}
+
+/* stage 2: the ghost-deity token with the ghost's image being traced */
+/* Give every path and circle in the token's SVG pathLength="200" so lines of any length trace fully */
+.post-body blockquote.conferral .c-token {
+  display: block;
+  width: 4.6em;
+  height: 6.8em;
+  margin: 1.1em auto 1em;
+  border-radius: 0.6em 0.6em 0.3em 0.3em;
+  background: linear-gradient(180deg, #1b1210, #0b0706);
+  border: 2px solid #4a2c1a;
+  box-shadow:
+    inset 0 0 12px rgba(0, 0, 0, 0.9),
+    0 0 14px rgba(170, 25, 18, 0.35);
+}
+
+.post-body blockquote.conferral .c-token svg {
+  width: 100%;
+  height: 100%;
+}
+
+.post-body blockquote.conferral .c-token path,
+.post-body blockquote.conferral .c-token circle {
+  fill: none;
+  stroke: #c3261a;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  filter: drop-shadow(0 0 3px rgba(200, 30, 20, 0.8));
+}
+
+/* stage 3: the name, inside a shrine-niche arch */
+.post-body blockquote.conferral .c-niche {
+  position: relative;
+  display: inline-block;
+  min-width: 12em;
+  margin: 0.4em auto 0.9em;
+  padding: 1em 1.4em 0.8em;
+  border: 2px solid #bca772;
+  border-bottom-width: 4px;
+  border-radius: 6em 6em 0.3em 0.3em / 3em 3em 0.3em 0.3em;
+  /* arched niche */
+  background: radial-gradient(ellipse at 50% 80%,
+      rgba(188, 167, 114, 0.18),
+      transparent 70%);
+}
+
+.post-body blockquote.conferral p.c-hanzi {
+  font-family: "Noto Serif SC", serif;
+  font-size: 1.05em;
+  letter-spacing: 0.45em;
+  text-indent: 0.45em;
+  /* fix: balances the space letter-spacing adds after the last character */
+  color: rgba(224, 196, 112, 0.8);
+}
+
+.post-body blockquote.conferral p.c-title {
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 1.45em;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-indent: 0.16em;
+  /* fix: same centring balance */
+  text-transform: uppercase;
+  color: #e9cf80;
+  text-shadow: 0 0 10px rgba(233, 207, 128, 0.45);
+}
+
+/* stage 4: completion + rewards */
+.post-body blockquote.conferral p.c-reward {
+  font-size: 0.85em;
+  color: #d9c07a;
+  letter-spacing: 0.04em;
+}
+
+.post-body blockquote.conferral p.c-reward+p.c-reward {
+  margin-top: 0.25em;
+}
+
+.post-body blockquote.conferral p.c-verdict {
+  /* the List's poetic comment */
+  margin-top: 0.9em;
+  padding-top: 0.7em;
+  border-top: 1px dashed rgba(179, 38, 30, 0.5);
+  font-style: italic;
+  font-size: 0.9em;
+  line-height: 1.8;
+  color: rgba(243, 220, 203, 0.85);
+}
+
+/* failed conferral (ch 469, 528): the niche stays dark */
+.post-body blockquote.conferral.failed .c-niche {
+  border-color: rgba(120, 110, 100, 0.5);
+  background: none;
+}
+
+.post-body blockquote.conferral.failed p.c-title {
+  color: rgba(200, 190, 180, 0.45);
+  text-shadow: none;
+  text-decoration: line-through;
+}
+
+.post-body blockquote.conferral.failed .c-token path,
+.post-body blockquote.conferral.failed .c-token circle {
+  stroke-dasharray: 4 6;
+  opacity: 0.6;
+}
+
+/* pledge: a ghost who swears herself in rather than being conferred by force (Meng Po, ch 695).
+   Same card and sequence, in merit gold instead of blood red */
+.post-body blockquote.conferral.pledge {
+  background:
+    radial-gradient(ellipse at 50% 35%,
+      rgba(188, 150, 70, 0.28),
+      transparent 65%),
+    linear-gradient(180deg, #120d06 0%, #070503 100%);
+  border-color: rgba(188, 167, 114, 0.7);
+  box-shadow:
+    0 0 24px rgba(188, 150, 70, 0.25),
+    inset 0 0 30px rgba(0, 0, 0, 0.8);
+}
+
+.post-body blockquote.conferral.pledge .c-token {
+  border-color: #6b5220;
+  box-shadow:
+    inset 0 0 12px rgba(0, 0, 0, 0.9),
+    0 0 14px rgba(200, 160, 70, 0.35);
+}
+
+.post-body blockquote.conferral.pledge .c-token path,
+.post-body blockquote.conferral.pledge .c-token circle {
+  stroke: #e0c470;
+  filter: drop-shadow(0 0 3px rgba(224, 196, 112, 0.7));
+}
+
+.post-body blockquote.conferral.pledge .c-niche {
+  border-color: #e0c470;
+  background: radial-gradient(ellipse at 50% 80%,
+      rgba(224, 196, 112, 0.28),
+      transparent 70%);
+  box-shadow: 0 0 16px rgba(224, 196, 112, 0.25);
+}
+
+.post-body blockquote.conferral.pledge p.c-verdict {
+  border-top-color: rgba(188, 167, 114, 0.5);
+}
+
+/* sequence animation (off for reduced-motion readers: everything just shows) */
+@media (prefers-reduced-motion: no-preference) {
+
+  .post-body blockquote.conferral .c-token path,
+  .post-body blockquote.conferral .c-token circle {
+    stroke-dasharray: 200;
+    stroke-dashoffset: 200;
+    animation: cf-trace 2.4s ease-out 0.6s forwards;
+  }
+
+  /* fix: a failed likeness starts tracing, then stops partway and is never finished
+     (before, the dashed outline just crawled instead of being drawn) */
+  .post-body blockquote.conferral.failed .c-token path,
+  .post-body blockquote.conferral.failed .c-token circle {
+    stroke-dasharray: 200;
+    animation: cf-trace-fail 2.4s ease-out 0.6s forwards;
+  }
+
+  .post-body blockquote.conferral .c-niche {
+    opacity: 0;
+    animation: cf-rise 1.4s ease-out 3s forwards;
+  }
+
+  .post-body blockquote.conferral p.c-reward,
+  .post-body blockquote.conferral p.c-verdict {
+    opacity: 0;
+    animation: cf-fade 1s ease-out 4.4s forwards;
+  }
+
+  .post-body blockquote.conferral.failed .c-niche {
+    animation:
+      cf-rise 1.4s ease-out 3s forwards,
+      cf-gutter 1.2s ease-in 4.4s forwards;
+  }
+
+  @keyframes cf-trace {
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+
+  @keyframes cf-trace-fail {
+    to {
+      stroke-dashoffset: 85;
+    }
+  }
+
+  @keyframes cf-rise {
+    from {
+      opacity: 0;
+      transform: translateY(0.6em);
+      filter: blur(3px);
+    }
+
+    to {
+      opacity: 1;
+      transform: none;
+      filter: none;
+    }
+  }
+
+  @keyframes cf-fade {
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes cf-gutter {
+    to {
+      opacity: 0.35;
+    }
+  }
+
+  /* fix: play the ceremony as the reader scrolls onto it, not at page load: the likeness is traced,
+     the niche rises, then the rewards appear, finishing once the whole ceremony is on screen.
+     Browsers without scroll-driven animations keep the timed sequence above. */
+  @supports (animation-timeline: view()) {
+    .post-body blockquote.conferral {
+      view-timeline-name: --conferral;
+    }
+
+    .post-body blockquote.conferral .c-token path,
+    .post-body blockquote.conferral .c-token circle {
+      animation: cf-trace linear both;
+      animation-timeline: --conferral;
+      animation-range: entry 5% entry 50%;
+    }
+
+    .post-body blockquote.conferral.failed .c-token path,
+    .post-body blockquote.conferral.failed .c-token circle {
+      animation: cf-trace-fail linear both;
+      animation-timeline: --conferral;
+      animation-range: entry 5% entry 50%;
+    }
+
+    .post-body blockquote.conferral .c-niche {
+      animation: cf-rise linear both;
+      animation-timeline: --conferral;
+      animation-range: entry 45% entry 75%;
+    }
+
+    .post-body blockquote.conferral p.c-reward,
+    .post-body blockquote.conferral p.c-verdict {
+      animation: cf-fade linear both;
+      animation-timeline: --conferral;
+      animation-range: entry 70% entry 100%;
+    }
+
+    .post-body blockquote.conferral.failed .c-niche {
+      animation:
+        cf-rise linear both,
+        cf-gutter linear forwards;
+      animation-timeline: --conferral, --conferral;
+      animation-range:
+        entry 45% entry 75%,
+        entry 80% entry 100%;
+    }
+  }
+}
+
+/* === [QUOTE TYPE] BOOK === */
+.post-body blockquote.book {
+  position: relative;
+  margin: 1.8em 0;
+  padding: 1.2em 1.5em 1.2em 1.8em;
+  background-color: rgba(188, 167, 114, 0.05);
+  border-left: 3px solid #bca772;
+  font-family: "Lora", Georgia, serif;
+  font-size: 0.98em;
+  font-style: italic;
+  line-height: 1.75;
+  color: #2c2c2c;
+  border-radius: 0 4px 4px 0;
+}
+
+@media (prefers-color-scheme: dark) {
+  .post-body blockquote.book {
+    color: #e5dec9;
+    background-color: rgba(188, 167, 114, 0.07);
+  }
+}
+
+/* === THE EIGHTEEN LEVELS OF HELL (十八层地狱) === */
+/* Not a blockquote: a div with class hell-map holding an ordered list of 18 rows, level 1 at the top.
+   Each row narrows and darkens as the hell deepens. Add "sealed" to a row (and leave out its text)
+   for levels the reader hasn't reached yet; "fengdu" marks levels 14–17, "abyss" marks level 18. */
+.post-body .hell-map {
+  content-visibility: auto;
+  position: relative;
+  max-width: 34em;
+  margin: 2.4em auto;
+  padding: 1.4em 1.2em 2.6em;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 0%,
+      rgba(150, 30, 20, 0.25),
+      transparent 60%),
+    linear-gradient(180deg, #1a0a08 0%, #0b0505 60%, #000 100%);
+  border: 1px solid rgba(150, 40, 30, 0.4);
+  border-radius: 4px;
+  box-shadow:
+    0 8px 24px rgba(0, 0, 0, 0.6),
+    inset 0 -60px 60px -20px #000;
+  font-family: Literata, Georgia, serif;
+  font-style: normal;
+  color: #ecd8c8;
+}
+
+.post-body .hell-map p {
+  margin: 0;
+}
+
+/* a red glow rising from the bottom of the pit */
+.post-body .hell-map::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 46%;
+  height: 2.4em;
+  transform: translateX(-50%);
+  background: radial-gradient(ellipse at 50% 100%,
+      rgba(170, 25, 15, 0.55),
+      transparent 70%);
+  pointer-events: none;
+}
+
+.post-body .hell-map .hm-title {
+  text-align: center;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 0.8em;
+  letter-spacing: 0.18em;
+  text-indent: 0.18em;
+  text-transform: uppercase;
+  color: #bca772;
+}
+
+.post-body .hell-map .hm-title span {
+  display: block;
+  margin-bottom: 0.2em;
+  font-family: "Noto Serif SC", "Songti SC", serif;
+  font-size: 1.6em;
+  letter-spacing: 0.4em;
+  text-indent: 0.4em;
+  text-transform: none;
+  color: #d8b46a;
+}
+
+/* the Ghost Gate (鬼门关) the dead pass through to enter */
+.post-body .hell-map .hm-gate {
+  width: fit-content;
+  margin: 0.9em auto 0;
+  padding: 0.45em 1.6em 0.35em;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 0.78em;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #e0c470;
+  background: linear-gradient(180deg, #2a1610, #120807);
+  border: 2px solid #6b4a2c;
+  border-bottom: none;
+  border-radius: 3em 3em 0 0 / 1.6em 1.6em 0 0;
+}
+
+.post-body .hell-map .hm-levels {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 3px solid #6b4a2c;
+}
+
+/* one level */
+.post-body .hell-map .lv {
+  --i: 0;
+  position: relative;
+  display: grid;
+  grid-template-columns: 2.7em 1fr;
+  align-items: center;
+  gap: 0.8em;
+  margin: 0 calc(var(--i) * 0.9%);
+  padding: 0.55em 0.8em;
+  background: hsl(5 55% calc(17% - var(--i) * 0.8%));
+  border-left: 1px solid rgba(190, 90, 60, 0.25);
+  border-right: 1px solid rgba(190, 90, 60, 0.25);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 170, 120, 0.08),
+    inset 0 -8px 12px rgba(0, 0, 0, 0.35);
+}
+
+.post-body .hell-map .lv:nth-child(2) {
+  --i: 1;
+}
+
+.post-body .hell-map .lv:nth-child(3) {
+  --i: 2;
+}
+
+.post-body .hell-map .lv:nth-child(4) {
+  --i: 3;
+}
+
+.post-body .hell-map .lv:nth-child(5) {
+  --i: 4;
+}
+
+.post-body .hell-map .lv:nth-child(6) {
+  --i: 5;
+}
+
+.post-body .hell-map .lv:nth-child(7) {
+  --i: 6;
+}
+
+.post-body .hell-map .lv:nth-child(8) {
+  --i: 7;
+}
+
+.post-body .hell-map .lv:nth-child(9) {
+  --i: 8;
+}
+
+.post-body .hell-map .lv:nth-child(10) {
+  --i: 9;
+}
+
+.post-body .hell-map .lv:nth-child(11) {
+  --i: 10;
+}
+
+.post-body .hell-map .lv:nth-child(12) {
+  --i: 11;
+}
+
+.post-body .hell-map .lv:nth-child(13) {
+  --i: 12;
+}
+
+.post-body .hell-map .lv:nth-child(14) {
+  --i: 13;
+}
+
+.post-body .hell-map .lv:nth-child(15) {
+  --i: 14;
+}
+
+.post-body .hell-map .lv:nth-child(16) {
+  --i: 15;
+}
+
+.post-body .hell-map .lv:nth-child(17) {
+  --i: 16;
+}
+
+.post-body .hell-map .lv:nth-child(18) {
+  --i: 17;
+}
+
+/* rows that carry a level class (l1 to l18) take that level's depth wherever they sit,
+   so a list can skip levels and level 18 still sits at the bottom of the pit */
+.post-body .hell-map .lv.l1 {
+  --i: 0;
+}
+
+.post-body .hell-map .lv.l2 {
+  --i: 1;
+}
+
+.post-body .hell-map .lv.l3 {
+  --i: 2;
+}
+
+.post-body .hell-map .lv.l4 {
+  --i: 3;
+}
+
+.post-body .hell-map .lv.l5 {
+  --i: 4;
+}
+
+.post-body .hell-map .lv.l6 {
+  --i: 5;
+}
+
+.post-body .hell-map .lv.l7 {
+  --i: 6;
+}
+
+.post-body .hell-map .lv.l8 {
+  --i: 7;
+}
+
+.post-body .hell-map .lv.l9 {
+  --i: 8;
+}
+
+.post-body .hell-map .lv.l10 {
+  --i: 9;
+}
+
+.post-body .hell-map .lv.l11 {
+  --i: 10;
+}
+
+.post-body .hell-map .lv.l12 {
+  --i: 11;
+}
+
+.post-body .hell-map .lv.l13 {
+  --i: 12;
+}
+
+.post-body .hell-map .lv.l14 {
+  --i: 13;
+}
+
+.post-body .hell-map .lv.l15 {
+  --i: 14;
+}
+
+.post-body .hell-map .lv.l16 {
+  --i: 15;
+}
+
+.post-body .hell-map .lv.l17 {
+  --i: 16;
+}
+
+.post-body .hell-map .lv.l18 {
+  --i: 17;
+}
+
+/* the level number, in a seal-like square */
+.post-body .hell-map .lv-no {
+  display: grid;
+  place-items: center;
+  width: 2.7em;
+  height: 2.7em;
+  font-family: "Noto Serif SC", "Songti SC", serif;
+  font-size: 0.85em;
+  letter-spacing: -0.04em;
+  color: #e06a4e;
+  background: rgba(0, 0, 0, 0.35);
+  border: 1.5px solid rgba(200, 60, 40, 0.7);
+  border-radius: 3px;
+}
+
+.post-body .hell-map .lv-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.2em 0.8em;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 0.82em;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #f0dcc4;
+}
+
+.post-body .hell-map .lv-meta {
+  /* opening chapter and merit cost */
+  font-family: Literata, Georgia, serif;
+  font-size: 0.95em;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  color: #d9c07a;
+}
+
+.post-body .hell-map .lv-cap {
+  /* what the List says the level can hold */
+  font-size: 0.82em;
+  line-height: 1.5;
+  color: rgba(236, 216, 200, 0.8);
+}
+
+.post-body .hell-map .lv-keeper {
+  /* its keeper, or who lies there */
+  font-size: 0.82em;
+  line-height: 1.5;
+  font-style: italic;
+  color: #e9cf80;
+}
+
+.post-body .hell-map .lv-note {
+  margin-top: 0.3em !important;
+  padding-top: 0.3em;
+  border-top: 1px dashed rgba(188, 167, 114, 0.4);
+  font-size: 0.78em;
+  line-height: 1.5;
+  color: rgba(188, 167, 114, 0.9);
+}
+
+/* levels 14–17: Fengdu's seventeen-layer domain, opened all at once (ch 723) */
+.post-body .hell-map .lv.fengdu {
+  border-left: 3px solid rgba(188, 167, 114, 0.55);
+}
+
+/* level 18: the bottom */
+.post-body .hell-map .lv.abyss {
+  border-color: rgba(200, 40, 25, 0.6);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 120, 90, 0.12),
+    0 0 18px rgba(170, 20, 10, 0.45);
+}
+
+.post-body .hell-map .lv.abyss .lv-no {
+  color: #ff8a6a;
+  box-shadow: 0 0 10px rgba(220, 50, 30, 0.6);
+}
+
+/* a level the reader hasn't reached: locked, with no text inside */
+.post-body .hell-map .lv.sealed {
+  background:
+    repeating-linear-gradient(135deg,
+      rgba(0, 0, 0, 0.28) 0 6px,
+      transparent 6px 12px),
+    hsl(5 30% calc(12% - var(--i) * 0.5%));
+}
+
+.post-body .hell-map .lv.sealed .lv-no {
+  color: rgba(180, 40, 30, 0.5);
+  border-color: rgba(120, 40, 30, 0.4);
+  filter: blur(0.4px);
+}
+
+.post-body .hell-map .lv.sealed::after {
+  content: "封 - Sealed";
+  font-size: 0.75em;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(190, 70, 50, 0.6);
+}
+
+/* the level (or levels) that opened in this chapter */
+.post-body .hell-map .lv.new {
+  border-color: rgba(224, 196, 112, 0.7);
+  box-shadow:
+    inset 0 0 0 1px rgba(224, 196, 112, 0.45),
+    inset 0 0 14px rgba(200, 60, 30, 0.35),
+    0 0 12px rgba(224, 160, 90, 0.35);
+}
+
+.post-body .hell-map .lv.new .lv-no {
+  color: #f0c870;
+  border-color: rgba(224, 196, 112, 0.85);
+}
+
+/* a collapsed run of levels that are still sealed: a list item with classes lv skip l2, reading Levels 2–17 still sealed */
+.post-body .hell-map .lv.skip {
+  display: block;
+  padding: 0.5em 0.8em;
+  text-align: center;
+  font-size: 0.72em;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(190, 70, 50, 0.7);
+  background:
+    repeating-linear-gradient(135deg,
+      rgba(0, 0, 0, 0.3) 0 6px,
+      transparent 6px 12px),
+    hsl(5 30% calc(10% - var(--i) * 0.3%));
+  border-left: 1px dashed rgba(190, 70, 50, 0.4);
+  border-right: 1px dashed rgba(190, 70, 50, 0.4);
+}
+
+.post-body .hell-map .lv.skip::before,
+.post-body .hell-map .lv.skip::after {
+  /* the depth in between, drawn as a dotted drop */
+  content: "";
+  display: block;
+  width: 2px;
+  height: 0.9em;
+  margin: 0.25em auto;
+  background: repeating-linear-gradient(180deg,
+      rgba(190, 70, 50, 0.6) 0 2px,
+      transparent 2px 5px);
+}
+
+@media (max-width: 600px) {
+  .post-body .hell-map {
+    padding: 1.2em 0.7em 2.4em;
+  }
+
+  .post-body .hell-map .lv {
+    margin: 0 calc(var(--i) * 0.45%);
+    gap: 0.6em;
+    padding: 0.5em 0.6em;
+    grid-template-columns: 2.4em 1fr;
+  }
+
+  .post-body .hell-map .lv-no {
+    width: 2.4em;
+    height: 2.4em;
+  }
+
+  .post-body .hell-map .lv-head {
+    flex-direction: column;
+  }
+}
+
+/* motion (off for reduced-motion readers) */
+@media (prefers-reduced-motion: no-preference) {
+  .post-body .hell-map .lv.abyss:not(.sealed) {
+    animation: hm-pulse 3s ease-in-out infinite alternate;
+  }
+
+  @keyframes hm-pulse {
+    from {
+      box-shadow:
+        inset 0 1px 0 rgba(255, 120, 90, 0.12),
+        0 0 12px rgba(170, 20, 10, 0.35);
+    }
+
+    to {
+      box-shadow:
+        inset 0 1px 0 rgba(255, 120, 90, 0.12),
+        0 0 24px rgba(200, 30, 15, 0.6);
+    }
+  }
+
+  /* each level sinks into place as it scrolls into view (other browsers just show it) */
+  @supports (animation-timeline: view()) {
+    .post-body .hell-map .lv {
+      animation: hm-sink linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 70%;
+    }
+
+    .post-body .hell-map .lv.abyss:not(.sealed) {
+      animation:
+        hm-sink linear both,
+        hm-pulse 3s ease-in-out infinite alternate;
+      animation-timeline: view(), auto;
+      animation-range:
+        entry 0% entry 70%,
+        normal;
+    }
+
+    @keyframes hm-sink {
+      from {
+        opacity: 0;
+        transform: translateY(-0.5em);
+      }
+
+      to {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  }
+}
+
+/** ==== ACCORDION ==== **/
+.post-body .reading-guide-header {
+  font-family: Literata, Georgia, serif;
+  font-style: italic;
+  margin: 0 0 1em;
+  opacity: 0.75;
+  text-align: left;
+}
+
+.post-body .reading-guide-hr {
+  background: linear-gradient(to right,
+      rgb(188, 167, 114),
+      rgba(188, 167, 114, 0));
+  border: 0;
+  height: 1px;
+  margin: 0 0 1.5em;
+}
+
+/* Accordion Components */
+.post-body div.accordion {
+  border-radius: 6px;
+  border: 1px solid rgba(188, 167, 114, 0.35);
+  margin-bottom: 0.75em;
+  overflow: hidden;
+}
+
+.post-body div.accordion .header {
+  align-items: center;
+  background: rgba(188, 167, 114, 0.08);
+  cursor: pointer;
+  display: flex;
+  font-family: Literata, Georgia, serif;
+  font-size: 1.05em;
+  font-weight: 600;
+  gap: 10px;
+  padding: 14px 18px;
+  user-select: none;
+}
+
+.post-body div.accordion .header .icon {
+  color: #bca772;
+  display: inline-block;
+  font-size: 0.75em;
+  transition: transform 0.3s;
+}
+
+.post-body div.accordion .header .preview {
+  font-size: 0.8em;
+  font-weight: 400;
+  margin-left: auto;
+  opacity: 0.6;
+}
+
+.post-body div.accordion .accordion-collapse-wrapper {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.35s;
+}
+
+.post-body div.accordion .accordion-collapse-inner {
+  opacity: 0;
+  overflow: hidden;
+  padding: 0 18px;
+  transition:
+    opacity 0.25s,
+    padding 0.35s;
+}
+
+.post-body div.accordion .section-content {
+  display: flex;
+  flex-direction: column;
+  font-family: Literata, Georgia, serif;
+  line-height: 1.65;
+  text-align: left;
+}
+
+/* Tables */
+.post-body div.accordion .table-wrapper {
+  overflow-x: auto;
+}
+
+.post-body div.accordion .guide-table {
+  border-collapse: collapse;
+  font-size: 0.95em;
+  width: 100%;
+}
+
+.post-body div.accordion .guide-table th {
+  border-bottom: 2px solid rgb(188, 167, 114);
+  font-weight: 600;
+  padding: 0.6em 0.75em;
+  text-align: left;
+}
+
+.post-body div.accordion .guide-table th.col-width-fixed {
+  width: 28%;
+}
+
+.post-body div.accordion .guide-table td {
+  border-bottom: 1px solid rgba(188, 167, 114, 0.25);
+  padding: 0.7em 0.75em;
+  vertical-align: top;
+}
+
+.post-body div.accordion .guide-table td.highlight {
+  background: rgba(188, 167, 114, 0.12);
+}
+
+.post-body div.accordion .guide-table td.no-bottom-border {
+  border-bottom: none;
+}
+
+/* Lists */
+.post-body div.accordion .guide-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.post-body div.accordion .guide-list-item {
+  border-left: 2px solid rgb(188, 167, 114);
+  margin-bottom: 0.9em;
+  padding-left: 1em;
+}
+
+.post-body div.accordion .guide-list-item:last-child {
+  margin-bottom: 0;
+}
+
+/* Utilities & Tags */
+.post-body div.accordion .citation-tag {
+  font-size: 0.85em;
+  opacity: 0.6;
+  white-space: nowrap;
+}
+
+.post-body div.accordion .tier-dots {
+  color: #bca772;
+  font-size: 0.8em;
+  letter-spacing: 2px;
+}
+
+.post-body div.accordion .paragraph-spacing {
+  margin: 0 0 1em;
+}
+
+/** TL NOTE EXPANDABLE **/
+.post-body .tl-checkbox {
+  display: none !important;
+}
+
+/* Hide the expandable content by default */
+.post-body .tl-expandable-content {
+  display: none;
+}
+
+/* When the checkbox is checked, show the content */
+.post-body .tl-checkbox:checked~.tl-expandable-content {
+  display: block;
+}
+
+/* Style the button label */
+.post-body .tl-toggle-btn {
+  display: inline-block;
+  margin-top: 1em;
+  cursor: pointer;
+  font-weight: bold;
+  color: #555;
+  /* Match your theme accent */
+  user-select: none;
+}
+
+/* Default button text when closed */
+.post-body .tl-toggle-btn::after {
+  content: "See More";
+  color: #e5dec9;
+  text-decoration: underline;
+}
+
+/* Change button text when checked/open */
+.post-body .tl-checkbox:checked~.tl-toggle-btn::after {
+  content: "See Less";
+  color: #e5dec9;
+  text-decoration: underline;
+}
+
+/** end **/
