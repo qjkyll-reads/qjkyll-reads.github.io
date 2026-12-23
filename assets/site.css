@@ -50,10 +50,8 @@ details.part summary .range { font: 400 12px "Montserrat", sans-serif; letter-sp
 .wrap.narrow .post-body h2 { font-size: calc(var(--fs, 14px) * 1.5); font-weight: 400; line-height: calc(var(--fs, 14px) * 2.55); text-align: left; word-break: break-word; }
 .wrap.narrow .post-body p { font-size: var(--fs, 14px); line-height: calc(var(--fs, 14px) * 1.7); }   /* p too, so its line box matches the span (and unwrapped paragraphs) */
 .wrap.narrow .post-body p > span { font-size: var(--fs, 14px); font-weight: 400; line-height: calc(var(--fs, 14px) * 1.7); word-break: break-word; }
-/* text-size control next to the chapter label */
-.chapter-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin: 0 0 1.2em; }
-.chapter-head .chapter-title { margin: 0; }
-.font-adjust { display: inline-flex; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; font: 700 12px "Montserrat", sans-serif; }
+/* text-size control: between the top Previous/TOC/Next row and the chapter title */
+.font-adjust { display: flex; width: max-content; margin: -8px 0 1.4em auto; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; font: 700 12px "Montserrat", sans-serif; }
 .font-adjust button { background: none; border: 0; color: inherit; font: inherit; padding: 6px 11px; min-width: 38px; cursor: pointer; }
 .font-adjust button + button { border-left: 1px solid var(--line); }
 .font-adjust button:hover, .font-adjust button:focus-visible { color: var(--accent); }
