@@ -6,16 +6,16 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Reading Guide - I Became a God in a Strange World</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Montserrat:wght@400;700&family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&family=Lora:ital,wght@0,400..700;1,400..700&family=ZCOOL+KuaiLe&display=swap">
-<link rel="stylesheet" href="../assets/site.css?v=634c1c0a">
-<link rel="stylesheet" href="../assets/chapters.css?v=634c1c0a">
-<script src="../assets/reader.js?v=634c1c0a" defer></script>
+<link rel="stylesheet" href="../assets/site.css?v=a570a261">
+<link rel="stylesheet" href="../assets/chapters.css?v=a570a261">
+<script src="../assets/reader.js?v=a570a261" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="inner">
 <a class="site-title" href="../">QJKLL MTL</a>
 <nav class="crumbs"><a href="../">Library</a><a href="./"><span class="t-full">I Became a God in a Strange World</span><span class="t-short">IBGSW</span></a><span>Reading Guide</span></nav>
 </div></header>
-<main class="wrap narrow">
+<main class="wrap guide-page">
 <p class="chapter-title">I Became a God in a Strange World</p>
 <h1>Reading Guide</h1>
 <div class="post-body entry-content">
@@ -23,26 +23,31 @@
   A reading guide for IBGSW. Compiled from Chapters 1–400. <strong>SPOILER WARNING!</strong>
 </p>
 
-<div class="spoiler-controls">
+<div class="spoiler-controls" id="guide-toolbar">
   <div class="spoiler-controls-row">
     <label class="spoiler-progress" for="read-upto">
       <span class="spoiler-progress-label">I've read up to chapter</span>
       <input type="number" id="read-upto" min="0" max="400" inputmode="numeric" placeholder="e.g. 45" />
     </label>
-    <button
-      type="button"
-      class="spoiler-toggle"
-      onclick="
-        const all = document.querySelectorAll('.spoiler');
-        const hide = this.dataset.shown === '1';
-        all.forEach(el => el.classList.toggle('revealed', !hide));
-        this.dataset.shown = hide ? '0' : '1';
-        this.textContent = hide ? 'Reveal all spoilers' : 'Hide all spoilers';
-      ">Reveal all spoilers</button>
+    <label class="guide-search" for="guide-search">
+      <input type="search" id="guide-search" placeholder="Search entries&hellip;" autocomplete="off" />
+    </label>
+    <div class="guide-buttons">
+      <button type="button" class="spoiler-toggle ghost" id="guide-expand" data-open="0">Expand all</button>
+      <button
+        type="button"
+        class="spoiler-toggle"
+        onclick="
+          const all = document.querySelectorAll('.spoiler');
+          const hide = this.dataset.shown === '1';
+          all.forEach(el => el.classList.toggle('revealed', !hide));
+          this.dataset.shown = hide ? '0' : '1';
+          this.textContent = hide ? 'Reveal all spoilers' : 'Hide all spoilers';
+        ">Reveal all spoilers</button>
+    </div>
   </div>
-  <!-- <span class="spoiler-progress-note">Passages whose chapter citations are all at or below this number are unblurred.</span> -->
+  <p class="guide-status" id="guide-status">Enter the chapter you have reached to unblur everything up to it, or click any blurred line to reveal just that one. Search looks at entry names and at text that is already unblurred.</p>
 </div>
-
 
 <hr class="reading-guide-hr" />
 
@@ -2142,7 +2147,6 @@
   </div>
 </div>
 
-
 <style>
   .spoiler {
     filter: blur(6px);
@@ -2156,9 +2160,9 @@
     user-select: auto;
   }
   .spoiler-controls {
-    margin: 0.8em 0 1em;
+    margin: 0.8em 0 1.2em;
     padding: 0.8em 1em;
-    background: rgba(188, 167, 114, 0.08);
+    background: #34322d;
     border: 1px solid rgba(188, 167, 114, 0.35);
     border-left: 3px solid #bca772;
     border-radius: 8px;
@@ -2180,7 +2184,7 @@
     font-weight: 600;
   }
   .spoiler-progress input {
-    width: 2.9em;
+    width: 3.2em;
     font: inherit;
     font-size: 16px;
     color: #fff;
@@ -2197,15 +2201,43 @@
   .spoiler-progress input:focus {
     box-shadow: 0 2px 0 0 #bca772;
   }
-  .spoiler-progress-note {
-    display: block;
-    margin-top: 0.6em;
-    font-size: 0.85em;
-    opacity: 0.65;
+  .guide-search {
+    flex: 1 1 11em;
+    min-width: 9em;
+    max-width: 22em;
+  }
+  .guide-search input {
+    width: 100%;
+    box-sizing: border-box;
+    font: inherit;
+    font-size: 15px;
+    color: #fff;
+    background: rgba(0, 0, 0, 0.22);
+    border: 1px solid rgba(188, 167, 114, 0.4);
+    border-radius: 999px;
+    outline: none;
+    padding: 0.4em 1em;
+  }
+  .guide-search input::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+  }
+  .guide-search input:focus {
+    border-color: #bca772;
+  }
+  .guide-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5em;
+  }
+  .guide-status {
+    margin: 0.7em 0 0;
+    font: 400 0.8em/1.5 Montserrat, sans-serif;
+    opacity: 0.62;
   }
   .spoiler-toggle {
     padding: 0.4em 1em;
     font: inherit;
+    font-size: 15px;
     font-weight: 600;
     color: #2b2b2b;
     background: #bca772;
@@ -2219,6 +2251,21 @@
   }
   .spoiler-toggle:hover {
     background: #cdbb8c;
+  }
+  .spoiler-toggle.ghost {
+    color: #bca772;
+    background: transparent;
+  }
+  .spoiler-toggle.ghost:hover {
+    background: rgba(188, 167, 114, 0.15);
+  }
+  .guide-hidden {
+    display: none !important;
+  }
+  .guide-filtering .guide-index,
+  .guide-filtering .hell-map,
+  .guide-filtering .section-content > p {
+    display: none;
   }
   p > span {
     font-family: "Literata";
@@ -2249,7 +2296,7 @@
       var entry = el.parentElement && el.parentElement.closest('li, td, p, .sp-item');
       var inherited = entry ? tagsText(entry) : '';
       if (inherited) return maxNum(inherited);
-      var m = el.textContent.match(/ch(?:apter)?\.? ?\d+(?:[–-]\d+)?(?:, ?\d+)*/gi);
+      var m = el.textContent.match(/ch(?:apter)?\.? ?\d+(?:[\u2013-]\d+)?(?:, ?\d+)*/gi);
       return m ? maxNum(m.join(' ')) : 0;
     }
     spoilers.forEach(function (el) { el.dataset.ch = latestChapter(el); });
@@ -2260,12 +2307,139 @@
         el.classList.toggle('revealed', raw !== '' && !isNaN(n) && Number(el.dataset.ch) <= n);
       });
       try { localStorage.setItem('ibgsw-read-upto', raw); } catch (e) {}
+      runSearch();
     }
     input.addEventListener('input', apply);
+
+    // ---- layout helpers: open/close sections, entry index, labels ----
+    var accs = Array.prototype.slice.call(document.querySelectorAll('div.accordion'));
+    function setOpen(acc, open) {
+      var content = acc.querySelector('.accordion-collapse-wrapper');
+      var inner = content && content.firstElementChild;
+      var icon = acc.querySelector('.header .icon');
+      if (!content || !inner) return;
+      content.style.gridTemplateRows = open ? '1fr' : '0fr';
+      inner.style.opacity = open ? '1' : '0';
+      inner.style.padding = open ? '18px' : '0 18px';
+      if (icon) icon.style.transform = open ? 'rotate(90deg)' : 'rotate(0deg)';
+    }
+    function isOpen(acc) {
+      var c = acc.querySelector('.accordion-collapse-wrapper');
+      return !!c && c.style.gridTemplateRows === '1fr';
+    }
+    function entriesOf(acc) {
+      return Array.prototype.slice.call(acc.querySelectorAll('.guide-list-item, .guide-table tbody tr'));
+    }
+    function labelOf(entry) {
+      var s = entry.matches('tr') ? entry.querySelector('td strong') : entry.querySelector(':scope > strong');
+      return s ? s.textContent.replace(/:\s*$/, '').trim() : '';
+    }
+    // put the sentence's closing punctuation before the citation chip, not after it
+    document.querySelectorAll('.citation-tag').forEach(function (tag) {
+      var nx = tag.nextSibling;
+      if (!nx || nx.nodeType !== 3) return;
+      var m = nx.nodeValue.match(/^\s*([.;,])/);
+      if (!m) return;
+      nx.nodeValue = nx.nodeValue.slice(m[0].length);
+      var pv = tag.previousSibling;
+      if (pv && pv.nodeType === 3) pv.nodeValue = pv.nodeValue.replace(/\s+$/, '');
+      tag.parentNode.insertBefore(document.createTextNode(m[1]), tag);
+    });
+    var uid = 0;
+    accs.forEach(function (acc) {
+      // drop the trailing colon on entry labels (they are headings now)
+      acc.querySelectorAll('.guide-list-item > strong:first-child').forEach(function (s) {
+        s.textContent = s.textContent.replace(/:\s*$/, '');
+      });
+      var entries = entriesOf(acc);
+      var prev = acc.querySelector('.header .preview');
+      if (prev && !prev.textContent.trim()) prev.textContent = String(entries.length);
+      // jump chips
+      var wrap = acc.querySelector('.section-content');
+      var chips = document.createElement('nav');
+      chips.className = 'guide-index';
+      chips.setAttribute('aria-label', 'Entries in this section');
+      entries.forEach(function (e) {
+        var name = labelOf(e);
+        if (!name) return;
+        if (!e.id) e.id = 'g-' + (++uid);
+        var a = document.createElement('a');
+        a.href = '#' + e.id;
+        a.textContent = name;
+        chips.appendChild(a);
+      });
+      if (chips.children.length > 4 && wrap) wrap.insertBefore(chips, wrap.firstChild);
+    });
+    document.addEventListener('click', function (ev) {
+      var a = ev.target.closest && ev.target.closest('.guide-index a');
+      if (!a) return;
+      ev.preventDefault();
+      var t = document.getElementById(a.getAttribute('href').slice(1));
+      if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+
+    // ---- expand / collapse all ----
+    var expand = document.getElementById('guide-expand');
+    if (expand) expand.addEventListener('click', function () {
+      var open = expand.dataset.open !== '1';
+      accs.forEach(function (a) { setOpen(a, open); });
+      expand.dataset.open = open ? '1' : '0';
+      expand.textContent = open ? 'Collapse all' : 'Expand all';
+    });
+
+    // ---- search: entry names plus text that is already unblurred ----
+    var box = document.getElementById('guide-search');
+    var status = document.getElementById('guide-status');
+    var idleStatus = status ? status.textContent : '';
+    var haystack = new Map();
+    function textFor(entry) {
+      var t = labelOf(entry);
+      entry.querySelectorAll('.spoiler.revealed').forEach(function (s) { t += ' ' + s.textContent; });
+      return t.toLowerCase();
+    }
+    function runSearch() {
+      if (!box) return;
+      var q = box.value.trim().toLowerCase();
+      var words = q.split(/\s+/).filter(Boolean);
+      var shown = 0, total = 0;
+      accs.forEach(function (acc) {
+        var hits = 0;
+        entriesOf(acc).forEach(function (e) {
+          total++;
+          var ok = !words.length || words.every(function (w) { return textFor(e).indexOf(w) !== -1; });
+          e.classList.toggle('guide-hidden', !ok);
+          if (ok) hits++;
+        });
+        acc.classList.toggle('guide-hidden', !!words.length && hits === 0);
+        acc.classList.toggle('guide-filtering', !!words.length);
+        acc.querySelectorAll('.table-wrapper').forEach(function (w) {
+          var rows = w.querySelectorAll('tbody tr');
+          var any = Array.prototype.some.call(rows, function (r) { return !r.classList.contains('guide-hidden'); });
+          w.classList.toggle('guide-hidden', !!words.length && !any);
+        });
+        if (words.length) setOpen(acc, hits > 0);
+        shown += hits;
+      });
+      if (status) {
+        status.textContent = words.length
+          ? (shown ? shown + ' matching ' + (shown === 1 ? 'entry' : 'entries') + '.' : 'No entries match. Unblur more (set your chapter above) to search more text.')
+          : idleStatus;
+      }
+      if (!words.length && expand) { expand.dataset.open = '0'; expand.textContent = 'Expand all'; }
+    }
+    if (box) box.addEventListener('input', runSearch);
+
     try {
       var saved = localStorage.getItem('ibgsw-read-upto');
       if (saved) { input.value = saved; apply(); }
     } catch (e) {}
+
+    // open the section that holds a linked entry
+    if (location.hash) {
+      var target = document.getElementById(location.hash.slice(1));
+      var acc = target && target.closest('div.accordion');
+      if (acc) { setOpen(acc, true); target.scrollIntoView(); }
+    }
   })();
 </script>
 
