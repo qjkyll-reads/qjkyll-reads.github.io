@@ -46,6 +46,9 @@ details.part summary .range { font: 400 12px "Montserrat", sans-serif; letter-sp
 .chapter-nav .gap { flex: 1; }
 .chapter-title { font: 400 14px "Montserrat", sans-serif; letter-spacing: .06em; color: var(--muted); margin: 0 0 1.2em; }
 .post-body { font-size: 19px; line-height: 1.75; overflow-wrap: anywhere; }
+/* chapter view only (not the reading guide): 21px chapter title, 14px body text */
+.wrap.narrow .post-body h2 { font-size: 21px; }
+.wrap.narrow .post-body p > span { font-size: 14px; }
 .post-body img, .post-body table { max-width: 100%; }
 .site-footer { text-align: center; padding: 24px 16px 40px; font: 400 12px "Montserrat", sans-serif; color: var(--muted); }
 .site-footer a { color: inherit; text-decoration: underline; }
