@@ -48,6 +48,8 @@ details.part summary .range { font: 400 12px "Montserrat", sans-serif; letter-sp
 .post-body { font-size: 19px; line-height: 1.75; overflow-wrap: anywhere; }
 .post-body img, .post-body table { max-width: 100%; }
 .site-footer { text-align: center; padding: 24px 16px 40px; font: 400 12px "Montserrat", sans-serif; color: var(--muted); }
+.site-footer a { color: inherit; text-decoration: underline; }
+.site-footer a:hover { color: var(--accent); }
 @media (max-width: 600px) {
   body { font-size: 18px; } h1 { font-size: 28px; } .site-title { font-size: 22px; }
 }
