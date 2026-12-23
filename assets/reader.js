@@ -33,3 +33,28 @@
     }, 150);
   });
 })();
+
+// Text-size control (chapter view): A- / A+ change --fs (px) on <html>; the number resets to 14. Saved in localStorage.
+(function () {
+  var box = document.querySelector(".font-adjust");
+  if (!box) return;
+  var KEY = "qjkll-fs", DEF = 14, MIN = 11, MAX = 26;
+  var val = box.querySelector(".fs-val");
+  function get() {
+    try { var n = +localStorage.getItem(KEY); if (n >= MIN && n <= MAX) return n; } catch (e) {}
+    return DEF;
+  }
+  function set(n) {
+    n = Math.max(MIN, Math.min(MAX, n));
+    document.documentElement.style.setProperty("--fs", n + "px");
+    val.textContent = n;
+    try { if (n === DEF) localStorage.removeItem(KEY); else localStorage.setItem(KEY, n); } catch (e) {}
+  }
+  box.addEventListener("click", function (e) {
+    var b = e.target.closest("button[data-fs]");
+    if (!b) return;
+    var d = +b.getAttribute("data-fs");
+    set(d === 0 ? DEF : get() + d);
+  });
+  val.textContent = get();
+})();

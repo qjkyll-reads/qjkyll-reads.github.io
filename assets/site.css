@@ -46,10 +46,18 @@ details.part summary .range { font: 400 12px "Montserrat", sans-serif; letter-sp
 .chapter-nav .gap { flex: 1; }
 .chapter-title { font: 400 14px "Montserrat", sans-serif; letter-spacing: .06em; color: var(--muted); margin: 0 0 1.2em; }
 .post-body { font-size: 19px; line-height: 1.75; overflow-wrap: anywhere; }
-/* chapter view only (not the reading guide): 21px chapter title, 14px body text */
-.wrap.narrow .post-body h2 { font-size: 21px; font-weight: 400; line-height: 35.7px; text-align: left; word-break: break-word; }
-.wrap.narrow .post-body p { font-size: 14px; line-height: 23.8px; }   /* p too, so its line box matches the span (and unwrapped paragraphs) */
-.wrap.narrow .post-body p > span { font-size: 14px; font-weight: 400; line-height: 23.8px; word-break: break-word; }
+/* chapter view only (not the reading guide): body text size comes from --fs (14px default; set by the A-/A+ control, saved in localStorage) */
+.wrap.narrow .post-body h2 { font-size: calc(var(--fs, 14px) * 1.5); font-weight: 400; line-height: calc(var(--fs, 14px) * 2.55); text-align: left; word-break: break-word; }
+.wrap.narrow .post-body p { font-size: var(--fs, 14px); line-height: calc(var(--fs, 14px) * 1.7); }   /* p too, so its line box matches the span (and unwrapped paragraphs) */
+.wrap.narrow .post-body p > span { font-size: var(--fs, 14px); font-weight: 400; line-height: calc(var(--fs, 14px) * 1.7); word-break: break-word; }
+/* text-size control next to the chapter label */
+.chapter-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin: 0 0 1.2em; }
+.chapter-head .chapter-title { margin: 0; }
+.font-adjust { display: inline-flex; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; font: 700 12px "Montserrat", sans-serif; }
+.font-adjust button { background: none; border: 0; color: inherit; font: inherit; padding: 6px 11px; min-width: 38px; cursor: pointer; }
+.font-adjust button + button { border-left: 1px solid var(--line); }
+.font-adjust button:hover, .font-adjust button:focus-visible { color: var(--accent); }
+.font-adjust .fs-val { font-weight: 400; color: var(--muted); min-width: 46px; }
 .post-body img, .post-body table { max-width: 100%; }
 .site-footer { text-align: center; padding: 24px 16px 40px; font: 400 12px "Montserrat", sans-serif; color: var(--muted); }
 .site-footer a { color: inherit; text-decoration: underline; }
