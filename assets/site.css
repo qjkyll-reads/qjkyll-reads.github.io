@@ -96,3 +96,38 @@ details.part summary { padding: 6px 0; }
   .crumbs .t-full { display: none; }
   .crumbs .t-short { display: inline; }
 }
+
+/* Glitched arc headings on fully locked parts of the contents page */
+.glitch { position: relative; display: inline-block; animation: glitch-jitter 5s infinite steps(1); }
+.glitch::before, .glitch::after { content: attr(data-text); content: attr(data-text) / ""; position: absolute; left: 0; top: 0;
+  width: 100%; pointer-events: none; opacity: .85; clip-path: inset(0 0 100% 0); }
+.glitch::before { color: #e8456b; animation: glitch-a 3.1s infinite steps(1); }
+.glitch::after { color: #4fd1c5; animation: glitch-b 2.6s infinite steps(1); }
+@keyframes glitch-a {
+  0%, 7%, 100% { clip-path: inset(0 0 100% 0); transform: translate(0); }
+  8%  { clip-path: inset(8% 0 62% 0);  transform: translate(-3px, 0); }
+  11% { clip-path: inset(46% 0 24% 0); transform: translate(3px, 0); }
+  14% { clip-path: inset(74% 0 4% 0);  transform: translate(-2px, 0); }
+  17% { clip-path: inset(0 0 100% 0);  transform: translate(0); }
+  58% { clip-path: inset(30% 0 40% 0); transform: translate(2px, 0); }
+  61% { clip-path: inset(0 0 100% 0);  transform: translate(0); }
+}
+@keyframes glitch-b {
+  0%, 22%, 100% { clip-path: inset(0 0 100% 0); transform: translate(0); }
+  23% { clip-path: inset(60% 0 12% 0); transform: translate(3px, 0); }
+  26% { clip-path: inset(12% 0 70% 0); transform: translate(-3px, 0); }
+  29% { clip-path: inset(0 0 100% 0);  transform: translate(0); }
+  71% { clip-path: inset(40% 0 38% 0); transform: translate(-2px, 0); }
+  74% { clip-path: inset(0 0 100% 0);  transform: translate(0); }
+}
+@keyframes glitch-jitter {
+  0%, 9%, 13%, 62%, 100% { transform: none; }
+  10% { transform: translate(1px, 0) skewX(-4deg); }
+  12% { transform: translate(-1px, 0) skewX(3deg); }
+  63% { transform: translate(1px, 0) skewX(-2deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .glitch, .glitch::before, .glitch::after { animation: none; }
+  .glitch::before, .glitch::after { clip-path: none; opacity: .5; mix-blend-mode: screen; }
+  .glitch::before { transform: translate(-1px, 0); } .glitch::after { transform: translate(1px, 0); }
+}
