@@ -133,12 +133,6 @@ details.part summary { padding: 6px 0; }
   .glitch::before, .glitch::after { opacity: .45; }
 }
 
-/* Reading guide page: a little wider than a chapter, toolbar and open section headers stay pinned while scrolling */
+/* Reading guide page: a little wider than a chapter; the open section's header stays pinned while scrolling */
 .wrap.guide-page { max-width: 50rem; }
-@media (min-width: 720px) {
-  .guide-page .spoiler-controls { position: sticky; top: 0; z-index: 20; box-shadow: 0 6px 14px rgba(0, 0, 0, .35); }
-  .guide-page div.accordion .header { position: sticky; top: var(--guide-bar-h, 4.5rem); z-index: 10; }
-}
-@media (max-width: 719px) {
-  .guide-page div.accordion .header { position: sticky; top: 0; z-index: 10; }
-}
+.guide-page div.accordion .header { position: sticky; top: 0; z-index: 10; }
