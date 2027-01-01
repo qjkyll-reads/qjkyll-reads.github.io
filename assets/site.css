@@ -47,7 +47,7 @@ details.part summary .range { font: 400 12px "Montserrat", sans-serif; letter-sp
 .chapter-title { font: 400 14px "Montserrat", sans-serif; letter-spacing: .06em; color: var(--muted); margin: 0 0 1.2em; }
 .post-body { font-size: 19px; line-height: 1.75; overflow-wrap: anywhere; }
 /* chapter view only (not the reading guide): body text size comes from --fs (14px default; set by the A-/A+ control, saved in localStorage) */
-.wrap.narrow .post-body h2 { font-size: calc(var(--fs, 14px) * 1.5); font-weight: 400; line-height: calc(var(--fs, 14px) * 2.55); text-align: left; word-break: break-word; }
+.wrap.narrow .post-body h2 { font-size: calc(var(--fs, 14px) * 1.5); font-weight: 400; line-height: calc(var(--fs, 14px) * 2.55); text-align: center !important; word-break: break-word; }   /* !important: chapter HTML has inline text-align:left */
 .wrap.narrow .post-body p { font-size: var(--fs, 14px); line-height: calc(var(--fs, 14px) * 1.7); }   /* p too, so its line box matches the span (and unwrapped paragraphs) */
 .wrap.narrow .post-body p > span { font-size: var(--fs, 14px); font-weight: 400; line-height: calc(var(--fs, 14px) * 1.7); word-break: break-word; }
 /* footnotes follow the chapter text size (they inherited 0.96 x 19px = ~18px) */
