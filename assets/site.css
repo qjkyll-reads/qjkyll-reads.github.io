@@ -53,6 +53,7 @@ details.part summary .range { font: 400 12px "Montserrat", sans-serif; letter-sp
 /* footnotes follow the chapter text size (they inherited 0.96 x 19px = ~18px) */
 .wrap.narrow .post-body div.accordion .section-content { font-size: var(--fs, 14px); line-height: 1.7; }
 .wrap.narrow .post-body div.accordion .section-content span { font-size: inherit; }
+.wrap.narrow .post-body div.accordion .header { font-size: var(--fs, 14px); padding: 11px 16px; }   /* was 1.1em of 19px = ~21px */
 /* text-size control: between the top Previous/TOC/Next row and the chapter title */
 .font-adjust { display: flex; width: max-content; margin: -8px auto 1.4em; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; font: 700 12px "Montserrat", sans-serif; }
 .font-adjust button { background: none; border: 0; color: inherit; font: inherit; padding: 6px 11px; min-width: 38px; cursor: pointer; }
